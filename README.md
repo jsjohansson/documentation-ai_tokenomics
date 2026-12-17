@@ -1,4 +1,4 @@
-# AI Usage POC: a made-up company's AI bill, priced at real model prices
+# AI Usage POC: The Synthetic Company -- Slyfox Labs' AI bill, priced at real model prices
 
 > **Draft.** Anything in bold square brackets, like **[FILL IN: …]**, is mine to complete before this goes public.
 
