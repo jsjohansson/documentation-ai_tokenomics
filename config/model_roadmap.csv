@@ -1,0 +1,57 @@
+slot,slot_label,tier,fallback_slot,adopt_date,litellm_key,model_display_name,vendor,reasoning_ratio,openrouter_permaslug
+anthropic_sonnet,Anthropic Standard,Standard,,2025-01-01,claude-3-5-sonnet-20241022,Claude 3.5 Sonnet,Anthropic,0,anthropic/claude-3.5-sonnet
+anthropic_sonnet,Anthropic Standard,Standard,,2025-03-17,claude-3-7-sonnet-20250219,Claude 3.7 Sonnet,Anthropic,0.2,anthropic/claude-3-7-sonnet-20250219
+anthropic_sonnet,Anthropic Standard,Standard,,2025-06-16,claude-sonnet-4-20250514,Claude Sonnet 4,Anthropic,0.2,anthropic/claude-4-sonnet-20250522
+anthropic_sonnet,Anthropic Standard,Standard,,2025-10-13,claude-sonnet-4-5-20250929,Claude Sonnet 4.5,Anthropic,0.2,anthropic/claude-4.5-sonnet-20250929
+anthropic_sonnet,Anthropic Standard,Standard,,2026-03-09,claude-sonnet-4-6,Claude Sonnet 4.6,Anthropic,0.2,anthropic/claude-4.6-sonnet-20260217
+anthropic_sonnet,Anthropic Standard,Standard,,2026-07-20,claude-sonnet-5,Claude Sonnet 5,Anthropic,0.2,anthropic/claude-sonnet-5-20260630
+anthropic_sonnet,Anthropic Standard,Standard,,2026-10-19,claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,0.2,anthropic/claude-sonnet-5.5-20260928
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2025-06-16,claude-opus-4-20250514,Claude Opus 4,Anthropic,0.4,anthropic/claude-4-opus-20250522
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2025-09-08,claude-opus-4-1-20250805,Claude Opus 4.1,Anthropic,0.4,anthropic/claude-4.1-opus-20250805
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2025-12-08,claude-opus-4-5-20251101,Claude Opus 4.5,Anthropic,0.4,anthropic/claude-4.5-opus-20251124
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2026-05-11,claude-opus-4-7-20260416,Claude Opus 4.7,Anthropic,0.4,anthropic/claude-4.7-opus-20260416
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2026-08-17,claude-opus-5,Claude Opus 5,Anthropic,0.4,anthropic/claude-opus-5-20260723
+anthropic_opus,Anthropic Frontier,Frontier,anthropic_sonnet,2026-10-12,claude-opus-5-5,Claude Opus 5.5,Anthropic,0.4,anthropic/claude-opus-5.5-20260921
+anthropic_haiku,Anthropic Lite,Lite,,2025-01-01,claude-3-5-haiku-20241022,Claude 3.5 Haiku,Anthropic,0,anthropic/claude-3-5-haiku
+anthropic_haiku,Anthropic Lite,Lite,,2025-11-03,claude-haiku-4-5-20251001,Claude Haiku 4.5,Anthropic,0.1,anthropic/claude-4.5-haiku-20251001
+anthropic_haiku,Anthropic Lite,Lite,,2026-11-02,claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.1,anthropic/claude-haiku-5.5-20261007
+openai_frontier,OpenAI Frontier,Frontier,,2025-01-01,o1,o1,OpenAI,3.0,openai/o1-2024-12-17
+openai_frontier,OpenAI Frontier,Frontier,,2025-05-05,o3,o3,OpenAI,2.0,openai/o3-2025-04-16
+openai_frontier,OpenAI Frontier,Frontier,,2025-09-02,gpt-5,GPT-5,OpenAI,1.5,openai/gpt-5-2025-08-07
+openai_frontier,OpenAI Frontier,Frontier,,2026-01-12,gpt-5.2,GPT-5.2,OpenAI,1.5,openai/gpt-5.2-20251211
+openai_frontier,OpenAI Frontier,Frontier,,2026-05-26,gpt-5.5,GPT-5.5,OpenAI,1.2,openai/gpt-5.5-20260423
+openai_frontier,OpenAI Frontier,Frontier,,2026-08-10,gpt-5.6-sol,GPT-5.6 Sol,OpenAI,1.2,openai/gpt-5.6-sol-20260709
+openai_frontier,OpenAI Frontier,Frontier,,2026-10-26,gpt-6.1-sol,GPT-6.1 Sol,OpenAI,1.0,openai/gpt-6.1-sol-20260929
+openai_workhorse,OpenAI Standard,Standard,,2025-01-01,gpt-4o,GPT-4o,OpenAI,0,openai/gpt-4o
+openai_workhorse,OpenAI Standard,Standard,,2025-05-19,gpt-4.1,GPT-4.1,OpenAI,0,openai/gpt-4.1-2025-04-14
+openai_workhorse,OpenAI Standard,Standard,,2025-10-06,gpt-5-mini,GPT-5 mini,OpenAI,0.6,openai/gpt-5-mini-2025-08-07
+openai_workhorse,OpenAI Standard,Standard,,2026-04-20,gpt-5.4-mini,GPT-5.4 mini,OpenAI,0.5,openai/gpt-5.4-mini-20260317
+openai_workhorse,OpenAI Standard,Standard,,2026-08-10,gpt-5.6-terra,GPT-5.6 Terra,OpenAI,0.5,openai/gpt-5.6-terra-20260709
+openai_workhorse,OpenAI Standard,Standard,,2026-11-16,gpt-6.1-terra,GPT-6.1 Terra,OpenAI,0.4,openai/gpt-6.1-terra-20261026
+openai_small,OpenAI Lite,Lite,,2025-01-01,gpt-4o-mini,GPT-4o mini,OpenAI,0,openai/gpt-4o-mini
+openai_small,OpenAI Lite,Lite,,2025-06-02,gpt-4.1-nano,GPT-4.1 nano,OpenAI,0,openai/gpt-4.1-nano-2025-04-14
+openai_small,OpenAI Lite,Lite,,2025-10-06,gpt-5-nano,GPT-5 nano,OpenAI,0.3,openai/gpt-5-nano-2025-08-07
+openai_small,OpenAI Lite,Lite,,2026-04-20,gpt-5.4-nano,GPT-5.4 nano,OpenAI,0.3,openai/gpt-5.4-nano-20260317
+openai_small,OpenAI Lite,Lite,,2026-08-10,gpt-5.6-luna,GPT-5.6 Luna,OpenAI,0.2,openai/gpt-5.6-luna-20260709
+openai_small,OpenAI Lite,Lite,,2026-10-12,gpt-6-luna,GPT-6 Luna,OpenAI,0.2,openai/gpt-6-luna-20260922
+google_flash,Google Fast,Standard,,2025-01-01,gemini/gemini-1.5-flash-002,Gemini 1.5 Flash,Google,0,google/gemini-flash-1.5
+google_flash,Google Fast,Standard,,2025-03-03,gemini/gemini-2.0-flash,Gemini 2.0 Flash,Google,0,google/gemini-2.0-flash-001
+google_flash,Google Fast,Standard,,2025-07-14,gemini/gemini-2.5-flash,Gemini 2.5 Flash,Google,0.3,google/gemini-2.5-flash
+google_flash,Google Fast,Standard,,2026-01-19,gemini/gemini-3-flash-preview,Gemini 3 Flash,Google,0.3,google/gemini-3-flash-preview-20251217
+google_flash,Google Fast,Standard,,2026-08-24,gemini/gemini-3.6-flash,Gemini 3.6 Flash,Google,0.3,google/gemini-3.6-flash-20260721
+google_flash,Google Fast,Standard,,2026-10-05,gemini/gemini-3.8-flash,Gemini 3.8 Flash,Google,0.3,google/gemini-3.8-flash-20260902
+google_lite,Google Lite,Lite,google_flash,2025-04-07,gemini/gemini-2.0-flash-lite,Gemini 2.0 Flash-Lite,Google,0,google/gemini-2.0-flash-lite-001
+google_lite,Google Lite,Lite,google_flash,2025-08-11,gemini/gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,Google,0,google/gemini-2.5-flash-lite
+google_lite,Google Lite,Lite,google_flash,2026-06-08,gemini/gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,Google,0,google/gemini-3.1-flash-lite-20260507
+google_pro,Google Frontier,Frontier,openai_frontier,2025-07-14,gemini/gemini-2.5-pro,Gemini 2.5 Pro,Google,0.8,google/gemini-2.5-pro
+google_pro,Google Frontier,Frontier,openai_frontier,2026-01-19,gemini/gemini-3-pro-preview,Gemini 3 Pro,Google,0.8,google/gemini-3-pro-preview-20251117
+google_pro,Google Frontier,Frontier,openai_frontier,2026-04-06,gemini/gemini-3.1-pro-preview,Gemini 3.1 Pro,Google,0.8,google/gemini-3.1-pro-preview-20260219
+embedding,Embeddings,Embedding,,2025-01-01,text-embedding-3-small,text-embedding-3-small,OpenAI,0,
+image,Image Generation,Image,,2025-08-04,gemini/imagen-3.0-generate-002,Imagen 3,Google,0,
+image,Image Generation,Image,,2025-10-06,gemini/imagen-4.0-generate-001,Imagen 4,Google,0,
+image,Image Generation,Image,,2026-08-24,gemini/gemini-3.1-flash-image,Gemini 3.1 Flash Image,Google,0,
+microsoft_small,Microsoft Lite,Lite,,2025-01-01,azure_ai/Phi-3.5-mini-instruct,Phi-3.5 mini,Microsoft,0,microsoft/phi-3.5-mini-128k-instruct
+microsoft_small,Microsoft Lite,Lite,,2025-04-07,azure_ai/Phi-4,Phi-4,Microsoft,0,microsoft/phi-4
+microsoft_reasoning,Microsoft Reasoning,Frontier,,2025-12-01,azure_ai/MAI-DS-R1,MAI-DS-R1,Microsoft,2.0,microsoft/mai-ds-r1
+microsoft_reasoning,Microsoft Reasoning,Frontier,,2026-10-19,azure_ai/MAI-Thinking-1,MAI-Thinking-1,Microsoft,1.2,
+microsoft_cyber,Microsoft Security,Standard,,2026-10-19,azure_ai/MAI-Cyber-1-Flash,MAI-Cyber-1 Flash,Microsoft,0.2,

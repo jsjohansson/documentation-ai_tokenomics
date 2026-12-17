@@ -1,0 +1,23 @@
+soc_major_group,soc_major_group_name,aei_api_usage_share_pct,human_only_time_hours,human_with_ai_time_minutes,automation_pct,augmentation_pct,ai_autonomy_mean_1to5,company_departments
+15,Computer and Mathematical,27.72,2.01,6.09,94.29,5.71,2.46,"Engineering, Data & Analytics, IT"
+27,"Arts, Design, Entertainment, Sports, and Media",12.73,1.05,5.04,94.78,5.21,2.1,Marketing
+43,Office and Administrative Support,11.6,0.91,3.84,94.12,5.88,2.19,"Customer Support, Operations"
+11,Management,6.22,0.86,4.1,95.37,4.63,2.17,Product
+25,Educational Instruction and Library,6.01,0.82,4.39,91.78,8.22,2.22,
+13,Business and Financial Operations,4.46,1.23,4.47,94.68,5.33,2.23,"Finance, HR"
+19,"Life, Physical, and Social Science",4.3,1.08,4.75,92.78,7.22,2.17,
+17,Architecture and Engineering,3.96,1.08,4.78,91.29,8.71,2.23,
+41,Sales and Related,3.53,0.71,4.63,90.73,9.27,2.28,
+39,Personal Care and Service,1.83,0.38,2.76,94.94,5.06,2.09,
+33,Protective Service,1.67,0.5,2.16,97.45,2.55,1.93,
+49,"Installation, Maintenance, and Repair",1.08,0.85,3.64,96.41,3.58,2.17,
+21,Community and Social Service,1.04,0.55,8.95,87,13,2.2,
+51,Production,1.02,1.62,7.29,94.1,5.89,2.56,
+29,Healthcare Practitioners and Technical,0.89,0.57,5.13,91.52,8.48,2.15,
+53,Transportation and Material Moving,0.74,0.43,2.99,95.51,4.49,2.04,
+31,Healthcare Support,0.36,0.4,4.2,92.21,7.79,2.09,
+35,Food Preparation and Serving Related,0.33,0.36,2.95,90.75,9.25,2.14,
+23,Legal,0.32,1.59,6.95,85.92,14.08,2.1,Legal
+45,"Farming, Fishing, and Forestry",0.1,0.49,1.36,99,1,1.85,
+47,Construction and Extraction,0.08,1.02,3.67,95.77,4.23,2.35,
+37,Building and Grounds Cleaning and Maintenance,0.07,1.09,4.89,91.33,8.67,2.44,

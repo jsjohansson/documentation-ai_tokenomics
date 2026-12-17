@@ -1,0 +1,673 @@
+month,department,product_id,product,seats_paid,seats_used,dept_used_text_dec,company_in_use_text_dec
+2025-01-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,"2,217 of 2,286 used",97% in Dec ’26
+2025-02-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,"2,217 of 2,286 used",97% in Dec ’26
+2025-03-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,"2,217 of 2,286 used",97% in Dec ’26
+2025-04-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,"2,217 of 2,286 used",97% in Dec ’26
+2025-05-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,"2,217 of 2,286 used",97% in Dec ’26
+2025-06-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),299,274,"2,217 of 2,286 used",97% in Dec ’26
+2025-07-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),994,901,"2,217 of 2,286 used",97% in Dec ’26
+2025-08-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1046,978,"2,217 of 2,286 used",97% in Dec ’26
+2025-09-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1052,965,"2,217 of 2,286 used",97% in Dec ’26
+2025-10-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1058,1001,"2,217 of 2,286 used",97% in Dec ’26
+2025-11-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1064,970,"2,217 of 2,286 used",97% in Dec ’26
+2025-12-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1070,940,"2,217 of 2,286 used",97% in Dec ’26
+2026-01-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1256,1179,"2,217 of 2,286 used",97% in Dec ’26
+2026-02-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),1822,1627,"2,217 of 2,286 used",97% in Dec ’26
+2026-03-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2176,2001,"2,217 of 2,286 used",97% in Dec ’26
+2026-04-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2189,1943,"2,217 of 2,286 used",97% in Dec ’26
+2026-05-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2201,2083,"2,217 of 2,286 used",97% in Dec ’26
+2026-06-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2213,2012,"2,217 of 2,286 used",97% in Dec ’26
+2026-07-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2225,2097,"2,217 of 2,286 used",97% in Dec ’26
+2026-08-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2237,2106,"2,217 of 2,286 used",97% in Dec ’26
+2026-09-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2249,2023,"2,217 of 2,286 used",97% in Dec ’26
+2026-10-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2261,2105,"2,217 of 2,286 used",97% in Dec ’26
+2026-11-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2274,2086,"2,217 of 2,286 used",97% in Dec ’26
+2026-12-01,Engineering,SEAT-CHAT-ANT,Chat assistant (Anthropic),2286,2217,"2,217 of 2,286 used",97% in Dec ’26
+2025-01-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,"2,219 of 2,353 used",94% in Dec ’26
+2025-02-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),144,132,"2,219 of 2,353 used",94% in Dec ’26
+2025-03-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),145,133,"2,219 of 2,353 used",94% in Dec ’26
+2025-04-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),315,289,"2,219 of 2,353 used",94% in Dec ’26
+2025-05-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),953,589,"2,219 of 2,353 used",94% in Dec ’26
+2025-06-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),1620,1006,"2,219 of 2,353 used",94% in Dec ’26
+2025-07-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2080,1346,"2,219 of 2,353 used",94% in Dec ’26
+2025-08-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2092,1348,"2,219 of 2,353 used",94% in Dec ’26
+2025-09-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2104,1376,"2,219 of 2,353 used",94% in Dec ’26
+2025-10-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2116,1509,"2,219 of 2,353 used",94% in Dec ’26
+2025-11-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2128,1426,"2,219 of 2,353 used",94% in Dec ’26
+2025-12-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2140,1474,"2,219 of 2,353 used",94% in Dec ’26
+2026-01-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2178,1555,"2,219 of 2,353 used",94% in Dec ’26
+2026-02-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2270,1705,"2,219 of 2,353 used",94% in Dec ’26
+2026-03-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2355,1823,"2,219 of 2,353 used",94% in Dec ’26
+2026-04-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2449,1926,"2,219 of 2,353 used",94% in Dec ’26
+2026-05-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2515,2007,"2,219 of 2,353 used",94% in Dec ’26
+2026-06-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2529,1914,"2,219 of 2,353 used",94% in Dec ’26
+2026-07-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2183,2059,"2,219 of 2,353 used",94% in Dec ’26
+2026-08-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2151,2029,"2,219 of 2,353 used",94% in Dec ’26
+2026-09-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2250,2122,"2,219 of 2,353 used",94% in Dec ’26
+2026-10-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2253,2125,"2,219 of 2,353 used",94% in Dec ’26
+2026-11-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2319,2187,"2,219 of 2,353 used",94% in Dec ’26
+2026-12-01,Engineering,SEAT-CHAT-OAI,Chat assistant (OpenAI),2353,2219,"2,219 of 2,353 used",94% in Dec ’26
+2025-01-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2437,2222,"1,050 of 1,469 used",72% in Dec ’26
+2025-02-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2451,2269,"1,050 of 1,469 used",72% in Dec ’26
+2025-03-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2467,2321,"1,050 of 1,469 used",72% in Dec ’26
+2025-04-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2481,2371,"1,050 of 1,469 used",72% in Dec ’26
+2025-05-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2496,2274,"1,050 of 1,469 used",72% in Dec ’26
+2025-06-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2511,2330,"1,050 of 1,469 used",72% in Dec ’26
+2025-07-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2525,2183,"1,050 of 1,469 used",72% in Dec ’26
+2025-08-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2540,2259,"1,050 of 1,469 used",72% in Dec ’26
+2025-09-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2554,2278,"1,050 of 1,469 used",72% in Dec ’26
+2025-10-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2570,2350,"1,050 of 1,469 used",72% in Dec ’26
+2025-11-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2584,2476,"1,050 of 1,469 used",72% in Dec ’26
+2025-12-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2598,2520,"1,050 of 1,469 used",72% in Dec ’26
+2026-01-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2614,2488,"1,050 of 1,469 used",72% in Dec ’26
+2026-02-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2628,2299,"1,050 of 1,469 used",72% in Dec ’26
+2026-03-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2643,2348,"1,050 of 1,469 used",72% in Dec ’26
+2026-04-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2658,2492,"1,050 of 1,469 used",72% in Dec ’26
+2026-05-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2672,2422,"1,050 of 1,469 used",72% in Dec ’26
+2026-06-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",2687,2383,"1,050 of 1,469 used",72% in Dec ’26
+2026-07-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1430,1056,"1,050 of 1,469 used",72% in Dec ’26
+2026-08-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1438,1140,"1,050 of 1,469 used",72% in Dec ’26
+2026-09-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1446,1115,"1,050 of 1,469 used",72% in Dec ’26
+2026-10-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1454,1131,"1,050 of 1,469 used",72% in Dec ’26
+2026-11-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1462,1069,"1,050 of 1,469 used",72% in Dec ’26
+2026-12-01,Engineering,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",1469,1050,"1,050 of 1,469 used",72% in Dec ’26
+2025-01-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-02-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-03-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-04-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-05-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-06-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),0,0,298 of 392 used,71% in Dec ’26
+2025-07-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),16,14,298 of 392 used,71% in Dec ’26
+2025-08-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),78,56,298 of 392 used,71% in Dec ’26
+2025-09-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),140,96,298 of 392 used,71% in Dec ’26
+2025-10-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),202,136,298 of 392 used,71% in Dec ’26
+2025-11-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),243,160,298 of 392 used,71% in Dec ’26
+2025-12-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),245,174,298 of 392 used,71% in Dec ’26
+2026-01-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),246,175,298 of 392 used,71% in Dec ’26
+2026-02-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),247,180,298 of 392 used,71% in Dec ’26
+2026-03-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),249,174,298 of 392 used,71% in Dec ’26
+2026-04-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),263,190,298 of 392 used,71% in Dec ’26
+2026-05-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),306,221,298 of 392 used,71% in Dec ’26
+2026-06-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),351,262,298 of 392 used,71% in Dec ’26
+2026-07-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),381,298,298 of 392 used,71% in Dec ’26
+2026-08-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),384,297,298 of 392 used,71% in Dec ’26
+2026-09-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),386,285,298 of 392 used,71% in Dec ’26
+2026-10-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),388,295,298 of 392 used,71% in Dec ’26
+2026-11-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),390,303,298 of 392 used,71% in Dec ’26
+2026-12-01,Engineering,SEAT-M365,Office productivity assistant (Microsoft),392,298,298 of 392 used,71% in Dec ’26
+2025-01-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,385 of 397 used,97% in Dec ’26
+2025-02-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,385 of 397 used,97% in Dec ’26
+2025-03-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,385 of 397 used,97% in Dec ’26
+2025-04-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,385 of 397 used,97% in Dec ’26
+2025-05-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,385 of 397 used,97% in Dec ’26
+2025-06-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),72,70,385 of 397 used,97% in Dec ’26
+2025-07-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),242,231,385 of 397 used,97% in Dec ’26
+2025-08-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),256,234,385 of 397 used,97% in Dec ’26
+2025-09-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),259,242,385 of 397 used,97% in Dec ’26
+2025-10-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),261,245,385 of 397 used,97% in Dec ’26
+2025-11-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),263,252,385 of 397 used,97% in Dec ’26
+2025-12-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),266,248,385 of 397 used,97% in Dec ’26
+2026-01-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),284,266,385 of 397 used,97% in Dec ’26
+2026-02-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),334,298,385 of 397 used,97% in Dec ’26
+2026-03-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),366,309,385 of 397 used,97% in Dec ’26
+2026-04-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),369,321,385 of 397 used,97% in Dec ’26
+2026-05-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),373,330,385 of 397 used,97% in Dec ’26
+2026-06-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),376,357,385 of 397 used,97% in Dec ’26
+2026-07-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),379,368,385 of 397 used,97% in Dec ’26
+2026-08-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),383,372,385 of 397 used,97% in Dec ’26
+2026-09-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),386,368,385 of 397 used,97% in Dec ’26
+2026-10-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),390,378,385 of 397 used,97% in Dec ’26
+2026-11-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),394,382,385 of 397 used,97% in Dec ’26
+2026-12-01,Data & Analytics,SEAT-CHAT-ANT,Chat assistant (Anthropic),397,385,385 of 397 used,97% in Dec ’26
+2025-01-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,337 of 358 used,94% in Dec ’26
+2025-02-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),80,74,337 of 358 used,94% in Dec ’26
+2025-03-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),81,74,337 of 358 used,94% in Dec ’26
+2025-04-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),100,93,337 of 358 used,94% in Dec ’26
+2025-05-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),170,106,337 of 358 used,94% in Dec ’26
+2025-06-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),244,159,337 of 358 used,94% in Dec ’26
+2025-07-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),295,199,337 of 358 used,94% in Dec ’26
+2025-08-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),298,205,337 of 358 used,94% in Dec ’26
+2025-09-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),302,209,337 of 358 used,94% in Dec ’26
+2025-10-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),304,212,337 of 358 used,94% in Dec ’26
+2025-11-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),307,223,337 of 358 used,94% in Dec ’26
+2025-12-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),311,238,337 of 358 used,94% in Dec ’26
+2026-01-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),317,233,337 of 358 used,94% in Dec ’26
+2026-02-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),333,252,337 of 358 used,94% in Dec ’26
+2026-03-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),346,270,337 of 358 used,94% in Dec ’26
+2026-04-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),361,281,337 of 358 used,94% in Dec ’26
+2026-05-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),373,294,337 of 358 used,94% in Dec ’26
+2026-06-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),376,288,337 of 358 used,94% in Dec ’26
+2026-07-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),324,305,337 of 358 used,94% in Dec ’26
+2026-08-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),344,324,337 of 358 used,94% in Dec ’26
+2026-09-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),356,335,337 of 358 used,94% in Dec ’26
+2026-10-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),346,326,337 of 358 used,94% in Dec ’26
+2026-11-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),352,332,337 of 358 used,94% in Dec ’26
+2026-12-01,Data & Analytics,SEAT-CHAT-OAI,Chat assistant (OpenAI),358,337,337 of 358 used,94% in Dec ’26
+2025-01-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",198,175,115 of 149 used,72% in Dec ’26
+2025-02-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",200,186,115 of 149 used,72% in Dec ’26
+2025-03-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",202,196,115 of 149 used,72% in Dec ’26
+2025-04-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",204,178,115 of 149 used,72% in Dec ’26
+2025-05-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",206,200,115 of 149 used,72% in Dec ’26
+2025-06-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",209,203,115 of 149 used,72% in Dec ’26
+2025-07-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",211,194,115 of 149 used,72% in Dec ’26
+2025-08-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",213,192,115 of 149 used,72% in Dec ’26
+2025-09-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",216,195,115 of 149 used,72% in Dec ’26
+2025-10-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",218,199,115 of 149 used,72% in Dec ’26
+2025-11-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",220,204,115 of 149 used,72% in Dec ’26
+2025-12-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",222,211,115 of 149 used,72% in Dec ’26
+2026-01-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",224,203,115 of 149 used,72% in Dec ’26
+2026-02-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",226,219,115 of 149 used,72% in Dec ’26
+2026-03-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",228,213,115 of 149 used,72% in Dec ’26
+2026-04-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",230,205,115 of 149 used,72% in Dec ’26
+2026-05-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",233,213,115 of 149 used,72% in Dec ’26
+2026-06-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",235,211,115 of 149 used,72% in Dec ’26
+2026-07-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",142,113,115 of 149 used,72% in Dec ’26
+2026-08-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",144,113,115 of 149 used,72% in Dec ’26
+2026-09-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",145,108,115 of 149 used,72% in Dec ’26
+2026-10-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",146,116,115 of 149 used,72% in Dec ’26
+2026-11-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",148,122,115 of 149 used,72% in Dec ’26
+2026-12-01,Data & Analytics,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",149,115,115 of 149 used,72% in Dec ’26
+2025-01-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-02-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-03-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-04-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-05-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-06-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),0,0,113 of 149 used,71% in Dec ’26
+2025-07-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),6,5,113 of 149 used,71% in Dec ’26
+2025-08-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),28,19,113 of 149 used,71% in Dec ’26
+2025-09-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),50,33,113 of 149 used,71% in Dec ’26
+2025-10-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),73,53,113 of 149 used,71% in Dec ’26
+2025-11-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),88,63,113 of 149 used,71% in Dec ’26
+2025-12-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),89,68,113 of 149 used,71% in Dec ’26
+2026-01-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),90,64,113 of 149 used,71% in Dec ’26
+2026-02-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),91,66,113 of 149 used,71% in Dec ’26
+2026-03-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),91,66,113 of 149 used,71% in Dec ’26
+2026-04-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),97,74,113 of 149 used,71% in Dec ’26
+2026-05-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),113,86,113 of 149 used,71% in Dec ’26
+2026-06-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),131,97,113 of 149 used,71% in Dec ’26
+2026-07-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),142,111,113 of 149 used,71% in Dec ’26
+2026-08-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),144,118,113 of 149 used,71% in Dec ’26
+2026-09-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),145,112,113 of 149 used,71% in Dec ’26
+2026-10-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),146,112,113 of 149 used,71% in Dec ’26
+2026-11-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),148,117,113 of 149 used,71% in Dec ’26
+2026-12-01,Data & Analytics,SEAT-M365,Office productivity assistant (Microsoft),149,113,113 of 149 used,71% in Dec ’26
+2025-01-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,386 of 398 used,97% in Dec ’26
+2025-02-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,386 of 398 used,97% in Dec ’26
+2025-03-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,386 of 398 used,97% in Dec ’26
+2025-04-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,386 of 398 used,97% in Dec ’26
+2025-05-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,386 of 398 used,97% in Dec ’26
+2025-06-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),81,72,386 of 398 used,97% in Dec ’26
+2025-07-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),269,245,386 of 398 used,97% in Dec ’26
+2025-08-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),283,256,386 of 398 used,97% in Dec ’26
+2025-09-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),285,246,386 of 398 used,97% in Dec ’26
+2025-10-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),287,261,386 of 398 used,97% in Dec ’26
+2025-11-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),289,263,386 of 398 used,97% in Dec ’26
+2025-12-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),290,261,386 of 398 used,97% in Dec ’26
+2026-01-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),306,276,386 of 398 used,97% in Dec ’26
+2026-02-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),349,303,386 of 398 used,97% in Dec ’26
+2026-03-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),377,321,386 of 398 used,97% in Dec ’26
+2026-04-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),379,354,386 of 398 used,97% in Dec ’26
+2026-05-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),382,356,386 of 398 used,97% in Dec ’26
+2026-06-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),384,339,386 of 398 used,97% in Dec ’26
+2026-07-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),386,354,386 of 398 used,97% in Dec ’26
+2026-08-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),388,376,386 of 398 used,97% in Dec ’26
+2026-09-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),391,363,386 of 398 used,97% in Dec ’26
+2026-10-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),393,374,386 of 398 used,97% in Dec ’26
+2026-11-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),396,360,386 of 398 used,97% in Dec ’26
+2026-12-01,Product,SEAT-CHAT-ANT,Chat assistant (Anthropic),398,386,386 of 398 used,97% in Dec ’26
+2025-01-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,383 of 406 used,94% in Dec ’26
+2025-02-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),74,65,383 of 406 used,94% in Dec ’26
+2025-03-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),75,69,383 of 406 used,94% in Dec ’26
+2025-04-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),100,86,383 of 406 used,94% in Dec ’26
+2025-05-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),193,120,383 of 406 used,94% in Dec ’26
+2025-06-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),291,181,383 of 406 used,94% in Dec ’26
+2025-07-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),358,228,383 of 406 used,94% in Dec ’26
+2025-08-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),360,228,383 of 406 used,94% in Dec ’26
+2025-09-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),363,244,383 of 406 used,94% in Dec ’26
+2025-10-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),365,241,383 of 406 used,94% in Dec ’26
+2025-11-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),368,255,383 of 406 used,94% in Dec ’26
+2025-12-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),370,259,383 of 406 used,94% in Dec ’26
+2026-01-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),377,268,383 of 406 used,94% in Dec ’26
+2026-02-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),393,283,383 of 406 used,94% in Dec ’26
+2026-03-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),408,293,383 of 406 used,94% in Dec ’26
+2026-04-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),425,320,383 of 406 used,94% in Dec ’26
+2026-05-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),436,336,383 of 406 used,94% in Dec ’26
+2026-06-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),438,332,383 of 406 used,94% in Dec ’26
+2026-07-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),374,352,383 of 406 used,94% in Dec ’26
+2026-08-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),371,350,383 of 406 used,94% in Dec ’26
+2026-09-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),401,378,383 of 406 used,94% in Dec ’26
+2026-10-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),398,375,383 of 406 used,94% in Dec ’26
+2026-11-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),400,377,383 of 406 used,94% in Dec ’26
+2026-12-01,Product,SEAT-CHAT-OAI,Chat assistant (OpenAI),406,383,383 of 406 used,94% in Dec ’26
+2025-01-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-02-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-03-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-04-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-05-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-06-01,Product,SEAT-M365,Office productivity assistant (Microsoft),0,0,218 of 284 used,71% in Dec ’26
+2025-07-01,Product,SEAT-M365,Office productivity assistant (Microsoft),10,9,218 of 284 used,71% in Dec ’26
+2025-08-01,Product,SEAT-M365,Office productivity assistant (Microsoft),50,33,218 of 284 used,71% in Dec ’26
+2025-09-01,Product,SEAT-M365,Office productivity assistant (Microsoft),91,61,218 of 284 used,71% in Dec ’26
+2025-10-01,Product,SEAT-M365,Office productivity assistant (Microsoft),130,89,218 of 284 used,71% in Dec ’26
+2025-11-01,Product,SEAT-M365,Office productivity assistant (Microsoft),158,106,218 of 284 used,71% in Dec ’26
+2025-12-01,Product,SEAT-M365,Office productivity assistant (Microsoft),158,108,218 of 284 used,71% in Dec ’26
+2026-01-01,Product,SEAT-M365,Office productivity assistant (Microsoft),160,112,218 of 284 used,71% in Dec ’26
+2026-02-01,Product,SEAT-M365,Office productivity assistant (Microsoft),160,105,218 of 284 used,71% in Dec ’26
+2026-03-01,Product,SEAT-M365,Office productivity assistant (Microsoft),161,116,218 of 284 used,71% in Dec ’26
+2026-04-01,Product,SEAT-M365,Office productivity assistant (Microsoft),173,123,218 of 284 used,71% in Dec ’26
+2026-05-01,Product,SEAT-M365,Office productivity assistant (Microsoft),211,146,218 of 284 used,71% in Dec ’26
+2026-06-01,Product,SEAT-M365,Office productivity assistant (Microsoft),250,164,218 of 284 used,71% in Dec ’26
+2026-07-01,Product,SEAT-M365,Office productivity assistant (Microsoft),276,208,218 of 284 used,71% in Dec ’26
+2026-08-01,Product,SEAT-M365,Office productivity assistant (Microsoft),278,203,218 of 284 used,71% in Dec ’26
+2026-09-01,Product,SEAT-M365,Office productivity assistant (Microsoft),279,199,218 of 284 used,71% in Dec ’26
+2026-10-01,Product,SEAT-M365,Office productivity assistant (Microsoft),280,217,218 of 284 used,71% in Dec ’26
+2026-11-01,Product,SEAT-M365,Office productivity assistant (Microsoft),282,205,218 of 284 used,71% in Dec ’26
+2026-12-01,Product,SEAT-M365,Office productivity assistant (Microsoft),284,218,218 of 284 used,71% in Dec ’26
+2025-01-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-02-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-03-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-04-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-05-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-06-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-07-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-08-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-09-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-10-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-11-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2025-12-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,213 of 221 used,97% in Dec ’26
+2026-01-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),35,33,213 of 221 used,97% in Dec ’26
+2026-02-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),144,130,213 of 221 used,97% in Dec ’26
+2026-03-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),212,186,213 of 221 used,97% in Dec ’26
+2026-04-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),213,195,213 of 221 used,97% in Dec ’26
+2026-05-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),214,199,213 of 221 used,97% in Dec ’26
+2026-06-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),215,202,213 of 221 used,97% in Dec ’26
+2026-07-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),216,204,213 of 221 used,97% in Dec ’26
+2026-08-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),217,209,213 of 221 used,97% in Dec ’26
+2026-09-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),218,211,213 of 221 used,97% in Dec ’26
+2026-10-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),219,212,213 of 221 used,97% in Dec ’26
+2026-11-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),220,208,213 of 221 used,97% in Dec ’26
+2026-12-01,Marketing,SEAT-CHAT-ANT,Chat assistant (Anthropic),221,213,213 of 221 used,97% in Dec ’26
+2025-01-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,529 of 561 used,94% in Dec ’26
+2025-02-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),66,62,529 of 561 used,94% in Dec ’26
+2025-03-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),67,63,529 of 561 used,94% in Dec ’26
+2025-04-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),103,98,529 of 561 used,94% in Dec ’26
+2025-05-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),238,155,529 of 561 used,94% in Dec ’26
+2025-06-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),379,242,529 of 561 used,94% in Dec ’26
+2025-07-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),476,325,529 of 561 used,94% in Dec ’26
+2025-08-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),478,319,529 of 561 used,94% in Dec ’26
+2025-09-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),480,334,529 of 561 used,94% in Dec ’26
+2025-10-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),483,342,529 of 561 used,94% in Dec ’26
+2025-11-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),485,348,529 of 561 used,94% in Dec ’26
+2025-12-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),488,352,529 of 561 used,94% in Dec ’26
+2026-01-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),496,360,529 of 561 used,94% in Dec ’26
+2026-02-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),517,376,529 of 561 used,94% in Dec ’26
+2026-03-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),536,424,529 of 561 used,94% in Dec ’26
+2026-04-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),557,435,529 of 561 used,94% in Dec ’26
+2026-05-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),571,468,529 of 561 used,94% in Dec ’26
+2026-06-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),574,462,529 of 561 used,94% in Dec ’26
+2026-07-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),471,444,529 of 561 used,94% in Dec ’26
+2026-08-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),522,492,529 of 561 used,94% in Dec ’26
+2026-09-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),503,474,529 of 561 used,94% in Dec ’26
+2026-10-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),553,521,529 of 561 used,94% in Dec ’26
+2026-11-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),516,486,529 of 561 used,94% in Dec ’26
+2026-12-01,Marketing,SEAT-CHAT-OAI,Chat assistant (OpenAI),561,529,529 of 561 used,94% in Dec ’26
+2025-01-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),0,0,352 of 443 used,71% in Dec ’26
+2025-02-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),0,0,352 of 443 used,71% in Dec ’26
+2025-03-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),33,31,352 of 443 used,71% in Dec ’26
+2025-04-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),33,30,352 of 443 used,71% in Dec ’26
+2025-05-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),34,31,352 of 443 used,71% in Dec ’26
+2025-06-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),34,31,352 of 443 used,71% in Dec ’26
+2025-07-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),50,48,352 of 443 used,71% in Dec ’26
+2025-08-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),112,73,352 of 443 used,71% in Dec ’26
+2025-09-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),174,119,352 of 443 used,71% in Dec ’26
+2025-10-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),236,164,352 of 443 used,71% in Dec ’26
+2025-11-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),277,198,352 of 443 used,71% in Dec ’26
+2025-12-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),279,206,352 of 443 used,71% in Dec ’26
+2026-01-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),280,207,352 of 443 used,71% in Dec ’26
+2026-02-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),282,207,352 of 443 used,71% in Dec ’26
+2026-03-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),283,203,352 of 443 used,71% in Dec ’26
+2026-04-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),299,217,352 of 443 used,71% in Dec ’26
+2026-05-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),347,259,352 of 443 used,71% in Dec ’26
+2026-06-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),398,293,352 of 443 used,71% in Dec ’26
+2026-07-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),433,341,352 of 443 used,71% in Dec ’26
+2026-08-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),434,327,352 of 443 used,71% in Dec ’26
+2026-09-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),437,310,352 of 443 used,71% in Dec ’26
+2026-10-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),439,339,352 of 443 used,71% in Dec ’26
+2026-11-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),441,351,352 of 443 used,71% in Dec ’26
+2026-12-01,Marketing,SEAT-M365,Office productivity assistant (Microsoft),443,352,352 of 443 used,71% in Dec ’26
+2025-01-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,859 of 911 used,94% in Dec ’26
+2025-02-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,859 of 911 used,94% in Dec ’26
+2025-03-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,859 of 911 used,94% in Dec ’26
+2025-04-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),98,73,859 of 911 used,94% in Dec ’26
+2025-05-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),464,244,859 of 911 used,94% in Dec ’26
+2025-06-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),841,420,859 of 911 used,94% in Dec ’26
+2025-07-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1093,558,859 of 911 used,94% in Dec ’26
+2025-08-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1089,616,859 of 911 used,94% in Dec ’26
+2025-09-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1086,656,859 of 911 used,94% in Dec ’26
+2025-10-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1082,603,859 of 911 used,94% in Dec ’26
+2025-11-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1078,641,859 of 911 used,94% in Dec ’26
+2025-12-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1075,617,859 of 911 used,94% in Dec ’26
+2026-01-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1087,644,859 of 911 used,94% in Dec ’26
+2026-02-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1134,698,859 of 911 used,94% in Dec ’26
+2026-03-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1175,743,859 of 911 used,94% in Dec ’26
+2026-04-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1220,755,859 of 911 used,94% in Dec ’26
+2026-05-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1249,818,859 of 911 used,94% in Dec ’26
+2026-06-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),1244,821,859 of 911 used,94% in Dec ’26
+2026-07-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),833,785,859 of 911 used,94% in Dec ’26
+2026-08-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),860,811,859 of 911 used,94% in Dec ’26
+2026-09-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),870,820,859 of 911 used,94% in Dec ’26
+2026-10-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),927,874,859 of 911 used,94% in Dec ’26
+2026-11-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),900,849,859 of 911 used,94% in Dec ’26
+2026-12-01,Customer Support,SEAT-CHAT-OAI,Chat assistant (OpenAI),911,859,859 of 911 used,94% in Dec ’26
+2025-01-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-02-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-03-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-04-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-05-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-06-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),0,0,246 of 375 used,71% in Dec ’26
+2025-07-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),13,10,246 of 375 used,71% in Dec ’26
+2025-08-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),64,34,246 of 375 used,71% in Dec ’26
+2025-09-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),115,62,246 of 375 used,71% in Dec ’26
+2025-10-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),164,95,246 of 375 used,71% in Dec ’26
+2025-11-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),196,110,246 of 375 used,71% in Dec ’26
+2025-12-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),195,117,246 of 375 used,71% in Dec ’26
+2026-01-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),195,114,246 of 375 used,71% in Dec ’26
+2026-02-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),194,118,246 of 375 used,71% in Dec ’26
+2026-03-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),193,117,246 of 375 used,71% in Dec ’26
+2026-04-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),212,122,246 of 375 used,71% in Dec ’26
+2026-05-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),275,166,246 of 375 used,71% in Dec ’26
+2026-06-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),340,210,246 of 375 used,71% in Dec ’26
+2026-07-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),381,231,246 of 375 used,71% in Dec ’26
+2026-08-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),380,230,246 of 375 used,71% in Dec ’26
+2026-09-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),379,243,246 of 375 used,71% in Dec ’26
+2026-10-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),377,231,246 of 375 used,71% in Dec ’26
+2026-11-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),376,242,246 of 375 used,71% in Dec ’26
+2026-12-01,Customer Support,SEAT-M365,Office productivity assistant (Microsoft),375,246,246 of 375 used,71% in Dec ’26
+2025-01-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,373 of 396 used,94% in Dec ’26
+2025-02-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,373 of 396 used,94% in Dec ’26
+2025-03-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,373 of 396 used,94% in Dec ’26
+2025-04-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),34,31,373 of 396 used,94% in Dec ’26
+2025-05-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),161,95,373 of 396 used,94% in Dec ’26
+2025-06-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),293,174,373 of 396 used,94% in Dec ’26
+2025-07-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),383,230,373 of 396 used,94% in Dec ’26
+2025-08-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),384,251,373 of 396 used,94% in Dec ’26
+2025-09-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),385,242,373 of 396 used,94% in Dec ’26
+2025-10-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),386,235,373 of 396 used,94% in Dec ’26
+2025-11-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),386,253,373 of 396 used,94% in Dec ’26
+2025-12-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),387,258,373 of 396 used,94% in Dec ’26
+2026-01-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),393,268,373 of 396 used,94% in Dec ’26
+2026-02-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),408,284,373 of 396 used,94% in Dec ’26
+2026-03-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),422,284,373 of 396 used,94% in Dec ’26
+2026-04-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),437,299,373 of 396 used,94% in Dec ’26
+2026-05-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),447,337,373 of 396 used,94% in Dec ’26
+2026-06-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),449,316,373 of 396 used,94% in Dec ’26
+2026-07-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),339,319,373 of 396 used,94% in Dec ’26
+2026-08-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),367,346,373 of 396 used,94% in Dec ’26
+2026-09-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),357,336,373 of 396 used,94% in Dec ’26
+2026-10-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),376,354,373 of 396 used,94% in Dec ’26
+2026-11-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),382,360,373 of 396 used,94% in Dec ’26
+2026-12-01,IT,SEAT-CHAT-OAI,Chat assistant (OpenAI),396,373,373 of 396 used,94% in Dec ’26
+2025-01-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",162,139,82 of 114 used,72% in Dec ’26
+2025-02-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",162,144,82 of 114 used,72% in Dec ’26
+2025-03-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",163,138,82 of 114 used,72% in Dec ’26
+2025-04-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",163,137,82 of 114 used,72% in Dec ’26
+2025-05-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",164,143,82 of 114 used,72% in Dec ’26
+2025-06-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",164,138,82 of 114 used,72% in Dec ’26
+2025-07-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",164,138,82 of 114 used,72% in Dec ’26
+2025-08-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",165,138,82 of 114 used,72% in Dec ’26
+2025-09-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",165,130,82 of 114 used,72% in Dec ’26
+2025-10-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",165,147,82 of 114 used,72% in Dec ’26
+2025-11-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",166,138,82 of 114 used,72% in Dec ’26
+2025-12-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",166,139,82 of 114 used,72% in Dec ’26
+2026-01-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",166,145,82 of 114 used,72% in Dec ’26
+2026-02-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",167,146,82 of 114 used,72% in Dec ’26
+2026-03-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",167,145,82 of 114 used,72% in Dec ’26
+2026-04-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",167,139,82 of 114 used,72% in Dec ’26
+2026-05-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",168,142,82 of 114 used,72% in Dec ’26
+2026-06-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",168,140,82 of 114 used,72% in Dec ’26
+2026-07-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",112,80,82 of 114 used,72% in Dec ’26
+2026-08-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",113,80,82 of 114 used,72% in Dec ’26
+2026-09-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",113,83,82 of 114 used,72% in Dec ’26
+2026-10-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",113,82,82 of 114 used,72% in Dec ’26
+2026-11-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",113,82,82 of 114 used,72% in Dec ’26
+2026-12-01,IT,SEAT-IDE,"IDE code assistant (GitHub, Microsoft)",114,82,82 of 114 used,72% in Dec ’26
+2025-01-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-02-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-03-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-04-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-05-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-06-01,IT,SEAT-M365,Office productivity assistant (Microsoft),0,0,199 of 256 used,71% in Dec ’26
+2025-07-01,IT,SEAT-M365,Office productivity assistant (Microsoft),11,9,199 of 256 used,71% in Dec ’26
+2025-08-01,IT,SEAT-M365,Office productivity assistant (Microsoft),54,33,199 of 256 used,71% in Dec ’26
+2025-09-01,IT,SEAT-M365,Office productivity assistant (Microsoft),96,60,199 of 256 used,71% in Dec ’26
+2025-10-01,IT,SEAT-M365,Office productivity assistant (Microsoft),138,86,199 of 256 used,71% in Dec ’26
+2025-11-01,IT,SEAT-M365,Office productivity assistant (Microsoft),166,110,199 of 256 used,71% in Dec ’26
+2025-12-01,IT,SEAT-M365,Office productivity assistant (Microsoft),166,108,199 of 256 used,71% in Dec ’26
+2026-01-01,IT,SEAT-M365,Office productivity assistant (Microsoft),166,104,199 of 256 used,71% in Dec ’26
+2026-02-01,IT,SEAT-M365,Office productivity assistant (Microsoft),167,110,199 of 256 used,71% in Dec ’26
+2026-03-01,IT,SEAT-M365,Office productivity assistant (Microsoft),167,113,199 of 256 used,71% in Dec ’26
+2026-04-01,IT,SEAT-M365,Office productivity assistant (Microsoft),176,119,199 of 256 used,71% in Dec ’26
+2026-05-01,IT,SEAT-M365,Office productivity assistant (Microsoft),204,138,199 of 256 used,71% in Dec ’26
+2026-06-01,IT,SEAT-M365,Office productivity assistant (Microsoft),234,154,199 of 256 used,71% in Dec ’26
+2026-07-01,IT,SEAT-M365,Office productivity assistant (Microsoft),253,173,199 of 256 used,71% in Dec ’26
+2026-08-01,IT,SEAT-M365,Office productivity assistant (Microsoft),253,180,199 of 256 used,71% in Dec ’26
+2026-09-01,IT,SEAT-M365,Office productivity assistant (Microsoft),254,183,199 of 256 used,71% in Dec ’26
+2026-10-01,IT,SEAT-M365,Office productivity assistant (Microsoft),255,187,199 of 256 used,71% in Dec ’26
+2026-11-01,IT,SEAT-M365,Office productivity assistant (Microsoft),255,178,199 of 256 used,71% in Dec ’26
+2026-12-01,IT,SEAT-M365,Office productivity assistant (Microsoft),256,199,199 of 256 used,71% in Dec ’26
+2025-01-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,509 of 540 used,94% in Dec ’26
+2025-02-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,509 of 540 used,94% in Dec ’26
+2025-03-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,509 of 540 used,94% in Dec ’26
+2025-04-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),50,34,509 of 540 used,94% in Dec ’26
+2025-05-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),239,113,509 of 540 used,94% in Dec ’26
+2025-06-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),435,218,509 of 540 used,94% in Dec ’26
+2025-07-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),568,304,509 of 540 used,94% in Dec ’26
+2025-08-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),569,291,509 of 540 used,94% in Dec ’26
+2025-09-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),570,280,509 of 540 used,94% in Dec ’26
+2025-10-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),571,311,509 of 540 used,94% in Dec ’26
+2025-11-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),572,318,509 of 540 used,94% in Dec ’26
+2025-12-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),573,313,509 of 540 used,94% in Dec ’26
+2026-01-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),587,334,509 of 540 used,94% in Dec ’26
+2026-02-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),631,353,509 of 540 used,94% in Dec ’26
+2026-03-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),670,389,509 of 540 used,94% in Dec ’26
+2026-04-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),714,421,509 of 540 used,94% in Dec ’26
+2026-05-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),742,434,509 of 540 used,94% in Dec ’26
+2026-06-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),744,465,509 of 540 used,94% in Dec ’26
+2026-07-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),493,465,509 of 540 used,94% in Dec ’26
+2026-08-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),529,499,509 of 540 used,94% in Dec ’26
+2026-09-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),537,506,509 of 540 used,94% in Dec ’26
+2026-10-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),528,498,509 of 540 used,94% in Dec ’26
+2026-11-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),526,496,509 of 540 used,94% in Dec ’26
+2026-12-01,Operations,SEAT-CHAT-OAI,Chat assistant (OpenAI),540,509,509 of 540 used,94% in Dec ’26
+2025-01-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-02-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-03-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-04-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-05-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-06-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),0,0,345 of 584 used,71% in Dec ’26
+2025-07-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),22,17,345 of 584 used,71% in Dec ’26
+2025-08-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),106,55,345 of 584 used,71% in Dec ’26
+2025-09-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),190,97,345 of 584 used,71% in Dec ’26
+2025-10-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),272,153,345 of 584 used,71% in Dec ’26
+2025-11-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),327,181,345 of 584 used,71% in Dec ’26
+2025-12-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),327,177,345 of 584 used,71% in Dec ’26
+2026-01-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),328,181,345 of 584 used,71% in Dec ’26
+2026-02-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),328,184,345 of 584 used,71% in Dec ’26
+2026-03-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),329,189,345 of 584 used,71% in Dec ’26
+2026-04-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),354,191,345 of 584 used,71% in Dec ’26
+2026-05-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),437,239,345 of 584 used,71% in Dec ’26
+2026-06-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),523,302,345 of 584 used,71% in Dec ’26
+2026-07-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),580,335,345 of 584 used,71% in Dec ’26
+2026-08-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),580,338,345 of 584 used,71% in Dec ’26
+2026-09-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),581,344,345 of 584 used,71% in Dec ’26
+2026-10-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),582,335,345 of 584 used,71% in Dec ’26
+2026-11-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),583,353,345 of 584 used,71% in Dec ’26
+2026-12-01,Operations,SEAT-M365,Office productivity assistant (Microsoft),584,345,345 of 584 used,71% in Dec ’26
+2025-01-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,300 of 318 used,94% in Dec ’26
+2025-02-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,300 of 318 used,94% in Dec ’26
+2025-03-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,300 of 318 used,94% in Dec ’26
+2025-04-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),27,24,300 of 318 used,94% in Dec ’26
+2025-05-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),128,75,300 of 318 used,94% in Dec ’26
+2025-06-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),233,138,300 of 318 used,94% in Dec ’26
+2025-07-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),305,179,300 of 318 used,94% in Dec ’26
+2025-08-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),307,192,300 of 318 used,94% in Dec ’26
+2025-09-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),308,201,300 of 318 used,94% in Dec ’26
+2025-10-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),309,201,300 of 318 used,94% in Dec ’26
+2025-11-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),310,203,300 of 318 used,94% in Dec ’26
+2025-12-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),312,193,300 of 318 used,94% in Dec ’26
+2026-01-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),316,205,300 of 318 used,94% in Dec ’26
+2026-02-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),329,218,300 of 318 used,94% in Dec ’26
+2026-03-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),341,225,300 of 318 used,94% in Dec ’26
+2026-04-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),353,242,300 of 318 used,94% in Dec ’26
+2026-05-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),362,256,300 of 318 used,94% in Dec ’26
+2026-06-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),364,245,300 of 318 used,94% in Dec ’26
+2026-07-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),275,259,300 of 318 used,94% in Dec ’26
+2026-08-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),286,269,300 of 318 used,94% in Dec ’26
+2026-09-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),307,289,300 of 318 used,94% in Dec ’26
+2026-10-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),288,271,300 of 318 used,94% in Dec ’26
+2026-11-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),294,277,300 of 318 used,94% in Dec ’26
+2026-12-01,Finance,SEAT-CHAT-OAI,Chat assistant (OpenAI),318,300,300 of 318 used,94% in Dec ’26
+2025-01-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),0,0,275 of 395 used,71% in Dec ’26
+2025-02-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),0,0,275 of 395 used,71% in Dec ’26
+2025-03-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),43,38,275 of 395 used,71% in Dec ’26
+2025-04-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),43,37,275 of 395 used,71% in Dec ’26
+2025-05-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),43,34,275 of 395 used,71% in Dec ’26
+2025-06-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),43,34,275 of 395 used,71% in Dec ’26
+2025-07-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),58,47,275 of 395 used,71% in Dec ’26
+2025-08-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),115,68,275 of 395 used,71% in Dec ’26
+2025-09-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),172,108,275 of 395 used,71% in Dec ’26
+2025-10-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),228,137,275 of 395 used,71% in Dec ’26
+2025-11-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),266,166,275 of 395 used,71% in Dec ’26
+2025-12-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),267,166,275 of 395 used,71% in Dec ’26
+2026-01-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),268,172,275 of 395 used,71% in Dec ’26
+2026-02-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),269,176,275 of 395 used,71% in Dec ’26
+2026-03-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),270,182,275 of 395 used,71% in Dec ’26
+2026-04-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),282,177,275 of 395 used,71% in Dec ’26
+2026-05-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),321,216,275 of 395 used,71% in Dec ’26
+2026-06-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),361,239,275 of 395 used,71% in Dec ’26
+2026-07-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),388,263,275 of 395 used,71% in Dec ’26
+2026-08-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),389,256,275 of 395 used,71% in Dec ’26
+2026-09-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),391,259,275 of 395 used,71% in Dec ’26
+2026-10-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),393,261,275 of 395 used,71% in Dec ’26
+2026-11-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),394,273,275 of 395 used,71% in Dec ’26
+2026-12-01,Finance,SEAT-M365,Office productivity assistant (Microsoft),395,275,275 of 395 used,71% in Dec ’26
+2025-01-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,198 of 210 used,94% in Dec ’26
+2025-02-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,198 of 210 used,94% in Dec ’26
+2025-03-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,198 of 210 used,94% in Dec ’26
+2025-04-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),19,15,198 of 210 used,94% in Dec ’26
+2025-05-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),92,52,198 of 210 used,94% in Dec ’26
+2025-06-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),167,94,198 of 210 used,94% in Dec ’26
+2025-07-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),219,122,198 of 210 used,94% in Dec ’26
+2025-08-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),220,132,198 of 210 used,94% in Dec ’26
+2025-09-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),220,133,198 of 210 used,94% in Dec ’26
+2025-10-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),221,137,198 of 210 used,94% in Dec ’26
+2025-11-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),222,142,198 of 210 used,94% in Dec ’26
+2025-12-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),223,139,198 of 210 used,94% in Dec ’26
+2026-01-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),227,141,198 of 210 used,94% in Dec ’26
+2026-02-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),236,157,198 of 210 used,94% in Dec ’26
+2026-03-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),244,168,198 of 210 used,94% in Dec ’26
+2026-04-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),253,164,198 of 210 used,94% in Dec ’26
+2026-05-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),259,172,198 of 210 used,94% in Dec ’26
+2026-06-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),260,184,198 of 210 used,94% in Dec ’26
+2026-07-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),198,186,198 of 210 used,94% in Dec ’26
+2026-08-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),194,183,198 of 210 used,94% in Dec ’26
+2026-09-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),201,189,198 of 210 used,94% in Dec ’26
+2026-10-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),207,195,198 of 210 used,94% in Dec ’26
+2026-11-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),211,199,198 of 210 used,94% in Dec ’26
+2026-12-01,HR,SEAT-CHAT-OAI,Chat assistant (OpenAI),210,198,198 of 210 used,94% in Dec ’26
+2025-01-01,HR,SEAT-M365,Office productivity assistant (Microsoft),0,0,198 of 282 used,71% in Dec ’26
+2025-02-01,HR,SEAT-M365,Office productivity assistant (Microsoft),0,0,198 of 282 used,71% in Dec ’26
+2025-03-01,HR,SEAT-M365,Office productivity assistant (Microsoft),31,25,198 of 282 used,71% in Dec ’26
+2025-04-01,HR,SEAT-M365,Office productivity assistant (Microsoft),31,25,198 of 282 used,71% in Dec ’26
+2025-05-01,HR,SEAT-M365,Office productivity assistant (Microsoft),31,26,198 of 282 used,71% in Dec ’26
+2025-06-01,HR,SEAT-M365,Office productivity assistant (Microsoft),31,25,198 of 282 used,71% in Dec ’26
+2025-07-01,HR,SEAT-M365,Office productivity assistant (Microsoft),42,33,198 of 282 used,71% in Dec ’26
+2025-08-01,HR,SEAT-M365,Office productivity assistant (Microsoft),82,48,198 of 282 used,71% in Dec ’26
+2025-09-01,HR,SEAT-M365,Office productivity assistant (Microsoft),123,76,198 of 282 used,71% in Dec ’26
+2025-10-01,HR,SEAT-M365,Office productivity assistant (Microsoft),163,106,198 of 282 used,71% in Dec ’26
+2025-11-01,HR,SEAT-M365,Office productivity assistant (Microsoft),190,122,198 of 282 used,71% in Dec ’26
+2025-12-01,HR,SEAT-M365,Office productivity assistant (Microsoft),191,110,198 of 282 used,71% in Dec ’26
+2026-01-01,HR,SEAT-M365,Office productivity assistant (Microsoft),192,123,198 of 282 used,71% in Dec ’26
+2026-02-01,HR,SEAT-M365,Office productivity assistant (Microsoft),193,124,198 of 282 used,71% in Dec ’26
+2026-03-01,HR,SEAT-M365,Office productivity assistant (Microsoft),193,126,198 of 282 used,71% in Dec ’26
+2026-04-01,HR,SEAT-M365,Office productivity assistant (Microsoft),202,133,198 of 282 used,71% in Dec ’26
+2026-05-01,HR,SEAT-M365,Office productivity assistant (Microsoft),229,147,198 of 282 used,71% in Dec ’26
+2026-06-01,HR,SEAT-M365,Office productivity assistant (Microsoft),258,165,198 of 282 used,71% in Dec ’26
+2026-07-01,HR,SEAT-M365,Office productivity assistant (Microsoft),277,177,198 of 282 used,71% in Dec ’26
+2026-08-01,HR,SEAT-M365,Office productivity assistant (Microsoft),278,178,198 of 282 used,71% in Dec ’26
+2026-09-01,HR,SEAT-M365,Office productivity assistant (Microsoft),280,179,198 of 282 used,71% in Dec ’26
+2026-10-01,HR,SEAT-M365,Office productivity assistant (Microsoft),280,195,198 of 282 used,71% in Dec ’26
+2026-11-01,HR,SEAT-M365,Office productivity assistant (Microsoft),281,188,198 of 282 used,71% in Dec ’26
+2026-12-01,HR,SEAT-M365,Office productivity assistant (Microsoft),282,198,198 of 282 used,71% in Dec ’26
+2025-01-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,20 of 22 used,97% in Dec ’26
+2025-02-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,20 of 22 used,97% in Dec ’26
+2025-03-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,20 of 22 used,97% in Dec ’26
+2025-04-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,20 of 22 used,97% in Dec ’26
+2025-05-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),0,0,20 of 22 used,97% in Dec ’26
+2025-06-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),6,5,20 of 22 used,97% in Dec ’26
+2025-07-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),19,17,20 of 22 used,97% in Dec ’26
+2025-08-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,17,20 of 22 used,97% in Dec ’26
+2025-09-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,18,20 of 22 used,97% in Dec ’26
+2025-10-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,17,20 of 22 used,97% in Dec ’26
+2025-11-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,18,20 of 22 used,97% in Dec ’26
+2025-12-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,17,20 of 22 used,97% in Dec ’26
+2026-01-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),20,19,20 of 22 used,97% in Dec ’26
+2026-02-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,18,20 of 22 used,97% in Dec ’26
+2026-03-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,18,20 of 22 used,97% in Dec ’26
+2026-04-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,19,20 of 22 used,97% in Dec ’26
+2026-05-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-06-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-07-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,19,20 of 22 used,97% in Dec ’26
+2026-08-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-09-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-10-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-11-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2026-12-01,Legal,SEAT-CHAT-ANT,Chat assistant (Anthropic),22,20,20 of 22 used,97% in Dec ’26
+2025-01-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,16 of 17 used,94% in Dec ’26
+2025-02-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,16 of 17 used,94% in Dec ’26
+2025-03-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),0,0,16 of 17 used,94% in Dec ’26
+2025-04-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),2,2,16 of 17 used,94% in Dec ’26
+2025-05-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),7,4,16 of 17 used,94% in Dec ’26
+2025-06-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),13,8,16 of 17 used,94% in Dec ’26
+2025-07-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,11,16 of 17 used,94% in Dec ’26
+2025-08-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,11,16 of 17 used,94% in Dec ’26
+2025-09-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,12,16 of 17 used,94% in Dec ’26
+2025-10-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,12,16 of 17 used,94% in Dec ’26
+2025-11-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,12,16 of 17 used,94% in Dec ’26
+2025-12-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,13,16 of 17 used,94% in Dec ’26
+2026-01-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,12,16 of 17 used,94% in Dec ’26
+2026-02-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),18,13,16 of 17 used,94% in Dec ’26
+2026-03-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),19,14,16 of 17 used,94% in Dec ’26
+2026-04-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),20,15,16 of 17 used,94% in Dec ’26
+2026-05-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),20,14,16 of 17 used,94% in Dec ’26
+2026-06-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),20,14,16 of 17 used,94% in Dec ’26
+2026-07-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),17,16,16 of 17 used,94% in Dec ’26
+2026-08-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),17,16,16 of 17 used,94% in Dec ’26
+2026-09-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),17,16,16 of 17 used,94% in Dec ’26
+2026-10-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),17,16,16 of 17 used,94% in Dec ’26
+2026-11-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),16,15,16 of 17 used,94% in Dec ’26
+2026-12-01,Legal,SEAT-CHAT-OAI,Chat assistant (OpenAI),17,16,16 of 17 used,94% in Dec ’26
+2025-01-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),0,0,15 of 21 used,71% in Dec ’26
+2025-02-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),0,0,15 of 21 used,71% in Dec ’26
+2025-03-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),2,2,15 of 21 used,71% in Dec ’26
+2025-04-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),2,2,15 of 21 used,71% in Dec ’26
+2025-05-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),2,2,15 of 21 used,71% in Dec ’26
+2025-06-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),2,2,15 of 21 used,71% in Dec ’26
+2025-07-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),3,3,15 of 21 used,71% in Dec ’26
+2025-08-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),7,4,15 of 21 used,71% in Dec ’26
+2025-09-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),10,7,15 of 21 used,71% in Dec ’26
+2025-10-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),13,9,15 of 21 used,71% in Dec ’26
+2025-11-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),15,10,15 of 21 used,71% in Dec ’26
+2025-12-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),15,11,15 of 21 used,71% in Dec ’26
+2026-01-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),15,10,15 of 21 used,71% in Dec ’26
+2026-02-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),15,10,15 of 21 used,71% in Dec ’26
+2026-03-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),15,10,15 of 21 used,71% in Dec ’26
+2026-04-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),16,11,15 of 21 used,71% in Dec ’26
+2026-05-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),18,12,15 of 21 used,71% in Dec ’26
+2026-06-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),20,14,15 of 21 used,71% in Dec ’26
+2026-07-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,14,15 of 21 used,71% in Dec ’26
+2026-08-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,16,15 of 21 used,71% in Dec ’26
+2026-09-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,15,15 of 21 used,71% in Dec ’26
+2026-10-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,16,15 of 21 used,71% in Dec ’26
+2026-11-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,15,15 of 21 used,71% in Dec ’26
+2026-12-01,Legal,SEAT-M365,Office productivity assistant (Microsoft),21,15,15 of 21 used,71% in Dec ’26

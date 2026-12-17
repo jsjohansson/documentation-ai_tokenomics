@@ -1,0 +1,11 @@
+month,source,vendor,token_share
+2026-12-01,Slyfox Labs (mock),Anthropic,0.913794
+2026-12-01,Slyfox Labs (mock),OpenAI,0.045671
+2026-12-01,Slyfox Labs (mock),Google,0.027318
+2026-12-01,Slyfox Labs (mock),Microsoft,0.013218
+2026-12-01,Slyfox Labs (mock),Everyone else,0.0
+2026-12-01,OpenRouter market (real),Anthropic,0.080197
+2026-12-01,OpenRouter market (real),OpenAI,0.069883
+2026-12-01,OpenRouter market (real),Google,0.036908
+2026-12-01,OpenRouter market (real),Microsoft,0.0
+2026-12-01,OpenRouter market (real),Everyone else,0.813012

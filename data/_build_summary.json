@@ -1,0 +1,24 @@
+{
+ "company": "Slyfox Labs",
+ "data_through": "2026-12-31",
+ "usage_rows": 69460,
+ "api_cost_usd": 8968138.88,
+ "seat_cost_usd": 9252056.0,
+ "total_cost_by_year": {
+  "2025": 4651700.16,
+  "2026": 13568494.72
+ },
+ "aei_volume_factors": {
+  "Software Development": 2.3355,
+  "Customer Support & Service Operations": 0.5839,
+  "Knowledge Retrieval & Enterprise Search": 0.6619,
+  "Conversation & Meeting Intelligence": 1.254,
+  "Content Creation & Copywriting": 1.4418,
+  "Document Processing & Extraction": 1.403,
+  "Business Process & Operations": 1.8608,
+  "Data Analysis & Business Intelligence": 1.3876,
+  "Research & Intelligence": 2.3355,
+  "Cybersecurity & Threat Detection": 0.9094
+ },
+ "backfilled_price_rows": 0
+}

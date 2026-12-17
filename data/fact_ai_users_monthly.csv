@@ -1,0 +1,939 @@
+month,department,use_case_id,use_case,avg_workday_active_users,workdays
+2025-02-01,Data & Analytics,UC01,General chat & writing,40.7,19
+2025-02-01,Engineering,UC01,General chat & writing,72.6,19
+2025-02-01,Marketing,UC01,General chat & writing,34.1,19
+2025-02-01,Product,UC01,General chat & writing,35.8,19
+2025-03-01,Data & Analytics,UC01,General chat & writing,40.7,21
+2025-03-01,Data & Analytics,UC03,Coding agent,20.2,20
+2025-03-01,Engineering,UC01,General chat & writing,73.2,21
+2025-03-01,Engineering,UC03,Coding agent,221.5,20
+2025-03-01,IT,UC03,Coding agent,15.7,20
+2025-03-01,Marketing,UC01,General chat & writing,34.7,21
+2025-03-01,Marketing,UC11,Marketing content studio,64.4,15
+2025-03-01,Product,UC01,General chat & writing,38,21
+2025-04-01,Customer Support,UC01,General chat & writing,40.2,22
+2025-04-01,Data & Analytics,UC01,General chat & writing,51.2,22
+2025-04-01,Data & Analytics,UC03,Coding agent,44.2,22
+2025-04-01,Data & Analytics,UC17,Data analysis & SQL assistant,26.8,17
+2025-04-01,Engineering,UC01,General chat & writing,159,22
+2025-04-01,Engineering,UC03,Coding agent,483.3,22
+2025-04-01,Finance,UC01,General chat & writing,13.2,22
+2025-04-01,Finance,UC17,Data analysis & SQL assistant,14.9,17
+2025-04-01,HR,UC01,General chat & writing,8.2,22
+2025-04-01,IT,UC01,General chat & writing,17.1,22
+2025-04-01,IT,UC03,Coding agent,34.3,22
+2025-04-01,Legal,UC01,General chat & writing,1.1,22
+2025-04-01,Marketing,UC01,General chat & writing,53.9,22
+2025-04-01,Marketing,UC11,Marketing content studio,526.7,22
+2025-04-01,Operations,UC01,General chat & writing,18.7,22
+2025-04-01,Product,UC01,General chat & writing,47.3,22
+2025-04-01,Product,UC17,Data analysis & SQL assistant,13.9,17
+2025-05-01,Customer Support,UC01,General chat & writing,134.2,21
+2025-05-01,Customer Support,UC05,Support reply drafting,50.7,8
+2025-05-01,Data & Analytics,UC01,General chat & writing,58.3,21
+2025-05-01,Data & Analytics,UC03,Coding agent,44.6,21
+2025-05-01,Data & Analytics,UC17,Data analysis & SQL assistant,287.3,21
+2025-05-01,Engineering,UC01,General chat & writing,324,21
+2025-05-01,Engineering,UC03,Coding agent,486.2,21
+2025-05-01,Engineering,UC04,Code review bot,707.9,13
+2025-05-01,Finance,UC01,General chat & writing,41.2,21
+2025-05-01,Finance,UC17,Data analysis & SQL assistant,158.5,21
+2025-05-01,HR,UC01,General chat & writing,28.6,21
+2025-05-01,IT,UC01,General chat & writing,52.3,21
+2025-05-01,IT,UC03,Coding agent,34.3,21
+2025-05-01,Legal,UC01,General chat & writing,2.2,21
+2025-05-01,Marketing,UC01,General chat & writing,85.2,21
+2025-05-01,Marketing,UC11,Marketing content studio,605.7,21
+2025-05-01,Operations,UC01,General chat & writing,62.2,21
+2025-05-01,Product,UC01,General chat & writing,66,21
+2025-05-01,Product,UC17,Data analysis & SQL assistant,147.9,21
+2025-06-01,Customer Support,UC01,General chat & writing,231,20
+2025-06-01,Customer Support,UC05,Support reply drafting,1207.8,20
+2025-06-01,Customer Support,UC07,Knowledge search assistant,35.3,14
+2025-06-01,Data & Analytics,UC01,General chat & writing,87.5,20
+2025-06-01,Data & Analytics,UC02,Technical & research chat,38.5,20
+2025-06-01,Data & Analytics,UC03,Coding agent,45.1,20
+2025-06-01,Data & Analytics,UC07,Knowledge search assistant,5.8,14
+2025-06-01,Data & Analytics,UC17,Data analysis & SQL assistant,396.8,20
+2025-06-01,Engineering,UC01,General chat & writing,553.3,20
+2025-06-01,Engineering,UC02,Technical & research chat,150.7,20
+2025-06-01,Engineering,UC03,Coding agent,489.2,20
+2025-06-01,Engineering,UC04,Code review bot,2904.6,20
+2025-06-01,Engineering,UC07,Knowledge search assistant,40.6,14
+2025-06-01,Finance,UC01,General chat & writing,75.9,20
+2025-06-01,Finance,UC07,Knowledge search assistant,6,14
+2025-06-01,Finance,UC13,Contract review & extraction,12.8,9
+2025-06-01,Finance,UC17,Data analysis & SQL assistant,216.8,20
+2025-06-01,HR,UC01,General chat & writing,51.7,20
+2025-06-01,HR,UC07,Knowledge search assistant,4.9,14
+2025-06-01,IT,UC01,General chat & writing,95.7,20
+2025-06-01,IT,UC03,Coding agent,34.4,20
+2025-06-01,IT,UC07,Knowledge search assistant,8.6,14
+2025-06-01,Legal,UC01,General chat & writing,4.4,20
+2025-06-01,Legal,UC02,Technical & research chat,2.8,20
+2025-06-01,Legal,UC07,Knowledge search assistant,0.3,14
+2025-06-01,Legal,UC13,Contract review & extraction,2.9,9
+2025-06-01,Marketing,UC01,General chat & writing,133.1,20
+2025-06-01,Marketing,UC07,Knowledge search assistant,10,14
+2025-06-01,Marketing,UC11,Marketing content studio,608.4,20
+2025-06-01,Operations,UC01,General chat & writing,119.9,20
+2025-06-01,Operations,UC07,Knowledge search assistant,12.7,14
+2025-06-01,Product,UC01,General chat & writing,99.6,20
+2025-06-01,Product,UC02,Technical & research chat,39.6,20
+2025-06-01,Product,UC07,Knowledge search assistant,8,14
+2025-06-01,Product,UC17,Data analysis & SQL assistant,203.5,20
+2025-07-01,Customer Support,UC01,General chat & writing,306.9,22
+2025-07-01,Customer Support,UC05,Support reply drafting,1887.2,22
+2025-07-01,Customer Support,UC07,Knowledge search assistant,602.1,22
+2025-07-01,Data & Analytics,UC01,General chat & writing,109.5,22
+2025-07-01,Data & Analytics,UC02,Technical & research chat,127.1,22
+2025-07-01,Data & Analytics,UC03,Coding agent,45.6,22
+2025-07-01,Data & Analytics,UC07,Knowledge search assistant,99.5,22
+2025-07-01,Data & Analytics,UC17,Data analysis & SQL assistant,400.9,22
+2025-07-01,Engineering,UC01,General chat & writing,740.3,22
+2025-07-01,Engineering,UC02,Technical & research chat,495.6,22
+2025-07-01,Engineering,UC03,Coding agent,492,22
+2025-07-01,Engineering,UC04,Code review bot,2971,22
+2025-07-01,Engineering,UC07,Knowledge search assistant,700.2,22
+2025-07-01,Finance,UC01,General chat & writing,98.5,22
+2025-07-01,Finance,UC07,Knowledge search assistant,102.8,22
+2025-07-01,Finance,UC13,Contract review & extraction,101.1,22
+2025-07-01,Finance,UC17,Data analysis & SQL assistant,218,22
+2025-07-01,HR,UC01,General chat & writing,67.1,22
+2025-07-01,HR,UC07,Knowledge search assistant,84.3,22
+2025-07-01,IT,UC01,General chat & writing,126.5,22
+2025-07-01,IT,UC03,Coding agent,34.5,22
+2025-07-01,IT,UC07,Knowledge search assistant,147.3,22
+2025-07-01,Legal,UC01,General chat & writing,6.1,22
+2025-07-01,Legal,UC02,Technical & research chat,9.4,22
+2025-07-01,Legal,UC07,Knowledge search assistant,5.9,22
+2025-07-01,Legal,UC13,Contract review & extraction,23.2,22
+2025-07-01,Marketing,UC01,General chat & writing,178.8,22
+2025-07-01,Marketing,UC07,Knowledge search assistant,171.7,22
+2025-07-01,Marketing,UC11,Marketing content studio,612,22
+2025-07-01,Marketing,UC18,Product research synthesis,4.4,8
+2025-07-01,Operations,UC01,General chat & writing,167.2,22
+2025-07-01,Operations,UC07,Knowledge search assistant,218.6,22
+2025-07-01,Product,UC01,General chat & writing,125.4,22
+2025-07-01,Product,UC02,Technical & research chat,134.8,22
+2025-07-01,Product,UC07,Knowledge search assistant,137.9,22
+2025-07-01,Product,UC17,Data analysis & SQL assistant,204.8,22
+2025-07-01,Product,UC18,Product research synthesis,8.8,8
+2025-08-01,Customer Support,UC01,General chat & writing,338.8,21
+2025-08-01,Customer Support,UC05,Support reply drafting,1881,21
+2025-08-01,Customer Support,UC07,Knowledge search assistant,1613.7,21
+2025-08-01,Data & Analytics,UC01,General chat & writing,112.8,21
+2025-08-01,Data & Analytics,UC02,Technical & research chat,128.7,21
+2025-08-01,Data & Analytics,UC03,Coding agent,46,21
+2025-08-01,Data & Analytics,UC07,Knowledge search assistant,270,21
+2025-08-01,Data & Analytics,UC17,Data analysis & SQL assistant,404.7,21
+2025-08-01,Engineering,UC01,General chat & writing,741.4,21
+2025-08-01,Engineering,UC02,Technical & research chat,537.9,21
+2025-08-01,Engineering,UC03,Coding agent,494.8,21
+2025-08-01,Engineering,UC04,Code review bot,2988,21
+2025-08-01,Engineering,UC07,Knowledge search assistant,1894,21
+2025-08-01,Finance,UC01,General chat & writing,105.6,21
+2025-08-01,Finance,UC07,Knowledge search assistant,277.6,21
+2025-08-01,Finance,UC13,Contract review & extraction,109.5,21
+2025-08-01,Finance,UC17,Data analysis & SQL assistant,219,21
+2025-08-01,HR,UC01,General chat & writing,72.6,21
+2025-08-01,HR,UC07,Knowledge search assistant,227.5,21
+2025-08-01,IT,UC01,General chat & writing,138.1,21
+2025-08-01,IT,UC03,Coding agent,34.6,21
+2025-08-01,IT,UC07,Knowledge search assistant,397.7,21
+2025-08-01,Legal,UC01,General chat & writing,6.1,21
+2025-08-01,Legal,UC02,Technical & research chat,9.4,21
+2025-08-01,Legal,UC07,Knowledge search assistant,15.8,21
+2025-08-01,Legal,UC13,Contract review & extraction,25,21
+2025-08-01,Marketing,UC01,General chat & writing,175.5,21
+2025-08-01,Marketing,UC07,Knowledge search assistant,463.9,21
+2025-08-01,Marketing,UC11,Marketing content studio,614.7,21
+2025-08-01,Marketing,UC12,Marketing image generation,207,19
+2025-08-01,Marketing,UC18,Product research synthesis,123.9,21
+2025-08-01,Operations,UC01,General chat & writing,160.1,21
+2025-08-01,Operations,UC07,Knowledge search assistant,589,21
+2025-08-01,Product,UC01,General chat & writing,125.4,21
+2025-08-01,Product,UC02,Technical & research chat,140.8,21
+2025-08-01,Product,UC07,Knowledge search assistant,373.1,21
+2025-08-01,Product,UC17,Data analysis & SQL assistant,206,21
+2025-08-01,Product,UC18,Product research synthesis,249.1,21
+2025-09-01,Customer Support,UC01,General chat & writing,360.8,21
+2025-09-01,Customer Support,UC05,Support reply drafting,1875.3,21
+2025-09-01,Customer Support,UC07,Knowledge search assistant,1775.5,21
+2025-09-01,Customer Support,UC10,Meeting summaries,69.5,16
+2025-09-01,Data & Analytics,UC01,General chat & writing,115,21
+2025-09-01,Data & Analytics,UC02,Technical & research chat,133.1,21
+2025-09-01,Data & Analytics,UC03,Coding agent,46.5,21
+2025-09-01,Data & Analytics,UC07,Knowledge search assistant,301.5,21
+2025-09-01,Data & Analytics,UC10,Meeting summaries,17.7,16
+2025-09-01,Data & Analytics,UC17,Data analysis & SQL assistant,409.4,21
+2025-09-01,Engineering,UC01,General chat & writing,756.8,21
+2025-09-01,Engineering,UC02,Technical & research chat,530.8,21
+2025-09-01,Engineering,UC03,Coding agent,497.6,21
+2025-09-01,Engineering,UC04,Code review bot,3005,21
+2025-09-01,Engineering,UC07,Knowledge search assistant,2102.2,21
+2025-09-01,Engineering,UC10,Meeting summaries,105.8,16
+2025-09-01,Finance,UC01,General chat & writing,110.6,21
+2025-09-01,Finance,UC07,Knowledge search assistant,307.8,21
+2025-09-01,Finance,UC10,Meeting summaries,18.1,16
+2025-09-01,Finance,UC13,Contract review & extraction,110,21
+2025-09-01,Finance,UC17,Data analysis & SQL assistant,220,21
+2025-09-01,HR,UC01,General chat & writing,73.2,21
+2025-09-01,HR,UC07,Knowledge search assistant,251.8,21
+2025-09-01,HR,UC10,Meeting summaries,14.8,16
+2025-09-01,IT,UC01,General chat & writing,133.1,21
+2025-09-01,IT,UC03,Coding agent,34.6,21
+2025-09-01,IT,UC07,Knowledge search assistant,439.7,21
+2025-09-01,IT,UC10,Meeting summaries,19.4,16
+2025-09-01,Legal,UC01,General chat & writing,6.6,21
+2025-09-01,Legal,UC02,Technical & research chat,9.9,21
+2025-09-01,Legal,UC07,Knowledge search assistant,17.5,21
+2025-09-01,Legal,UC10,Meeting summaries,1,16
+2025-09-01,Legal,UC13,Contract review & extraction,25,21
+2025-09-01,Marketing,UC01,General chat & writing,183.7,21
+2025-09-01,Marketing,UC07,Knowledge search assistant,514.2,21
+2025-09-01,Marketing,UC10,Meeting summaries,32.2,16
+2025-09-01,Marketing,UC11,Marketing content studio,617.4,21
+2025-09-01,Marketing,UC12,Marketing image generation,480.1,21
+2025-09-01,Marketing,UC18,Product research synthesis,205.7,21
+2025-09-01,Operations,UC01,General chat & writing,154,21
+2025-09-01,Operations,UC07,Knowledge search assistant,651.2,21
+2025-09-01,Operations,UC10,Meeting summaries,38.2,16
+2025-09-01,Product,UC01,General chat & writing,134.2,21
+2025-09-01,Product,UC02,Technical & research chat,135.3,21
+2025-09-01,Product,UC07,Knowledge search assistant,414.1,21
+2025-09-01,Product,UC10,Meeting summaries,27.4,16
+2025-09-01,Product,UC17,Data analysis & SQL assistant,207.2,21
+2025-09-01,Product,UC18,Product research synthesis,414.3,21
+2025-10-01,Customer Support,UC01,General chat & writing,331.7,23
+2025-10-01,Customer Support,UC05,Support reply drafting,1868.6,23
+2025-10-01,Customer Support,UC07,Knowledge search assistant,1770.3,23
+2025-10-01,Customer Support,UC10,Meeting summaries,850.5,23
+2025-10-01,Data & Analytics,UC01,General chat & writing,116.6,23
+2025-10-01,Data & Analytics,UC02,Technical & research chat,134.8,23
+2025-10-01,Data & Analytics,UC03,Coding agent,47,23
+2025-10-01,Data & Analytics,UC07,Knowledge search assistant,304.5,23
+2025-10-01,Data & Analytics,UC10,Meeting summaries,219.4,23
+2025-10-01,Data & Analytics,UC17,Data analysis & SQL assistant,413.2,23
+2025-10-01,Engineering,UC01,General chat & writing,830,23
+2025-10-01,Engineering,UC02,Technical & research chat,550.6,23
+2025-10-01,Engineering,UC03,Coding agent,500.6,23
+2025-10-01,Engineering,UC04,Code review bot,3023,23
+2025-10-01,Engineering,UC07,Knowledge search assistant,2116.1,23
+2025-10-01,Engineering,UC10,Meeting summaries,1307.1,23
+2025-10-01,Finance,UC01,General chat & writing,110.5,23
+2025-10-01,Finance,UC07,Knowledge search assistant,308.7,23
+2025-10-01,Finance,UC10,Meeting summaries,222.5,23
+2025-10-01,Finance,UC13,Contract review & extraction,110.2,23
+2025-10-01,Finance,UC17,Data analysis & SQL assistant,220.5,23
+2025-10-01,HR,UC01,General chat & writing,75.4,23
+2025-10-01,HR,UC07,Knowledge search assistant,252.8,23
+2025-10-01,HR,UC10,Meeting summaries,182.2,23
+2025-10-01,IT,UC01,General chat & writing,129.2,23
+2025-10-01,IT,UC03,Coding agent,34.7,23
+2025-10-01,IT,UC07,Knowledge search assistant,440.8,23
+2025-10-01,IT,UC10,Meeting summaries,238.3,23
+2025-10-01,Legal,UC01,General chat & writing,6.6,23
+2025-10-01,Legal,UC02,Technical & research chat,9.4,23
+2025-10-01,Legal,UC07,Knowledge search assistant,17.5,23
+2025-10-01,Legal,UC10,Meeting summaries,12.6,23
+2025-10-01,Legal,UC13,Contract review & extraction,25,23
+2025-10-01,Marketing,UC01,General chat & writing,188.1,23
+2025-10-01,Marketing,UC07,Knowledge search assistant,517.5,23
+2025-10-01,Marketing,UC10,Meeting summaries,397.8,23
+2025-10-01,Marketing,UC11,Marketing content studio,621,23
+2025-10-01,Marketing,UC12,Marketing image generation,483,23
+2025-10-01,Marketing,UC18,Product research synthesis,207,23
+2025-10-01,Operations,UC01,General chat & writing,171.1,23
+2025-10-01,Operations,UC07,Knowledge search assistant,652.4,23
+2025-10-01,Operations,UC10,Meeting summaries,470.2,23
+2025-10-01,Product,UC01,General chat & writing,132.6,23
+2025-10-01,Product,UC02,Technical & research chat,143.6,23
+2025-10-01,Product,UC07,Knowledge search assistant,417.6,23
+2025-10-01,Product,UC10,Meeting summaries,338.6,23
+2025-10-01,Product,UC17,Data analysis & SQL assistant,208.8,23
+2025-10-01,Product,UC18,Product research synthesis,417.6,23
+2025-11-01,Customer Support,UC01,General chat & writing,352.6,18
+2025-11-01,Customer Support,UC05,Support reply drafting,1862,18
+2025-11-01,Customer Support,UC07,Knowledge search assistant,1764,18
+2025-11-01,Customer Support,UC10,Meeting summaries,1175,18
+2025-11-01,Data & Analytics,UC01,General chat & writing,122.7,18
+2025-11-01,Data & Analytics,UC02,Technical & research chat,138.6,18
+2025-11-01,Data & Analytics,UC03,Coding agent,47.4,18
+2025-11-01,Data & Analytics,UC07,Knowledge search assistant,307.3,18
+2025-11-01,Data & Analytics,UC10,Meeting summaries,307.1,18
+2025-11-01,Data & Analytics,UC17,Data analysis & SQL assistant,417,18
+2025-11-01,Engineering,UC01,General chat & writing,784.3,18
+2025-11-01,Engineering,UC02,Technical & research chat,533.5,18
+2025-11-01,Engineering,UC03,Coding agent,503.4,18
+2025-11-01,Engineering,UC04,Code review bot,3040,18
+2025-11-01,Engineering,UC07,Knowledge search assistant,2128,18
+2025-11-01,Engineering,UC10,Meeting summaries,1822.5,18
+2025-11-01,Finance,UC01,General chat & writing,111.7,18
+2025-11-01,Finance,UC07,Knowledge search assistant,310.1,18
+2025-11-01,Finance,UC10,Meeting summaries,309.8,18
+2025-11-01,Finance,UC13,Contract review & extraction,110.8,18
+2025-11-01,Finance,UC17,Data analysis & SQL assistant,221.5,18
+2025-11-01,HR,UC01,General chat & writing,78.1,18
+2025-11-01,HR,UC07,Knowledge search assistant,253.6,18
+2025-11-01,HR,UC10,Meeting summaries,253.4,18
+2025-11-01,IT,UC01,General chat & writing,139.2,18
+2025-11-01,IT,UC03,Coding agent,34.8,18
+2025-11-01,IT,UC07,Knowledge search assistant,441.6,18
+2025-11-01,IT,UC10,Meeting summaries,330.9,18
+2025-11-01,Legal,UC01,General chat & writing,6.6,18
+2025-11-01,Legal,UC02,Technical & research chat,9.9,18
+2025-11-01,Legal,UC07,Knowledge search assistant,17.5,18
+2025-11-01,Legal,UC10,Meeting summaries,17.5,18
+2025-11-01,Legal,UC13,Contract review & extraction,25,18
+2025-11-01,Marketing,UC01,General chat & writing,191.4,18
+2025-11-01,Marketing,UC07,Knowledge search assistant,519.8,18
+2025-11-01,Marketing,UC10,Meeting summaries,554,18
+2025-11-01,Marketing,UC11,Marketing content studio,623.7,18
+2025-11-01,Marketing,UC12,Marketing image generation,485.1,18
+2025-11-01,Marketing,UC18,Product research synthesis,207.9,18
+2025-11-01,Operations,UC01,General chat & writing,174.9,18
+2025-11-01,Operations,UC07,Knowledge search assistant,653.6,18
+2025-11-01,Operations,UC10,Meeting summaries,653.1,18
+2025-11-01,Product,UC01,General chat & writing,140.2,18
+2025-11-01,Product,UC02,Technical & research chat,144.7,18
+2025-11-01,Product,UC07,Knowledge search assistant,420,18
+2025-11-01,Product,UC10,Meeting summaries,472.1,18
+2025-11-01,Product,UC17,Data analysis & SQL assistant,210,18
+2025-11-01,Product,UC18,Product research synthesis,420,18
+2025-12-01,Customer Support,UC01,General chat & writing,339.4,22
+2025-12-01,Customer Support,UC05,Support reply drafting,1856.3,22
+2025-12-01,Customer Support,UC07,Knowledge search assistant,1758.6,22
+2025-12-01,Customer Support,UC10,Meeting summaries,1172.4,22
+2025-12-01,Data & Analytics,UC01,General chat & writing,130.9,22
+2025-12-01,Data & Analytics,UC02,Technical & research chat,136.4,22
+2025-12-01,Data & Analytics,UC03,Coding agent,48,22
+2025-12-01,Data & Analytics,UC07,Knowledge search assistant,310.8,22
+2025-12-01,Data & Analytics,UC10,Meeting summaries,310.8,22
+2025-12-01,Data & Analytics,UC17,Data analysis & SQL assistant,421.8,22
+2025-12-01,Engineering,UC01,General chat & writing,810.7,22
+2025-12-01,Engineering,UC02,Technical & research chat,517,22
+2025-12-01,Engineering,UC03,Coding agent,506.2,22
+2025-12-01,Engineering,UC04,Code review bot,3057,22
+2025-12-01,Engineering,UC07,Knowledge search assistant,2139.9,22
+2025-12-01,Engineering,UC10,Meeting summaries,1834.2,22
+2025-12-01,Finance,UC01,General chat & writing,106.2,22
+2025-12-01,Finance,UC07,Knowledge search assistant,311.5,22
+2025-12-01,Finance,UC10,Meeting summaries,311.5,22
+2025-12-01,Finance,UC13,Contract review & extraction,111.2,22
+2025-12-01,Finance,UC17,Data analysis & SQL assistant,222.5,22
+2025-12-01,HR,UC01,General chat & writing,76.5,22
+2025-12-01,HR,UC07,Knowledge search assistant,254.4,22
+2025-12-01,HR,UC10,Meeting summaries,254.4,22
+2025-12-01,IT,UC01,General chat & writing,141.9,22
+2025-12-01,IT,UC03,Coding agent,34.8,22
+2025-12-01,IT,UC07,Knowledge search assistant,442.4,22
+2025-12-01,IT,UC10,Meeting summaries,331.8,22
+2025-12-01,Legal,UC01,General chat & writing,7.2,22
+2025-12-01,Legal,UC02,Technical & research chat,9.4,22
+2025-12-01,Legal,UC07,Knowledge search assistant,17.5,22
+2025-12-01,Legal,UC10,Meeting summaries,17.5,22
+2025-12-01,Legal,UC13,Contract review & extraction,25,22
+2025-12-01,Marketing,UC01,General chat & writing,193.6,22
+2025-12-01,Marketing,UC07,Knowledge search assistant,522.8,22
+2025-12-01,Marketing,UC10,Meeting summaries,557.6,22
+2025-12-01,Marketing,UC11,Marketing content studio,627.3,22
+2025-12-01,Marketing,UC12,Marketing image generation,487.9,22
+2025-12-01,Marketing,UC18,Product research synthesis,209.1,22
+2025-12-01,Operations,UC01,General chat & writing,172.2,22
+2025-12-01,Operations,UC07,Knowledge search assistant,654.8,22
+2025-12-01,Operations,UC10,Meeting summaries,654.8,22
+2025-12-01,Product,UC01,General chat & writing,142.5,22
+2025-12-01,Product,UC02,Technical & research chat,143.6,22
+2025-12-01,Product,UC07,Knowledge search assistant,422.4,22
+2025-12-01,Product,UC10,Meeting summaries,475.2,22
+2025-12-01,Product,UC17,Data analysis & SQL assistant,211.2,22
+2025-12-01,Product,UC18,Product research synthesis,422.4,22
+2026-01-01,Customer Support,UC01,General chat & writing,354.2,20
+2026-01-01,Customer Support,UC05,Support reply drafting,1849.7,20
+2026-01-01,Customer Support,UC07,Knowledge search assistant,1752.3,20
+2026-01-01,Customer Support,UC10,Meeting summaries,1168.2,20
+2026-01-01,Data & Analytics,UC01,General chat & writing,128.2,20
+2026-01-01,Data & Analytics,UC02,Technical & research chat,146.3,20
+2026-01-01,Data & Analytics,UC03,Coding agent,51.9,20
+2026-01-01,Data & Analytics,UC07,Knowledge search assistant,313.6,20
+2026-01-01,Data & Analytics,UC10,Meeting summaries,313.6,20
+2026-01-01,Data & Analytics,UC17,Data analysis & SQL assistant,425.6,20
+2026-01-01,Engineering,UC01,General chat & writing,855.3,20
+2026-01-01,Engineering,UC02,Technical & research chat,648.5,20
+2026-01-01,Engineering,UC03,Coding agent,546.6,20
+2026-01-01,Engineering,UC04,Code review bot,3075,20
+2026-01-01,Engineering,UC07,Knowledge search assistant,2152.5,20
+2026-01-01,Engineering,UC10,Meeting summaries,1845,20
+2026-01-01,Finance,UC01,General chat & writing,112.8,20
+2026-01-01,Finance,UC07,Knowledge search assistant,312.2,20
+2026-01-01,Finance,UC10,Meeting summaries,312.2,20
+2026-01-01,Finance,UC13,Contract review & extraction,111.5,20
+2026-01-01,Finance,UC17,Data analysis & SQL assistant,223,20
+2026-01-01,HR,UC01,General chat & writing,77.6,20
+2026-01-01,HR,UC07,Knowledge search assistant,256,20
+2026-01-01,HR,UC10,Meeting summaries,256,20
+2026-01-01,IT,UC01,General chat & writing,147.4,20
+2026-01-01,IT,UC03,Coding agent,37.5,20
+2026-01-01,IT,UC07,Knowledge search assistant,444,20
+2026-01-01,IT,UC10,Meeting summaries,333,20
+2026-01-01,Legal,UC01,General chat & writing,6.6,20
+2026-01-01,Legal,UC02,Technical & research chat,10.5,20
+2026-01-01,Legal,UC07,Knowledge search assistant,17.5,20
+2026-01-01,Legal,UC10,Meeting summaries,17.5,20
+2026-01-01,Legal,UC13,Contract review & extraction,25,20
+2026-01-01,Marketing,UC01,General chat & writing,198,20
+2026-01-01,Marketing,UC02,Technical & research chat,18.2,20
+2026-01-01,Marketing,UC07,Knowledge search assistant,525,20
+2026-01-01,Marketing,UC10,Meeting summaries,560,20
+2026-01-01,Marketing,UC11,Marketing content studio,630,20
+2026-01-01,Marketing,UC12,Marketing image generation,490,20
+2026-01-01,Marketing,UC18,Product research synthesis,210,20
+2026-01-01,Operations,UC01,General chat & writing,183.7,20
+2026-01-01,Operations,UC07,Knowledge search assistant,655.6,20
+2026-01-01,Operations,UC10,Meeting summaries,655.6,20
+2026-01-01,Product,UC01,General chat & writing,147.4,20
+2026-01-01,Product,UC02,Technical & research chat,151.8,20
+2026-01-01,Product,UC07,Knowledge search assistant,425.6,20
+2026-01-01,Product,UC10,Meeting summaries,478.8,20
+2026-01-01,Product,UC17,Data analysis & SQL assistant,212.8,20
+2026-01-01,Product,UC18,Product research synthesis,425.6,20
+2026-02-01,Customer Support,UC01,General chat & writing,383.9,19
+2026-02-01,Customer Support,UC05,Support reply drafting,1843.9,19
+2026-02-01,Customer Support,UC07,Knowledge search assistant,1746.9,19
+2026-02-01,Customer Support,UC10,Meeting summaries,1164.6,19
+2026-02-01,Data & Analytics,UC01,General chat & writing,138.6,19
+2026-02-01,Data & Analytics,UC02,Technical & research chat,163.9,19
+2026-02-01,Data & Analytics,UC03,Coding agent,136.6,19
+2026-02-01,Data & Analytics,UC07,Knowledge search assistant,317.1,19
+2026-02-01,Data & Analytics,UC10,Meeting summaries,317.1,19
+2026-02-01,Data & Analytics,UC17,Data analysis & SQL assistant,430.3,19
+2026-02-01,Engineering,UC01,General chat & writing,937.8,19
+2026-02-01,Engineering,UC02,Technical & research chat,894.9,19
+2026-02-01,Engineering,UC03,Coding agent,1430.1,19
+2026-02-01,Engineering,UC04,Code review bot,3092,19
+2026-02-01,Engineering,UC07,Knowledge search assistant,2164.4,19
+2026-02-01,Engineering,UC10,Meeting summaries,1855.2,19
+2026-02-01,Finance,UC01,General chat & writing,119.9,19
+2026-02-01,Finance,UC07,Knowledge search assistant,313.6,19
+2026-02-01,Finance,UC10,Meeting summaries,313.6,19
+2026-02-01,Finance,UC13,Contract review & extraction,112,19
+2026-02-01,Finance,UC17,Data analysis & SQL assistant,224,19
+2026-02-01,HR,UC01,General chat & writing,86.4,19
+2026-02-01,HR,UC07,Knowledge search assistant,256.8,19
+2026-02-01,HR,UC10,Meeting summaries,256.8,19
+2026-02-01,IT,UC01,General chat & writing,156.2,19
+2026-02-01,IT,UC03,Coding agent,97.8,19
+2026-02-01,IT,UC07,Knowledge search assistant,444.8,19
+2026-02-01,IT,UC10,Meeting summaries,333.6,19
+2026-02-01,Legal,UC01,General chat & writing,7.1,19
+2026-02-01,Legal,UC02,Technical & research chat,9.9,19
+2026-02-01,Legal,UC07,Knowledge search assistant,17.5,19
+2026-02-01,Legal,UC10,Meeting summaries,17.5,19
+2026-02-01,Legal,UC13,Contract review & extraction,25,19
+2026-02-01,Marketing,UC01,General chat & writing,206.8,19
+2026-02-01,Marketing,UC02,Technical & research chat,71.5,19
+2026-02-01,Marketing,UC07,Knowledge search assistant,528,19
+2026-02-01,Marketing,UC10,Meeting summaries,563.2,19
+2026-02-01,Marketing,UC11,Marketing content studio,633.6,19
+2026-02-01,Marketing,UC12,Marketing image generation,492.8,19
+2026-02-01,Marketing,UC18,Product research synthesis,211.2,19
+2026-02-01,Operations,UC01,General chat & writing,194.2,19
+2026-02-01,Operations,UC07,Knowledge search assistant,656.8,19
+2026-02-01,Operations,UC10,Meeting summaries,656.8,19
+2026-02-01,Product,UC01,General chat & writing,155.7,19
+2026-02-01,Product,UC02,Technical & research chat,166.7,19
+2026-02-01,Product,UC07,Knowledge search assistant,428,19
+2026-02-01,Product,UC10,Meeting summaries,481.5,19
+2026-02-01,Product,UC17,Data analysis & SQL assistant,214,19
+2026-02-01,Product,UC18,Product research synthesis,428,19
+2026-03-01,Customer Support,UC01,General chat & writing,408.7,22
+2026-03-01,Customer Support,UC05,Support reply drafting,1837.3,22
+2026-03-01,Customer Support,UC07,Knowledge search assistant,1740.6,22
+2026-03-01,Customer Support,UC10,Meeting summaries,1160.4,22
+2026-03-01,Data & Analytics,UC01,General chat & writing,148.5,22
+2026-03-01,Data & Analytics,UC02,Technical & research chat,170,22
+2026-03-01,Data & Analytics,UC03,Coding agent,263.1,22
+2026-03-01,Data & Analytics,UC07,Knowledge search assistant,319.9,22
+2026-03-01,Data & Analytics,UC10,Meeting summaries,319.9,22
+2026-03-01,Data & Analytics,UC17,Data analysis & SQL assistant,434.1,22
+2026-03-01,Engineering,UC01,General chat & writing,1002.7,22
+2026-03-01,Engineering,UC02,Technical & research chat,1100.6,22
+2026-03-01,Engineering,UC03,Coding agent,2744.6,22
+2026-03-01,Engineering,UC04,Code review bot,3109,22
+2026-03-01,Engineering,UC07,Knowledge search assistant,2176.3,22
+2026-03-01,Engineering,UC10,Meeting summaries,1865.4,22
+2026-03-01,Finance,UC01,General chat & writing,123.8,22
+2026-03-01,Finance,UC07,Knowledge search assistant,315,22
+2026-03-01,Finance,UC10,Meeting summaries,315,22
+2026-03-01,Finance,UC13,Contract review & extraction,112.5,22
+2026-03-01,Finance,UC17,Data analysis & SQL assistant,225,22
+2026-03-01,HR,UC01,General chat & writing,92.4,22
+2026-03-01,HR,UC07,Knowledge search assistant,257.6,22
+2026-03-01,HR,UC10,Meeting summaries,257.6,22
+2026-03-01,IT,UC01,General chat & writing,156.2,22
+2026-03-01,IT,UC03,Coding agent,187.1,22
+2026-03-01,IT,UC07,Knowledge search assistant,445.6,22
+2026-03-01,IT,UC10,Meeting summaries,334.2,22
+2026-03-01,Legal,UC01,General chat & writing,7.7,22
+2026-03-01,Legal,UC02,Technical & research chat,9.9,22
+2026-03-01,Legal,UC07,Knowledge search assistant,17.5,22
+2026-03-01,Legal,UC10,Meeting summaries,17.5,22
+2026-03-01,Legal,UC13,Contract review & extraction,25,22
+2026-03-01,Marketing,UC01,General chat & writing,233.2,22
+2026-03-01,Marketing,UC02,Technical & research chat,102.3,22
+2026-03-01,Marketing,UC07,Knowledge search assistant,530.2,22
+2026-03-01,Marketing,UC10,Meeting summaries,565.6,22
+2026-03-01,Marketing,UC11,Marketing content studio,636.3,22
+2026-03-01,Marketing,UC12,Marketing image generation,494.9,22
+2026-03-01,Marketing,UC18,Product research synthesis,212.1,22
+2026-03-01,Operations,UC01,General chat & writing,214,22
+2026-03-01,Operations,UC07,Knowledge search assistant,658,22
+2026-03-01,Operations,UC10,Meeting summaries,658,22
+2026-03-01,Product,UC01,General chat & writing,161.2,22
+2026-03-01,Product,UC02,Technical & research chat,176.6,22
+2026-03-01,Product,UC07,Knowledge search assistant,430.4,22
+2026-03-01,Product,UC10,Meeting summaries,484.2,22
+2026-03-01,Product,UC17,Data analysis & SQL assistant,215.2,22
+2026-03-01,Product,UC18,Product research synthesis,430.4,22
+2026-04-01,Customer Support,UC01,General chat & writing,415.3,22
+2026-04-01,Customer Support,UC05,Support reply drafting,1830.6,22
+2026-04-01,Customer Support,UC07,Knowledge search assistant,1734.3,22
+2026-04-01,Customer Support,UC10,Meeting summaries,1156.2,22
+2026-04-01,Data & Analytics,UC01,General chat & writing,154.6,22
+2026-04-01,Data & Analytics,UC02,Technical & research chat,176.6,22
+2026-04-01,Data & Analytics,UC03,Coding agent,276.6,22
+2026-04-01,Data & Analytics,UC07,Knowledge search assistant,322.7,22
+2026-04-01,Data & Analytics,UC10,Meeting summaries,322.7,22
+2026-04-01,Data & Analytics,UC17,Data analysis & SQL assistant,437.9,22
+2026-04-01,Engineering,UC01,General chat & writing,1059.3,22
+2026-04-01,Engineering,UC02,Technical & research chat,1068.7,22
+2026-04-01,Engineering,UC03,Coding agent,2876.8,22
+2026-04-01,Engineering,UC04,Code review bot,3127,22
+2026-04-01,Engineering,UC07,Knowledge search assistant,2188.9,22
+2026-04-01,Engineering,UC10,Meeting summaries,1876.2,22
+2026-04-01,Finance,UC01,General chat & writing,133.1,22
+2026-04-01,Finance,UC07,Knowledge search assistant,315.7,22
+2026-04-01,Finance,UC10,Meeting summaries,315.7,22
+2026-04-01,Finance,UC13,Contract review & extraction,112.8,22
+2026-04-01,Finance,UC17,Data analysis & SQL assistant,225.5,22
+2026-04-01,HR,UC01,General chat & writing,90.2,22
+2026-04-01,HR,UC07,Knowledge search assistant,258.4,22
+2026-04-01,HR,UC10,Meeting summaries,258.4,22
+2026-04-01,IT,UC01,General chat & writing,164.5,22
+2026-04-01,IT,UC03,Coding agent,195.3,22
+2026-04-01,IT,UC07,Knowledge search assistant,446.4,22
+2026-04-01,IT,UC10,Meeting summaries,334.8,22
+2026-04-01,Legal,UC01,General chat & writing,8.2,22
+2026-04-01,Legal,UC02,Technical & research chat,10.5,22
+2026-04-01,Legal,UC07,Knowledge search assistant,17.5,22
+2026-04-01,Legal,UC10,Meeting summaries,17.5,22
+2026-04-01,Legal,UC13,Contract review & extraction,25,22
+2026-04-01,Marketing,UC01,General chat & writing,239.3,22
+2026-04-01,Marketing,UC02,Technical & research chat,107.3,22
+2026-04-01,Marketing,UC07,Knowledge search assistant,533.2,22
+2026-04-01,Marketing,UC10,Meeting summaries,568.8,22
+2026-04-01,Marketing,UC11,Marketing content studio,639.9,22
+2026-04-01,Marketing,UC12,Marketing image generation,497.7,22
+2026-04-01,Marketing,UC18,Product research synthesis,213.3,22
+2026-04-01,Operations,UC01,General chat & writing,231.6,22
+2026-04-01,Operations,UC07,Knowledge search assistant,658.8,22
+2026-04-01,Operations,UC10,Meeting summaries,658.8,22
+2026-04-01,Product,UC01,General chat & writing,176,22
+2026-04-01,Product,UC02,Technical & research chat,194.7,22
+2026-04-01,Product,UC07,Knowledge search assistant,433.6,22
+2026-04-01,Product,UC10,Meeting summaries,487.8,22
+2026-04-01,Product,UC17,Data analysis & SQL assistant,216.8,22
+2026-04-01,Product,UC18,Product research synthesis,433.6,22
+2026-05-01,Customer Support,UC01,General chat & writing,449.9,20
+2026-05-01,Customer Support,UC05,Support reply drafting,1825,20
+2026-05-01,Customer Support,UC07,Knowledge search assistant,1728.9,20
+2026-05-01,Customer Support,UC10,Meeting summaries,1152.6,20
+2026-05-01,Data & Analytics,UC01,General chat & writing,161.7,20
+2026-05-01,Data & Analytics,UC02,Technical & research chat,181.5,20
+2026-05-01,Data & Analytics,UC03,Coding agent,279.6,20
+2026-05-01,Data & Analytics,UC07,Knowledge search assistant,326.2,20
+2026-05-01,Data & Analytics,UC10,Meeting summaries,326.2,20
+2026-05-01,Data & Analytics,UC17,Data analysis & SQL assistant,442.7,20
+2026-05-01,Engineering,UC01,General chat & writing,1103.9,20
+2026-05-01,Engineering,UC02,Technical & research chat,1145.7,20
+2026-05-01,Engineering,UC03,Coding agent,2892.5,20
+2026-05-01,Engineering,UC04,Code review bot,3144,20
+2026-05-01,Engineering,UC07,Knowledge search assistant,2200.8,20
+2026-05-01,Engineering,UC10,Meeting summaries,1886.4,20
+2026-05-01,Finance,UC01,General chat & writing,140.8,20
+2026-05-01,Finance,UC07,Knowledge search assistant,317.1,20
+2026-05-01,Finance,UC10,Meeting summaries,317.1,20
+2026-05-01,Finance,UC13,Contract review & extraction,113.2,20
+2026-05-01,Finance,UC17,Data analysis & SQL assistant,226.5,20
+2026-05-01,HR,UC01,General chat & writing,94.6,20
+2026-05-01,HR,UC07,Knowledge search assistant,259.2,20
+2026-05-01,HR,UC10,Meeting summaries,259.2,20
+2026-05-01,IT,UC01,General chat & writing,185.4,20
+2026-05-01,IT,UC03,Coding agent,195.6,20
+2026-05-01,IT,UC07,Knowledge search assistant,447.2,20
+2026-05-01,IT,UC10,Meeting summaries,335.4,20
+2026-05-01,Legal,UC01,General chat & writing,7.7,20
+2026-05-01,Legal,UC02,Technical & research chat,11,20
+2026-05-01,Legal,UC07,Knowledge search assistant,17.5,20
+2026-05-01,Legal,UC10,Meeting summaries,17.5,20
+2026-05-01,Legal,UC13,Contract review & extraction,25,20
+2026-05-01,Marketing,UC01,General chat & writing,257.4,20
+2026-05-01,Marketing,UC02,Technical & research chat,109.5,20
+2026-05-01,Marketing,UC07,Knowledge search assistant,535.5,20
+2026-05-01,Marketing,UC10,Meeting summaries,571.2,20
+2026-05-01,Marketing,UC11,Marketing content studio,642.6,20
+2026-05-01,Marketing,UC12,Marketing image generation,499.8,20
+2026-05-01,Marketing,UC18,Product research synthesis,214.2,20
+2026-05-01,Operations,UC01,General chat & writing,238.7,20
+2026-05-01,Operations,UC07,Knowledge search assistant,660,20
+2026-05-01,Operations,UC10,Meeting summaries,660,20
+2026-05-01,Product,UC01,General chat & writing,184.8,20
+2026-05-01,Product,UC02,Technical & research chat,195.8,20
+2026-05-01,Product,UC07,Knowledge search assistant,436,20
+2026-05-01,Product,UC10,Meeting summaries,490.5,20
+2026-05-01,Product,UC17,Data analysis & SQL assistant,218,20
+2026-05-01,Product,UC18,Product research synthesis,436,20
+2026-06-01,Customer Support,UC01,General chat & writing,451.6,21
+2026-06-01,Customer Support,UC05,Support reply drafting,1818.3,21
+2026-06-01,Customer Support,UC07,Knowledge search assistant,1722.6,21
+2026-06-01,Customer Support,UC10,Meeting summaries,1148.4,21
+2026-06-01,Data & Analytics,UC01,General chat & writing,158.4,21
+2026-06-01,Data & Analytics,UC02,Technical & research chat,196.4,21
+2026-06-01,Data & Analytics,UC03,Coding agent,282,21
+2026-06-01,Data & Analytics,UC07,Knowledge search assistant,329,21
+2026-06-01,Data & Analytics,UC10,Meeting summaries,329,21
+2026-06-01,Data & Analytics,UC17,Data analysis & SQL assistant,446.5,21
+2026-06-01,Engineering,UC01,General chat & writing,1052.7,21
+2026-06-01,Engineering,UC02,Technical & research chat,1106.6,21
+2026-06-01,Engineering,UC03,Coding agent,2908.1,21
+2026-06-01,Engineering,UC04,Code review bot,3161,21
+2026-06-01,Engineering,UC07,Knowledge search assistant,2212.7,21
+2026-06-01,Engineering,UC10,Meeting summaries,1896.6,21
+2026-06-01,Finance,UC01,General chat & writing,134.8,21
+2026-06-01,Finance,UC07,Knowledge search assistant,318.5,21
+2026-06-01,Finance,UC10,Meeting summaries,318.5,21
+2026-06-01,Finance,UC13,Contract review & extraction,113.8,21
+2026-06-01,Finance,UC17,Data analysis & SQL assistant,227.5,21
+2026-06-01,HR,UC01,General chat & writing,101.2,21
+2026-06-01,HR,UC07,Knowledge search assistant,260,21
+2026-06-01,HR,UC10,Meeting summaries,260,21
+2026-06-01,IT,UC01,General chat & writing,173.8,21
+2026-06-01,IT,UC03,Coding agent,196.3,21
+2026-06-01,IT,UC07,Knowledge search assistant,448.8,21
+2026-06-01,IT,UC10,Meeting summaries,336.6,21
+2026-06-01,Legal,UC01,General chat & writing,7.7,21
+2026-06-01,Legal,UC02,Technical & research chat,11,21
+2026-06-01,Legal,UC07,Knowledge search assistant,17.5,21
+2026-06-01,Legal,UC10,Meeting summaries,17.5,21
+2026-06-01,Legal,UC13,Contract review & extraction,25,21
+2026-06-01,Marketing,UC01,General chat & writing,254.1,21
+2026-06-01,Marketing,UC02,Technical & research chat,111.1,21
+2026-06-01,Marketing,UC07,Knowledge search assistant,537.8,21
+2026-06-01,Marketing,UC10,Meeting summaries,573.6,21
+2026-06-01,Marketing,UC11,Marketing content studio,645.3,21
+2026-06-01,Marketing,UC12,Marketing image generation,501.9,21
+2026-06-01,Marketing,UC18,Product research synthesis,215.1,21
+2026-06-01,Operations,UC01,General chat & writing,255.8,21
+2026-06-01,Operations,UC07,Knowledge search assistant,661.2,21
+2026-06-01,Operations,UC10,Meeting summaries,661.2,21
+2026-06-01,Product,UC01,General chat & writing,182.6,21
+2026-06-01,Product,UC02,Technical & research chat,186.5,21
+2026-06-01,Product,UC07,Knowledge search assistant,438.4,21
+2026-06-01,Product,UC10,Meeting summaries,493.2,21
+2026-06-01,Product,UC17,Data analysis & SQL assistant,219.2,21
+2026-06-01,Product,UC18,Product research synthesis,438.4,21
+2026-07-01,Customer Support,UC01,General chat & writing,431.8,22
+2026-07-01,Customer Support,UC05,Support reply drafting,1811.6,22
+2026-07-01,Customer Support,UC07,Knowledge search assistant,1716.3,22
+2026-07-01,Customer Support,UC10,Meeting summaries,1144.2,22
+2026-07-01,Data & Analytics,UC01,General chat & writing,167.8,22
+2026-07-01,Data & Analytics,UC02,Technical & research chat,202.4,22
+2026-07-01,Data & Analytics,UC03,Coding agent,284.4,22
+2026-07-01,Data & Analytics,UC07,Knowledge search assistant,331.8,22
+2026-07-01,Data & Analytics,UC10,Meeting summaries,331.8,22
+2026-07-01,Data & Analytics,UC17,Data analysis & SQL assistant,450.3,22
+2026-07-01,Engineering,UC01,General chat & writing,1132.5,22
+2026-07-01,Engineering,UC02,Technical & research chat,1153.4,22
+2026-07-01,Engineering,UC03,Coding agent,2923.8,22
+2026-07-01,Engineering,UC04,Code review bot,3178,22
+2026-07-01,Engineering,UC07,Knowledge search assistant,2224.6,22
+2026-07-01,Engineering,UC10,Meeting summaries,1906.8,22
+2026-07-01,Finance,UC01,General chat & writing,142.5,22
+2026-07-01,Finance,UC07,Knowledge search assistant,319.9,22
+2026-07-01,Finance,UC10,Meeting summaries,319.9,22
+2026-07-01,Finance,UC13,Contract review & extraction,114.2,22
+2026-07-01,Finance,UC17,Data analysis & SQL assistant,228.5,22
+2026-07-01,HR,UC01,General chat & writing,102.3,22
+2026-07-01,HR,UC07,Knowledge search assistant,260.8,22
+2026-07-01,HR,UC10,Meeting summaries,260.8,22
+2026-07-01,IT,UC01,General chat & writing,175.5,22
+2026-07-01,IT,UC03,Coding agent,196.7,22
+2026-07-01,IT,UC07,Knowledge search assistant,449.6,22
+2026-07-01,IT,UC10,Meeting summaries,337.2,22
+2026-07-01,Legal,UC01,General chat & writing,8.8,22
+2026-07-01,Legal,UC02,Technical & research chat,10.5,22
+2026-07-01,Legal,UC07,Knowledge search assistant,17.5,22
+2026-07-01,Legal,UC10,Meeting summaries,17.5,22
+2026-07-01,Legal,UC13,Contract review & extraction,25,22
+2026-07-01,Marketing,UC01,General chat & writing,244.2,22
+2026-07-01,Marketing,UC02,Technical & research chat,112.2,22
+2026-07-01,Marketing,UC07,Knowledge search assistant,540.8,22
+2026-07-01,Marketing,UC10,Meeting summaries,576.8,22
+2026-07-01,Marketing,UC11,Marketing content studio,648.9,22
+2026-07-01,Marketing,UC12,Marketing image generation,504.7,22
+2026-07-01,Marketing,UC18,Product research synthesis,216.3,22
+2026-07-01,Operations,UC01,General chat & writing,255.8,22
+2026-07-01,Operations,UC07,Knowledge search assistant,662.4,22
+2026-07-01,Operations,UC10,Meeting summaries,662.4,22
+2026-07-01,Product,UC01,General chat & writing,193.6,22
+2026-07-01,Product,UC02,Technical & research chat,194.7,22
+2026-07-01,Product,UC07,Knowledge search assistant,440.8,22
+2026-07-01,Product,UC10,Meeting summaries,495.9,22
+2026-07-01,Product,UC17,Data analysis & SQL assistant,220.4,22
+2026-07-01,Product,UC18,Product research synthesis,440.8,22
+2026-08-01,Customer Support,UC01,General chat & writing,446.1,21
+2026-08-01,Customer Support,UC05,Support reply drafting,1805.9,21
+2026-08-01,Customer Support,UC07,Knowledge search assistant,1710.9,21
+2026-08-01,Customer Support,UC10,Meeting summaries,1140.6,21
+2026-08-01,Data & Analytics,UC01,General chat & writing,178.2,21
+2026-08-01,Data & Analytics,UC02,Technical & research chat,204.6,21
+2026-08-01,Data & Analytics,UC03,Coding agent,287.4,21
+2026-08-01,Data & Analytics,UC07,Knowledge search assistant,335.3,21
+2026-08-01,Data & Analytics,UC10,Meeting summaries,335.3,21
+2026-08-01,Data & Analytics,UC17,Data analysis & SQL assistant,455,21
+2026-08-01,Engineering,UC01,General chat & writing,1116,21
+2026-08-01,Engineering,UC02,Technical & research chat,1158.3,21
+2026-08-01,Engineering,UC03,Coding agent,2940.3,21
+2026-08-01,Engineering,UC04,Code review bot,3196,21
+2026-08-01,Engineering,UC07,Knowledge search assistant,2237.2,21
+2026-08-01,Engineering,UC10,Meeting summaries,1917.6,21
+2026-08-01,Finance,UC01,General chat & writing,148,21
+2026-08-01,Finance,UC07,Knowledge search assistant,320.6,21
+2026-08-01,Finance,UC10,Meeting summaries,320.6,21
+2026-08-01,Finance,UC13,Contract review & extraction,114.5,21
+2026-08-01,Finance,UC17,Data analysis & SQL assistant,229,21
+2026-08-01,HR,UC01,General chat & writing,100.7,21
+2026-08-01,HR,UC07,Knowledge search assistant,261.6,21
+2026-08-01,HR,UC10,Meeting summaries,261.6,21
+2026-08-01,IT,UC01,General chat & writing,190.3,21
+2026-08-01,IT,UC03,Coding agent,197,21
+2026-08-01,IT,UC07,Knowledge search assistant,450.4,21
+2026-08-01,IT,UC10,Meeting summaries,337.8,21
+2026-08-01,Legal,UC01,General chat & writing,8.8,21
+2026-08-01,Legal,UC02,Technical & research chat,11,21
+2026-08-01,Legal,UC07,Knowledge search assistant,17.5,21
+2026-08-01,Legal,UC10,Meeting summaries,17.5,21
+2026-08-01,Legal,UC13,Contract review & extraction,25,21
+2026-08-01,Marketing,UC01,General chat & writing,270.6,21
+2026-08-01,Marketing,UC02,Technical & research chat,115,21
+2026-08-01,Marketing,UC07,Knowledge search assistant,543,21
+2026-08-01,Marketing,UC10,Meeting summaries,579.2,21
+2026-08-01,Marketing,UC11,Marketing content studio,651.6,21
+2026-08-01,Marketing,UC12,Marketing image generation,506.8,21
+2026-08-01,Marketing,UC18,Product research synthesis,217.2,21
+2026-08-01,Operations,UC01,General chat & writing,274.5,21
+2026-08-01,Operations,UC07,Knowledge search assistant,663.2,21
+2026-08-01,Operations,UC10,Meeting summaries,663.2,21
+2026-08-01,Product,UC01,General chat & writing,192.5,21
+2026-08-01,Product,UC02,Technical & research chat,206.8,21
+2026-08-01,Product,UC07,Knowledge search assistant,444,21
+2026-08-01,Product,UC10,Meeting summaries,499.5,21
+2026-08-01,Product,UC17,Data analysis & SQL assistant,222,21
+2026-08-01,Product,UC18,Product research synthesis,444,21
+2026-09-01,Customer Support,UC01,General chat & writing,451,21
+2026-09-01,Customer Support,UC05,Support reply drafting,1799.3,21
+2026-09-01,Customer Support,UC07,Knowledge search assistant,1704.6,21
+2026-09-01,Customer Support,UC10,Meeting summaries,1136.4,21
+2026-09-01,Data & Analytics,UC01,General chat & writing,184.3,21
+2026-09-01,Data & Analytics,UC02,Technical & research chat,202.4,21
+2026-09-01,Data & Analytics,UC03,Coding agent,289.8,21
+2026-09-01,Data & Analytics,UC07,Knowledge search assistant,338.1,21
+2026-09-01,Data & Analytics,UC10,Meeting summaries,338.1,21
+2026-09-01,Data & Analytics,UC17,Data analysis & SQL assistant,458.8,21
+2026-09-01,Engineering,UC01,General chat & writing,1167.1,21
+2026-09-01,Engineering,UC02,Technical & research chat,1112.7,21
+2026-09-01,Engineering,UC03,Coding agent,2956,21
+2026-09-01,Engineering,UC04,Code review bot,3213,21
+2026-09-01,Engineering,UC07,Knowledge search assistant,2249.1,21
+2026-09-01,Engineering,UC10,Meeting summaries,1927.8,21
+2026-09-01,Finance,UC01,General chat & writing,159,21
+2026-09-01,Finance,UC07,Knowledge search assistant,322,21
+2026-09-01,Finance,UC10,Meeting summaries,322,21
+2026-09-01,Finance,UC13,Contract review & extraction,115,21
+2026-09-01,Finance,UC17,Data analysis & SQL assistant,230,21
+2026-09-01,HR,UC01,General chat & writing,104,21
+2026-09-01,HR,UC07,Knowledge search assistant,263.2,21
+2026-09-01,HR,UC10,Meeting summaries,263.2,21
+2026-09-01,IT,UC01,General chat & writing,184.8,21
+2026-09-01,IT,UC03,Coding agent,197.4,21
+2026-09-01,IT,UC07,Knowledge search assistant,451.2,21
+2026-09-01,IT,UC10,Meeting summaries,338.4,21
+2026-09-01,Legal,UC01,General chat & writing,8.8,21
+2026-09-01,Legal,UC02,Technical & research chat,11,21
+2026-09-01,Legal,UC07,Knowledge search assistant,17.5,21
+2026-09-01,Legal,UC10,Meeting summaries,17.5,21
+2026-09-01,Legal,UC13,Contract review & extraction,25,21
+2026-09-01,Marketing,UC01,General chat & writing,260.7,21
+2026-09-01,Marketing,UC02,Technical & research chat,116.1,21
+2026-09-01,Marketing,UC07,Knowledge search assistant,546,21
+2026-09-01,Marketing,UC10,Meeting summaries,582.4,21
+2026-09-01,Marketing,UC11,Marketing content studio,655.2,21
+2026-09-01,Marketing,UC12,Marketing image generation,509.6,21
+2026-09-01,Marketing,UC18,Product research synthesis,218.4,21
+2026-09-01,Operations,UC01,General chat & writing,278.3,21
+2026-09-01,Operations,UC07,Knowledge search assistant,664.4,21
+2026-09-01,Operations,UC10,Meeting summaries,664.4,21
+2026-09-01,Product,UC01,General chat & writing,207.9,21
+2026-09-01,Product,UC02,Technical & research chat,199.7,21
+2026-09-01,Product,UC07,Knowledge search assistant,446.4,21
+2026-09-01,Product,UC10,Meeting summaries,502.2,21
+2026-09-01,Product,UC17,Data analysis & SQL assistant,223.2,21
+2026-09-01,Product,UC18,Product research synthesis,446.4,21
+2026-10-01,Customer Support,UC01,General chat & writing,480.7,22
+2026-10-01,Customer Support,UC05,Support reply drafting,1792.6,22
+2026-10-01,Customer Support,UC07,Knowledge search assistant,1698.3,22
+2026-10-01,Customer Support,UC10,Meeting summaries,1132.2,22
+2026-10-01,Data & Analytics,UC01,General chat & writing,179.3,22
+2026-10-01,Data & Analytics,UC02,Technical & research chat,207.9,22
+2026-10-01,Data & Analytics,UC03,Coding agent,292.2,22
+2026-10-01,Data & Analytics,UC07,Knowledge search assistant,340.9,22
+2026-10-01,Data & Analytics,UC10,Meeting summaries,340.9,22
+2026-10-01,Data & Analytics,UC17,Data analysis & SQL assistant,462.6,22
+2026-10-01,Engineering,UC01,General chat & writing,1168.8,22
+2026-10-01,Engineering,UC02,Technical & research chat,1157.8,22
+2026-10-01,Engineering,UC03,Coding agent,2971.6,22
+2026-10-01,Engineering,UC04,Code review bot,3230,22
+2026-10-01,Engineering,UC07,Knowledge search assistant,2261,22
+2026-10-01,Engineering,UC10,Meeting summaries,1938,22
+2026-10-01,Finance,UC01,General chat & writing,149.1,22
+2026-10-01,Finance,UC07,Knowledge search assistant,323.4,22
+2026-10-01,Finance,UC10,Meeting summaries,323.4,22
+2026-10-01,Finance,UC13,Contract review & extraction,115.5,22
+2026-10-01,Finance,UC17,Data analysis & SQL assistant,231,22
+2026-10-01,HR,UC01,General chat & writing,107.3,22
+2026-10-01,HR,UC07,Knowledge search assistant,264,22
+2026-10-01,HR,UC10,Meeting summaries,264,22
+2026-10-01,IT,UC01,General chat & writing,194.7,22
+2026-10-01,IT,UC03,Coding agent,198.1,22
+2026-10-01,IT,UC07,Knowledge search assistant,452.8,22
+2026-10-01,IT,UC10,Meeting summaries,339.6,22
+2026-10-01,Legal,UC01,General chat & writing,8.8,22
+2026-10-01,Legal,UC02,Technical & research chat,11,22
+2026-10-01,Legal,UC07,Knowledge search assistant,17.5,22
+2026-10-01,Legal,UC10,Meeting summaries,17.5,22
+2026-10-01,Legal,UC13,Contract review & extraction,25,22
+2026-10-01,Marketing,UC01,General chat & writing,286.6,22
+2026-10-01,Marketing,UC02,Technical & research chat,116.6,22
+2026-10-01,Marketing,UC07,Knowledge search assistant,548.2,22
+2026-10-01,Marketing,UC10,Meeting summaries,584.8,22
+2026-10-01,Marketing,UC11,Marketing content studio,657.9,22
+2026-10-01,Marketing,UC12,Marketing image generation,511.7,22
+2026-10-01,Marketing,UC18,Product research synthesis,219.3,22
+2026-10-01,Operations,UC01,General chat & writing,273.9,22
+2026-10-01,Operations,UC07,Knowledge search assistant,665.6,22
+2026-10-01,Operations,UC10,Meeting summaries,665.6,22
+2026-10-01,Product,UC01,General chat & writing,206.3,22
+2026-10-01,Product,UC02,Technical & research chat,205.7,22
+2026-10-01,Product,UC07,Knowledge search assistant,448.8,22
+2026-10-01,Product,UC10,Meeting summaries,504.9,22
+2026-10-01,Product,UC17,Data analysis & SQL assistant,224.4,22
+2026-10-01,Product,UC18,Product research synthesis,448.8,22
+2026-11-01,Customer Support,UC01,General chat & writing,467,19
+2026-11-01,Customer Support,UC05,Support reply drafting,1786.9,19
+2026-11-01,Customer Support,UC07,Knowledge search assistant,1692.9,19
+2026-11-01,Customer Support,UC10,Meeting summaries,1128.6,19
+2026-11-01,Data & Analytics,UC01,General chat & writing,182.6,19
+2026-11-01,Data & Analytics,UC02,Technical & research chat,210.1,19
+2026-11-01,Data & Analytics,UC03,Coding agent,295.2,19
+2026-11-01,Data & Analytics,UC07,Knowledge search assistant,344.4,19
+2026-11-01,Data & Analytics,UC10,Meeting summaries,344.4,19
+2026-11-01,Data & Analytics,UC17,Data analysis & SQL assistant,467.4,19
+2026-11-01,Engineering,UC01,General chat & writing,1202.9,19
+2026-11-01,Engineering,UC02,Technical & research chat,1147.3,19
+2026-11-01,Engineering,UC03,Coding agent,2988.2,19
+2026-11-01,Engineering,UC04,Code review bot,3248,19
+2026-11-01,Engineering,UC07,Knowledge search assistant,2273.6,19
+2026-11-01,Engineering,UC10,Meeting summaries,1948.8,19
+2026-11-01,Finance,UC01,General chat & writing,152.4,19
+2026-11-01,Finance,UC07,Knowledge search assistant,324.1,19
+2026-11-01,Finance,UC10,Meeting summaries,324.1,19
+2026-11-01,Finance,UC13,Contract review & extraction,115.8,19
+2026-11-01,Finance,UC17,Data analysis & SQL assistant,231.5,19
+2026-11-01,HR,UC01,General chat & writing,109.5,19
+2026-11-01,HR,UC07,Knowledge search assistant,264.8,19
+2026-11-01,HR,UC10,Meeting summaries,264.8,19
+2026-11-01,IT,UC01,General chat & writing,198,19
+2026-11-01,IT,UC03,Coding agent,198.4,19
+2026-11-01,IT,UC07,Knowledge search assistant,453.6,19
+2026-11-01,IT,UC10,Meeting summaries,340.2,19
+2026-11-01,Legal,UC01,General chat & writing,8.2,19
+2026-11-01,Legal,UC02,Technical & research chat,11,19
+2026-11-01,Legal,UC07,Knowledge search assistant,17.5,19
+2026-11-01,Legal,UC10,Meeting summaries,17.5,19
+2026-11-01,Legal,UC13,Contract review & extraction,25,19
+2026-11-01,Marketing,UC01,General chat & writing,267.3,19
+2026-11-01,Marketing,UC02,Technical & research chat,114.4,19
+2026-11-01,Marketing,UC07,Knowledge search assistant,551.2,19
+2026-11-01,Marketing,UC10,Meeting summaries,588,19
+2026-11-01,Marketing,UC11,Marketing content studio,661.5,19
+2026-11-01,Marketing,UC12,Marketing image generation,514.5,19
+2026-11-01,Marketing,UC18,Product research synthesis,220.5,19
+2026-11-01,Operations,UC01,General chat & writing,272.8,19
+2026-11-01,Operations,UC07,Knowledge search assistant,666.4,19
+2026-11-01,Operations,UC10,Meeting summaries,666.4,19
+2026-11-01,Product,UC01,General chat & writing,207.4,19
+2026-11-01,Product,UC02,Technical & research chat,198,19
+2026-11-01,Product,UC07,Knowledge search assistant,452,19
+2026-11-01,Product,UC10,Meeting summaries,508.5,19
+2026-11-01,Product,UC17,Data analysis & SQL assistant,226,19
+2026-11-01,Product,UC18,Product research synthesis,452,19
+2026-12-01,Customer Support,UC01,General chat & writing,472.5,22
+2026-12-01,Customer Support,UC05,Support reply drafting,1780.3,22
+2026-12-01,Customer Support,UC07,Knowledge search assistant,1686.6,22
+2026-12-01,Customer Support,UC10,Meeting summaries,1124.4,22
+2026-12-01,Data & Analytics,UC01,General chat & writing,185.4,22
+2026-12-01,Data & Analytics,UC02,Technical & research chat,211.8,22
+2026-12-01,Data & Analytics,UC03,Coding agent,297.6,22
+2026-12-01,Data & Analytics,UC07,Knowledge search assistant,347.2,22
+2026-12-01,Data & Analytics,UC10,Meeting summaries,347.2,22
+2026-12-01,Data & Analytics,UC17,Data analysis & SQL assistant,471.2,22
+2026-12-01,Engineering,UC01,General chat & writing,1220.5,22
+2026-12-01,Engineering,UC02,Technical & research chat,1219.4,22
+2026-12-01,Engineering,UC03,Coding agent,3003.8,22
+2026-12-01,Engineering,UC04,Code review bot,3265,22
+2026-12-01,Engineering,UC07,Knowledge search assistant,2285.5,22
+2026-12-01,Engineering,UC10,Meeting summaries,1959,22
+2026-12-01,Finance,UC01,General chat & writing,165,22
+2026-12-01,Finance,UC07,Knowledge search assistant,325.5,22
+2026-12-01,Finance,UC10,Meeting summaries,325.5,22
+2026-12-01,Finance,UC13,Contract review & extraction,116.2,22
+2026-12-01,Finance,UC17,Data analysis & SQL assistant,232.5,22
+2026-12-01,HR,UC01,General chat & writing,108.9,22
+2026-12-01,HR,UC07,Knowledge search assistant,265.6,22
+2026-12-01,HR,UC10,Meeting summaries,265.6,22
+2026-12-01,IT,UC01,General chat & writing,205.2,22
+2026-12-01,IT,UC03,Coding agent,198.8,22
+2026-12-01,IT,UC07,Knowledge search assistant,454.4,22
+2026-12-01,IT,UC10,Meeting summaries,340.8,22
+2026-12-01,Legal,UC01,General chat & writing,8.8,22
+2026-12-01,Legal,UC02,Technical & research chat,11,22
+2026-12-01,Legal,UC07,Knowledge search assistant,17.5,22
+2026-12-01,Legal,UC10,Meeting summaries,17.5,22
+2026-12-01,Legal,UC13,Contract review & extraction,25,22
+2026-12-01,Marketing,UC01,General chat & writing,291,22
+2026-12-01,Marketing,UC02,Technical & research chat,117.2,22
+2026-12-01,Marketing,UC07,Knowledge search assistant,553.5,22
+2026-12-01,Marketing,UC10,Meeting summaries,590.4,22
+2026-12-01,Marketing,UC11,Marketing content studio,664.2,22
+2026-12-01,Marketing,UC12,Marketing image generation,516.6,22
+2026-12-01,Marketing,UC18,Product research synthesis,221.4,22
+2026-12-01,Operations,UC01,General chat & writing,280,22
+2026-12-01,Operations,UC07,Knowledge search assistant,667.6,22
+2026-12-01,Operations,UC10,Meeting summaries,667.6,22
+2026-12-01,Product,UC01,General chat & writing,210.7,22
+2026-12-01,Product,UC02,Technical & research chat,212.3,22
+2026-12-01,Product,UC07,Knowledge search assistant,454.4,22
+2026-12-01,Product,UC10,Meeting summaries,511.2,22
+2026-12-01,Product,UC17,Data analysis & SQL assistant,227.2,22
+2026-12-01,Product,UC18,Product research synthesis,454.4,22

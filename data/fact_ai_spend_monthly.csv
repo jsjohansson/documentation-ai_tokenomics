@@ -1,0 +1,1523 @@
+month,department,cost_category,vendor,cost_usd,requests,total_tokens,seats_assigned,is_complete_month
+2025-01-01,Data & Analytics,Seat licenses,Microsoft,3762,,,198,TRUE
+2025-01-01,Engineering,Seat licenses,Microsoft,46303,,,2437,TRUE
+2025-01-01,IT,Seat licenses,Microsoft,3078,,,162,TRUE
+2025-02-01,Data & Analytics,Seat licenses,Microsoft,3800,,,200,TRUE
+2025-02-01,Data & Analytics,Seat licenses,OpenAI,3200,,,80,TRUE
+2025-02-01,Engineering,Seat licenses,Microsoft,46569,,,2451,TRUE
+2025-02-01,Engineering,Seat licenses,OpenAI,5760,,,144,TRUE
+2025-02-01,IT,Seat licenses,Microsoft,3078,,,162,TRUE
+2025-02-01,Marketing,Seat licenses,OpenAI,2640,,,66,TRUE
+2025-02-01,Operations,Internal app,Microsoft,16.16,28927,98881274,,TRUE
+2025-02-01,Product,Seat licenses,OpenAI,2960,,,74,TRUE
+2025-03-01,Data & Analytics,Coding agent,Anthropic,1893.81,49851,1612721216,,TRUE
+2025-03-01,Data & Analytics,Seat licenses,Microsoft,3838,,,202,TRUE
+2025-03-01,Data & Analytics,Seat licenses,OpenAI,3240,,,81,TRUE
+2025-03-01,Engineering,Coding agent,Anthropic,20235.88,535457,17325437829,,TRUE
+2025-03-01,Engineering,Seat licenses,Microsoft,46873,,,2467,TRUE
+2025-03-01,Engineering,Seat licenses,OpenAI,5800,,,145,TRUE
+2025-03-01,Finance,Seat licenses,Microsoft,1290,,,43,TRUE
+2025-03-01,HR,Seat licenses,Microsoft,930,,,31,TRUE
+2025-03-01,IT,Coding agent,Anthropic,760.76,19848,660538172,,TRUE
+2025-03-01,IT,Seat licenses,Microsoft,3097,,,163,TRUE
+2025-03-01,Legal,Seat licenses,Microsoft,60,,,2,TRUE
+2025-03-01,Marketing,Internal app,Anthropic,1017.42,31392,158076851,,TRUE
+2025-03-01,Marketing,Seat licenses,Microsoft,990,,,33,TRUE
+2025-03-01,Marketing,Seat licenses,OpenAI,2680,,,67,TRUE
+2025-03-01,Operations,Internal app,Microsoft,468.99,852754,2903537460,,TRUE
+2025-03-01,Product,Seat licenses,OpenAI,3000,,,75,TRUE
+2025-04-01,Customer Support,Internal app,OpenAI,25,105355,147539569,,TRUE
+2025-04-01,Customer Support,Seat licenses,OpenAI,3920,,,98,TRUE
+2025-04-01,Data & Analytics,Coding agent,Anthropic,5077.25,125841,4163597668,,TRUE
+2025-04-01,Data & Analytics,Internal app,Anthropic,670.88,18856,187963852,,TRUE
+2025-04-01,Data & Analytics,Seat licenses,Microsoft,3876,,,204,TRUE
+2025-04-01,Data & Analytics,Seat licenses,OpenAI,4000,,,100,TRUE
+2025-04-01,Engineering,Coding agent,Anthropic,51485.83,1307693,42995091694,,TRUE
+2025-04-01,Engineering,Seat licenses,Microsoft,47139,,,2481,TRUE
+2025-04-01,Engineering,Seat licenses,OpenAI,12600,,,315,TRUE
+2025-04-01,Finance,Internal app,Anthropic,78.74,2166,21974203,,TRUE
+2025-04-01,Finance,Seat licenses,Microsoft,1290,,,43,TRUE
+2025-04-01,Finance,Seat licenses,OpenAI,1080,,,27,TRUE
+2025-04-01,HR,Seat licenses,Microsoft,930,,,31,TRUE
+2025-04-01,HR,Seat licenses,OpenAI,760,,,19,TRUE
+2025-04-01,IT,Coding agent,Anthropic,1805.32,45253,1486208160,,TRUE
+2025-04-01,IT,Internal app,OpenAI,3.24,13527,19075434,,TRUE
+2025-04-01,IT,Seat licenses,Microsoft,3097,,,163,TRUE
+2025-04-01,IT,Seat licenses,OpenAI,1360,,,34,TRUE
+2025-04-01,Legal,Seat licenses,Microsoft,60,,,2,TRUE
+2025-04-01,Legal,Seat licenses,OpenAI,80,,,2,TRUE
+2025-04-01,Marketing,Internal app,Anthropic,13417.05,384071,2002342368,,TRUE
+2025-04-01,Marketing,Seat licenses,Microsoft,990,,,33,TRUE
+2025-04-01,Marketing,Seat licenses,OpenAI,4120,,,103,TRUE
+2025-04-01,Operations,Internal app,Microsoft,563.87,1000122,3555170711,,TRUE
+2025-04-01,Operations,Seat licenses,OpenAI,2000,,,50,TRUE
+2025-04-01,Product,Internal app,Anthropic,92.69,2534,25823160,,TRUE
+2025-04-01,Product,Seat licenses,OpenAI,4000,,,100,TRUE
+2025-05-01,Customer Support,Internal app,Anthropic,258.35,13189,62851667,,TRUE
+2025-05-01,Customer Support,Internal app,OpenAI,72.97,317043,429641518,,TRUE
+2025-05-01,Customer Support,Seat licenses,OpenAI,18560,,,464,TRUE
+2025-05-01,Data & Analytics,Coding agent,Anthropic,4865.16,121953,4051164048,,TRUE
+2025-05-01,Data & Analytics,Internal app,Anthropic,8538.69,233795,2406600673,,TRUE
+2025-05-01,Data & Analytics,Seat licenses,Microsoft,3914,,,206,TRUE
+2025-05-01,Data & Analytics,Seat licenses,OpenAI,6800,,,170,TRUE
+2025-05-01,Engineering,Coding agent,Anthropic,53219.03,1337949,43750299396,,TRUE
+2025-05-01,Engineering,Internal app,Anthropic,3421.11,51297,990953018,,TRUE
+2025-05-01,Engineering,Seat licenses,Microsoft,47424,,,2496,TRUE
+2025-05-01,Engineering,Seat licenses,OpenAI,38120,,,953,TRUE
+2025-05-01,Finance,Internal app,Anthropic,1175.92,31912,329659299,,TRUE
+2025-05-01,Finance,Seat licenses,Microsoft,1290,,,43,TRUE
+2025-05-01,Finance,Seat licenses,OpenAI,5120,,,128,TRUE
+2025-05-01,HR,Seat licenses,Microsoft,930,,,31,TRUE
+2025-05-01,HR,Seat licenses,OpenAI,3680,,,92,TRUE
+2025-05-01,IT,Coding agent,Anthropic,1916.45,47800,1591085552,,TRUE
+2025-05-01,IT,Embeddings,OpenAI,68.84,1669710,3442039576,,TRUE
+2025-05-01,IT,Internal app,OpenAI,9.93,42859,58600641,,TRUE
+2025-05-01,IT,Seat licenses,Microsoft,3116,,,164,TRUE
+2025-05-01,IT,Seat licenses,OpenAI,6440,,,161,TRUE
+2025-05-01,Legal,Seat licenses,Microsoft,60,,,2,TRUE
+2025-05-01,Legal,Seat licenses,OpenAI,280,,,7,TRUE
+2025-05-01,Marketing,Internal app,Anthropic,14746.64,415196,2164374826,,TRUE
+2025-05-01,Marketing,Seat licenses,Microsoft,1020,,,34,TRUE
+2025-05-01,Marketing,Seat licenses,OpenAI,9520,,,238,TRUE
+2025-05-01,Operations,Internal app,Microsoft,507.96,957030,3260337013,,TRUE
+2025-05-01,Operations,Seat licenses,OpenAI,9560,,,239,TRUE
+2025-05-01,Product,Internal app,Anthropic,1346.83,36137,377845514,,TRUE
+2025-05-01,Product,Seat licenses,OpenAI,7720,,,193,TRUE
+2025-06-01,Customer Support,Internal app,Anthropic,14236.52,748907,3497569477,,TRUE
+2025-06-01,Customer Support,Internal app,OpenAI,70.47,297392,404951718,,TRUE
+2025-06-01,Customer Support,Seat licenses,OpenAI,33640,,,841,TRUE
+2025-06-01,Data & Analytics,Coding agent,Anthropic,5689.62,127294,4215556078,,TRUE
+2025-06-01,Data & Analytics,Internal app,Anthropic,12066.14,324637,3367877079,,TRUE
+2025-06-01,Data & Analytics,Internal app,OpenAI,2.43,162,1082613,,TRUE
+2025-06-01,Data & Analytics,Seat licenses,Anthropic,3240,,,72,TRUE
+2025-06-01,Data & Analytics,Seat licenses,Microsoft,3971,,,209,TRUE
+2025-06-01,Data & Analytics,Seat licenses,OpenAI,9760,,,244,TRUE
+2025-06-01,Engineering,Coding agent,Anthropic,57424.73,1302754,42856280970,,TRUE
+2025-06-01,Engineering,Internal app,Anthropic,22247.45,333117,6467198668,,TRUE
+2025-06-01,Engineering,Internal app,OpenAI,11.71,754,5218339,,TRUE
+2025-06-01,Engineering,Seat licenses,Anthropic,13455,,,299,TRUE
+2025-06-01,Engineering,Seat licenses,Microsoft,47709,,,2511,TRUE
+2025-06-01,Engineering,Seat licenses,OpenAI,64800,,,1620,TRUE
+2025-06-01,Finance,Internal app,Anthropic,1746.38,43201,458506673,,TRUE
+2025-06-01,Finance,Internal app,OpenAI,1.88,121,841356,,TRUE
+2025-06-01,Finance,Seat licenses,Microsoft,1290,,,43,TRUE
+2025-06-01,Finance,Seat licenses,OpenAI,9320,,,233,TRUE
+2025-06-01,HR,Internal app,OpenAI,2.04,127,906083,,TRUE
+2025-06-01,HR,Seat licenses,Microsoft,930,,,31,TRUE
+2025-06-01,HR,Seat licenses,OpenAI,6680,,,167,TRUE
+2025-06-01,IT,Coding agent,Anthropic,2018.46,46380,1509509040,,TRUE
+2025-06-01,IT,Embeddings,OpenAI,342.27,8684412,17113437006,,TRUE
+2025-06-01,IT,Internal app,OpenAI,11.15,42019,59269887,,TRUE
+2025-06-01,IT,Seat licenses,Microsoft,3116,,,164,TRUE
+2025-06-01,IT,Seat licenses,OpenAI,11720,,,293,TRUE
+2025-06-01,Legal,Internal app,Anthropic,91.11,223,9052808,,TRUE
+2025-06-01,Legal,Internal app,OpenAI,0.11,7,47325,,TRUE
+2025-06-01,Legal,Seat licenses,Anthropic,270,,,6,TRUE
+2025-06-01,Legal,Seat licenses,Microsoft,60,,,2,TRUE
+2025-06-01,Legal,Seat licenses,OpenAI,520,,,13,TRUE
+2025-06-01,Marketing,Internal app,Anthropic,14959.42,430357,2218988598,,TRUE
+2025-06-01,Marketing,Internal app,OpenAI,3.8,238,1740301,,TRUE
+2025-06-01,Marketing,Seat licenses,Microsoft,1020,,,34,TRUE
+2025-06-01,Marketing,Seat licenses,OpenAI,15160,,,379,TRUE
+2025-06-01,Operations,Internal app,Microsoft,505.06,933222,3253573357,,TRUE
+2025-06-01,Operations,Internal app,OpenAI,3.93,252,1749649,,TRUE
+2025-06-01,Operations,Seat licenses,OpenAI,17400,,,435,TRUE
+2025-06-01,Product,Internal app,Anthropic,1749.49,48196,489829170,,TRUE
+2025-06-01,Product,Internal app,OpenAI,4.6,309,2033163,,TRUE
+2025-06-01,Product,Seat licenses,Anthropic,3645,,,81,TRUE
+2025-06-01,Product,Seat licenses,OpenAI,11640,,,291,TRUE
+2025-07-01,Customer Support,Internal app,Anthropic,22126.8,1179003,5452785924,,TRUE
+2025-07-01,Customer Support,Internal app,OpenAI,528.27,366222,666526760,,TRUE
+2025-07-01,Customer Support,Seat licenses,Microsoft,390,,,13,TRUE
+2025-07-01,Customer Support,Seat licenses,OpenAI,43720,,,1093,TRUE
+2025-07-01,Data & Analytics,Coding agent,Anthropic,8495.33,132012,4243937238,,TRUE
+2025-07-01,Data & Analytics,Internal app,Anthropic,12760.03,344938,3565968369,,TRUE
+2025-07-01,Data & Analytics,Internal app,OpenAI,67.9,4558,30225319,,TRUE
+2025-07-01,Data & Analytics,Seat licenses,Anthropic,10890,,,242,TRUE
+2025-07-01,Data & Analytics,Seat licenses,Microsoft,4189,,,217,TRUE
+2025-07-01,Data & Analytics,Seat licenses,OpenAI,11800,,,295,TRUE
+2025-07-01,Engineering,Coding agent,Anthropic,87907.39,1354985,45332730479,,TRUE
+2025-07-01,Engineering,Internal app,Anthropic,21015.3,313477,6181740230,,TRUE
+2025-07-01,Engineering,Internal app,OpenAI,299.36,19572,135437144,,TRUE
+2025-07-01,Engineering,Seat licenses,Anthropic,44730,,,994,TRUE
+2025-07-01,Engineering,Seat licenses,Microsoft,48455,,,2541,TRUE
+2025-07-01,Engineering,Seat licenses,OpenAI,83200,,,2080,TRUE
+2025-07-01,Finance,Internal app,Anthropic,6090.53,50140,724603742,,TRUE
+2025-07-01,Finance,Internal app,OpenAI,52.94,3487,23911364,,TRUE
+2025-07-01,Finance,Seat licenses,Microsoft,1740,,,58,TRUE
+2025-07-01,Finance,Seat licenses,OpenAI,12200,,,305,TRUE
+2025-07-01,HR,Internal app,OpenAI,45.76,3014,20391876,,TRUE
+2025-07-01,HR,Seat licenses,Microsoft,1260,,,42,TRUE
+2025-07-01,HR,Seat licenses,OpenAI,8760,,,219,TRUE
+2025-07-01,IT,Coding agent,Anthropic,3193.88,49097,1613083591,,TRUE
+2025-07-01,IT,Embeddings,OpenAI,150.2,3771502,7509935792,,TRUE
+2025-07-01,IT,Internal app,OpenAI,88.57,51183,98763009,,TRUE
+2025-07-01,IT,Seat licenses,Microsoft,3446,,,175,TRUE
+2025-07-01,IT,Seat licenses,OpenAI,15320,,,383,TRUE
+2025-07-01,Legal,Internal app,Anthropic,2579.93,3970,163934526,,TRUE
+2025-07-01,Legal,Internal app,OpenAI,2.67,171,1208657,,TRUE
+2025-07-01,Legal,Seat licenses,Anthropic,855,,,19,TRUE
+2025-07-01,Legal,Seat licenses,Microsoft,90,,,3,TRUE
+2025-07-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-07-01,Marketing,Internal app,Anthropic,15887.52,449752,2358227803,,TRUE
+2025-07-01,Marketing,Internal app,Google,16.54,161,7654939,,TRUE
+2025-07-01,Marketing,Internal app,OpenAI,94.15,5575,41900941,,TRUE
+2025-07-01,Marketing,Seat licenses,Microsoft,1500,,,50,TRUE
+2025-07-01,Marketing,Seat licenses,OpenAI,19040,,,476,TRUE
+2025-07-01,Operations,Internal app,Microsoft,572.66,1075936,3661727683,,TRUE
+2025-07-01,Operations,Internal app,OpenAI,102.69,6739,46166379,,TRUE
+2025-07-01,Operations,Seat licenses,Microsoft,660,,,22,TRUE
+2025-07-01,Operations,Seat licenses,OpenAI,22720,,,568,TRUE
+2025-07-01,Product,Internal app,Anthropic,1781.97,49187,493812681,,TRUE
+2025-07-01,Product,Internal app,Google,81.12,808,40337792,,TRUE
+2025-07-01,Product,Internal app,OpenAI,155.98,7456,66471670,,TRUE
+2025-07-01,Product,Seat licenses,Anthropic,12105,,,269,TRUE
+2025-07-01,Product,Seat licenses,Microsoft,300,,,10,TRUE
+2025-07-01,Product,Seat licenses,OpenAI,14320,,,358,TRUE
+2025-08-01,Customer Support,Batch job,Google,123.83,26925,159556709,,TRUE
+2025-08-01,Customer Support,Internal app,Anthropic,19924.34,1220375,5706985246,,TRUE
+2025-08-01,Customer Support,Internal app,OpenAI,1107.98,401797,963430350,,TRUE
+2025-08-01,Customer Support,Seat licenses,Microsoft,1920,,,64,TRUE
+2025-08-01,Customer Support,Seat licenses,OpenAI,43560,,,1089,TRUE
+2025-08-01,Data & Analytics,Coding agent,Anthropic,8759.84,136761,4514369725,,TRUE
+2025-08-01,Data & Analytics,Internal app,Anthropic,10510.8,340055,3614545863,,TRUE
+2025-08-01,Data & Analytics,Internal app,OpenAI,162.93,11449,79559116,,TRUE
+2025-08-01,Data & Analytics,Seat licenses,Anthropic,11520,,,256,TRUE
+2025-08-01,Data & Analytics,Seat licenses,Microsoft,4887,,,241,TRUE
+2025-08-01,Data & Analytics,Seat licenses,OpenAI,11920,,,298,TRUE
+2025-08-01,Engineering,Coding agent,Anthropic,85845.57,1341804,45052903728,,TRUE
+2025-08-01,Engineering,Internal app,Anthropic,19982.85,350449,6733379662,,TRUE
+2025-08-01,Engineering,Internal app,OpenAI,764.64,54114,371365629,,TRUE
+2025-08-01,Engineering,Seat licenses,Anthropic,47070,,,1046,TRUE
+2025-08-01,Engineering,Seat licenses,Microsoft,50600,,,2618,TRUE
+2025-08-01,Engineering,Seat licenses,OpenAI,83680,,,2092,TRUE
+2025-08-01,Finance,Agent workflow,OpenAI,2076.53,104417,1013094172,,TRUE
+2025-08-01,Finance,Internal app,Anthropic,5965.22,48823,744861100,,TRUE
+2025-08-01,Finance,Internal app,OpenAI,129.77,9089,63519958,,TRUE
+2025-08-01,Finance,Seat licenses,Microsoft,3450,,,115,TRUE
+2025-08-01,Finance,Seat licenses,OpenAI,12280,,,307,TRUE
+2025-08-01,HR,Internal app,OpenAI,116.98,8249,57836387,,TRUE
+2025-08-01,HR,Seat licenses,Microsoft,2460,,,82,TRUE
+2025-08-01,HR,Seat licenses,OpenAI,8800,,,220,TRUE
+2025-08-01,IT,Coding agent,Anthropic,3046.03,47590,1583988324,,TRUE
+2025-08-01,IT,Embeddings,OpenAI,152.85,3934164,7642493070,,TRUE
+2025-08-01,IT,Internal app,OpenAI,207.95,58576,159829963,,TRUE
+2025-08-01,IT,Seat licenses,Microsoft,4755,,,219,TRUE
+2025-08-01,IT,Seat licenses,OpenAI,15360,,,384,TRUE
+2025-08-01,Legal,Internal app,Anthropic,2555.24,4126,175505942,,TRUE
+2025-08-01,Legal,Internal app,OpenAI,6.32,453,3073755,,TRUE
+2025-08-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2025-08-01,Legal,Seat licenses,Microsoft,210,,,7,TRUE
+2025-08-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-08-01,Marketing,Batch job,Google,196.77,41726,248503365,,TRUE
+2025-08-01,Marketing,Image generation,Google,802.04,20051,,,TRUE
+2025-08-01,Marketing,Internal app,Anthropic,14717.44,444230,2285676753,,TRUE
+2025-08-01,Marketing,Internal app,Google,1706.22,17479,874896820,,TRUE
+2025-08-01,Marketing,Internal app,OpenAI,212.03,14938,103826956,,TRUE
+2025-08-01,Marketing,Seat licenses,Microsoft,3360,,,112,TRUE
+2025-08-01,Marketing,Seat licenses,OpenAI,19120,,,478,TRUE
+2025-08-01,Operations,Internal app,Microsoft,551.68,1048407,3568247940,,TRUE
+2025-08-01,Operations,Internal app,OpenAI,235.93,16618,115346580,,TRUE
+2025-08-01,Operations,Seat licenses,Microsoft,3180,,,106,TRUE
+2025-08-01,Operations,Seat licenses,OpenAI,22760,,,569,TRUE
+2025-08-01,Product,Internal app,Anthropic,1507.33,49358,517578551,,TRUE
+2025-08-01,Product,Internal app,Google,8586.58,89162,4401800139,,TRUE
+2025-08-01,Product,Internal app,OpenAI,308.31,20842,150816029,,TRUE
+2025-08-01,Product,Seat licenses,Anthropic,12735,,,283,TRUE
+2025-08-01,Product,Seat licenses,Microsoft,1500,,,50,TRUE
+2025-08-01,Product,Seat licenses,OpenAI,14400,,,360,TRUE
+2025-09-01,Customer Support,Batch job,Google,481.37,102145,606563579,,TRUE
+2025-09-01,Customer Support,Batch job,OpenAI,10.18,177928,241367484,,TRUE
+2025-09-01,Customer Support,Internal app,Anthropic,17019.75,1289766,6001552229,,TRUE
+2025-09-01,Customer Support,Internal app,Microsoft,0.02,24,123396,,TRUE
+2025-09-01,Customer Support,Internal app,OpenAI,1168.07,243204,838946937,,TRUE
+2025-09-01,Customer Support,Seat licenses,Microsoft,3450,,,115,TRUE
+2025-09-01,Customer Support,Seat licenses,OpenAI,43440,,,1086,TRUE
+2025-09-01,Data & Analytics,Coding agent,Anthropic,9505.81,152564,5038410310,,TRUE
+2025-09-01,Data & Analytics,Internal app,Anthropic,8400.26,372631,3895272671,,TRUE
+2025-09-01,Data & Analytics,Internal app,Microsoft,0,5,27865,,TRUE
+2025-09-01,Data & Analytics,Internal app,OpenAI,190.02,14987,108858273,,TRUE
+2025-09-01,Data & Analytics,Seat licenses,Anthropic,11655,,,259,TRUE
+2025-09-01,Data & Analytics,Seat licenses,Microsoft,5604,,,266,TRUE
+2025-09-01,Data & Analytics,Seat licenses,OpenAI,12080,,,302,TRUE
+2025-09-01,Engineering,Coding agent,Anthropic,93373.95,1509778,49545482636,,TRUE
+2025-09-01,Engineering,Internal app,Anthropic,17134.25,356012,7013544755,,TRUE
+2025-09-01,Engineering,Internal app,Microsoft,0.02,20,109593,,TRUE
+2025-09-01,Engineering,Internal app,OpenAI,831.32,63857,458819289,,TRUE
+2025-09-01,Engineering,Seat licenses,Anthropic,47340,,,1052,TRUE
+2025-09-01,Engineering,Seat licenses,Microsoft,52726,,,2694,TRUE
+2025-09-01,Engineering,Seat licenses,OpenAI,84160,,,2104,TRUE
+2025-09-01,Finance,Agent workflow,OpenAI,8967.72,450955,4496847450,,TRUE
+2025-09-01,Finance,Internal app,Anthropic,5711.1,57257,839402098,,TRUE
+2025-09-01,Finance,Internal app,Microsoft,0,4,22930,,TRUE
+2025-09-01,Finance,Internal app,OpenAI,145.79,11287,81759434,,TRUE
+2025-09-01,Finance,Seat licenses,Microsoft,5160,,,172,TRUE
+2025-09-01,Finance,Seat licenses,OpenAI,12320,,,308,TRUE
+2025-09-01,HR,Internal app,OpenAI,128.61,10117,72993782,,TRUE
+2025-09-01,HR,Seat licenses,Microsoft,3690,,,123,TRUE
+2025-09-01,HR,Seat licenses,OpenAI,8800,,,220,TRUE
+2025-09-01,IT,Batch job,OpenAI,1.46,24825,34585341,,TRUE
+2025-09-01,IT,Coding agent,Anthropic,3311.34,53380,1820023789,,TRUE
+2025-09-01,IT,Embeddings,OpenAI,160.15,3947325,8007705116,,TRUE
+2025-09-01,IT,Internal app,Microsoft,0,4,19487,,TRUE
+2025-09-01,IT,Internal app,OpenAI,228.22,37280,150150161,,TRUE
+2025-09-01,IT,Seat licenses,Microsoft,6015,,,261,TRUE
+2025-09-01,IT,Seat licenses,OpenAI,15400,,,385,TRUE
+2025-09-01,Legal,Internal app,Anthropic,2745.59,4938,204627567,,TRUE
+2025-09-01,Legal,Internal app,OpenAI,7.34,571,4122108,,TRUE
+2025-09-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2025-09-01,Legal,Seat licenses,Microsoft,300,,,10,TRUE
+2025-09-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-09-01,Marketing,Batch job,Google,733.76,160619,934879913,,TRUE
+2025-09-01,Marketing,Image generation,Google,2559.76,63994,,,TRUE
+2025-09-01,Marketing,Internal app,Anthropic,19351.51,604216,3187272363,,TRUE
+2025-09-01,Marketing,Internal app,Google,2953.16,30643,1503163659,,TRUE
+2025-09-01,Marketing,Internal app,Microsoft,0.01,8,42485,,TRUE
+2025-09-01,Marketing,Internal app,OpenAI,243.34,19353,141166221,,TRUE
+2025-09-01,Marketing,Seat licenses,Microsoft,5220,,,174,TRUE
+2025-09-01,Marketing,Seat licenses,OpenAI,19200,,,480,TRUE
+2025-09-01,Operations,Internal app,Microsoft,582.25,1075571,3766344610,,TRUE
+2025-09-01,Operations,Internal app,OpenAI,263.68,20566,146697837,,TRUE
+2025-09-01,Operations,Seat licenses,Microsoft,5700,,,190,TRUE
+2025-09-01,Operations,Seat licenses,OpenAI,22800,,,570,TRUE
+2025-09-01,Product,Internal app,Anthropic,1279.1,56552,579028949,,TRUE
+2025-09-01,Product,Internal app,Google,15672.87,157769,7870236062,,TRUE
+2025-09-01,Product,Internal app,Microsoft,0.01,6,35174,,TRUE
+2025-09-01,Product,Internal app,OpenAI,298.33,24624,183960174,,TRUE
+2025-09-01,Product,Seat licenses,Anthropic,12825,,,285,TRUE
+2025-09-01,Product,Seat licenses,Microsoft,2730,,,91,TRUE
+2025-09-01,Product,Seat licenses,OpenAI,14520,,,363,TRUE
+2025-10-01,Customer Support,Agent workflow,OpenAI,16.7,6450,40058192,,TRUE
+2025-10-01,Customer Support,Batch job,Google,510.46,109441,649900018,,TRUE
+2025-10-01,Customer Support,Batch job,OpenAI,15.48,333483,451922635,,TRUE
+2025-10-01,Customer Support,Internal app,Anthropic,17864.39,1342679,6198503048,,TRUE
+2025-10-01,Customer Support,Internal app,Microsoft,1.94,2387,12820524,,TRUE
+2025-10-01,Customer Support,Internal app,OpenAI,787.9,113722,913983776,,TRUE
+2025-10-01,Customer Support,Seat licenses,Microsoft,4920,,,164,TRUE
+2025-10-01,Customer Support,Seat licenses,OpenAI,43280,,,1082,TRUE
+2025-10-01,Data & Analytics,Agent workflow,OpenAI,4.19,1646,10026734,,TRUE
+2025-10-01,Data & Analytics,Coding agent,Anthropic,10483.18,169604,5681986858,,TRUE
+2025-10-01,Data & Analytics,Internal app,Anthropic,9524.82,419519,4303141311,,TRUE
+2025-10-01,Data & Analytics,Internal app,Microsoft,0.45,544,2973168,,TRUE
+2025-10-01,Data & Analytics,Internal app,OpenAI,127.83,24222,236793464,,TRUE
+2025-10-01,Data & Analytics,Seat licenses,Anthropic,11745,,,261,TRUE
+2025-10-01,Data & Analytics,Seat licenses,Microsoft,6332,,,291,TRUE
+2025-10-01,Data & Analytics,Seat licenses,OpenAI,12160,,,304,TRUE
+2025-10-01,Engineering,Agent workflow,OpenAI,18.55,7126,43632754,,TRUE
+2025-10-01,Engineering,Coding agent,Anthropic,108191.93,1734474,57551676301,,TRUE
+2025-10-01,Engineering,Internal app,Anthropic,19615.8,414507,8194506613,,TRUE
+2025-10-01,Engineering,Internal app,Microsoft,1.91,2299,12610688,,TRUE
+2025-10-01,Engineering,Internal app,OpenAI,577.34,91159,781382454,,TRUE
+2025-10-01,Engineering,Seat licenses,Anthropic,47610,,,1058,TRUE
+2025-10-01,Engineering,Seat licenses,Microsoft,54890,,,2772,TRUE
+2025-10-01,Engineering,Seat licenses,OpenAI,84640,,,2116,TRUE
+2025-10-01,Finance,Agent workflow,OpenAI,14768.42,1118175,11357137362,,TRUE
+2025-10-01,Finance,Internal app,Anthropic,6272.78,61658,914633268,,TRUE
+2025-10-01,Finance,Internal app,Microsoft,0.36,439,2375559,,TRUE
+2025-10-01,Finance,Internal app,OpenAI,98.77,16664,152355997,,TRUE
+2025-10-01,Finance,Seat licenses,Microsoft,6840,,,228,TRUE
+2025-10-01,Finance,Seat licenses,OpenAI,12360,,,309,TRUE
+2025-10-01,HR,Agent workflow,OpenAI,2.46,953,5772639,,TRUE
+2025-10-01,HR,Internal app,Microsoft,0.16,190,1040250,,TRUE
+2025-10-01,HR,Internal app,OpenAI,89.11,16021,152601668,,TRUE
+2025-10-01,HR,Seat licenses,Microsoft,4890,,,163,TRUE
+2025-10-01,HR,Seat licenses,OpenAI,8840,,,221,TRUE
+2025-10-01,IT,Agent workflow,OpenAI,2.59,1009,6008088,,TRUE
+2025-10-01,IT,Batch job,OpenAI,2.27,47490,66335062,,TRUE
+2025-10-01,IT,Coding agent,Anthropic,3813.19,61717,2055660374,,TRUE
+2025-10-01,IT,Embeddings,OpenAI,159.66,4061501,7983066333,,TRUE
+2025-10-01,IT,Internal app,Microsoft,0.36,430,2389502,,TRUE
+2025-10-01,IT,Internal app,OpenAI,161.32,23600,196229817,,TRUE
+2025-10-01,IT,Seat licenses,Microsoft,7275,,,303,TRUE
+2025-10-01,IT,Seat licenses,OpenAI,15440,,,386,TRUE
+2025-10-01,Legal,Agent workflow,OpenAI,0.19,73,428021,,TRUE
+2025-10-01,Legal,Internal app,Anthropic,2910.71,5421,218453044,,TRUE
+2025-10-01,Legal,Internal app,Microsoft,0.01,17,91259,,TRUE
+2025-10-01,Legal,Internal app,OpenAI,5.11,844,7703358,,TRUE
+2025-10-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2025-10-01,Legal,Seat licenses,Microsoft,390,,,13,TRUE
+2025-10-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-10-01,Marketing,Agent workflow,OpenAI,5.13,1979,12289722,,TRUE
+2025-10-01,Marketing,Batch job,Google,694.51,154841,893829263,,TRUE
+2025-10-01,Marketing,Image generation,Google,2763,69075,,,TRUE
+2025-10-01,Marketing,Internal app,Anthropic,18737.13,598796,3098936501,,TRUE
+2025-10-01,Marketing,Internal app,Google,3301.9,33934,1688542408,,TRUE
+2025-10-01,Marketing,Internal app,Microsoft,0.54,676,3578915,,TRUE
+2025-10-01,Marketing,Internal app,OpenAI,168.06,33439,341438273,,TRUE
+2025-10-01,Marketing,Seat licenses,Microsoft,7080,,,236,TRUE
+2025-10-01,Marketing,Seat licenses,OpenAI,19320,,,483,TRUE
+2025-10-01,Operations,Agent workflow,OpenAI,15.55,6116,36071904,,TRUE
+2025-10-01,Operations,Internal app,Microsoft,609.08,1135782,3918462206,,TRUE
+2025-10-01,Operations,Internal app,OpenAI,178.39,28964,255216225,,TRUE
+2025-10-01,Operations,Seat licenses,Microsoft,8160,,,272,TRUE
+2025-10-01,Operations,Seat licenses,OpenAI,22840,,,571,TRUE
+2025-10-01,Product,Agent workflow,OpenAI,6.35,2403,14394251,,TRUE
+2025-10-01,Product,Internal app,Anthropic,1449.02,63943,657850120,,TRUE
+2025-10-01,Product,Internal app,Google,17666.76,177077,8955681261,,TRUE
+2025-10-01,Product,Internal app,Microsoft,0.63,768,4166250,,TRUE
+2025-10-01,Product,Internal app,OpenAI,262.23,59174,653640573,,TRUE
+2025-10-01,Product,Seat licenses,Anthropic,12915,,,287,TRUE
+2025-10-01,Product,Seat licenses,Microsoft,3900,,,130,TRUE
+2025-10-01,Product,Seat licenses,OpenAI,14600,,,365,TRUE
+2025-11-01,Customer Support,Agent workflow,OpenAI,55.25,30230,178368328,,TRUE
+2025-11-01,Customer Support,Batch job,Google,403.53,86617,511445591,,TRUE
+2025-11-01,Customer Support,Batch job,OpenAI,12.41,337111,471647148,,TRUE
+2025-11-01,Customer Support,Internal app,Anthropic,16709.75,1263369,5892061755,,TRUE
+2025-11-01,Customer Support,Internal app,Microsoft,1.93,2305,12858357,,TRUE
+2025-11-01,Customer Support,Internal app,OpenAI,217.84,98672,825449518,,TRUE
+2025-11-01,Customer Support,Seat licenses,Microsoft,5880,,,196,TRUE
+2025-11-01,Customer Support,Seat licenses,OpenAI,43120,,,1078,TRUE
+2025-11-01,Data & Analytics,Agent workflow,OpenAI,14.3,7801,46396521,,TRUE
+2025-11-01,Data & Analytics,Coding agent,Anthropic,8982.59,145727,4827396923,,TRUE
+2025-11-01,Data & Analytics,Internal app,Anthropic,7780.87,345129,3513125310,,TRUE
+2025-11-01,Data & Analytics,Internal app,Microsoft,0.49,607,3240727,,TRUE
+2025-11-01,Data & Analytics,Internal app,OpenAI,43.02,23119,241161479,,TRUE
+2025-11-01,Data & Analytics,Seat licenses,Anthropic,11835,,,263,TRUE
+2025-11-01,Data & Analytics,Seat licenses,Microsoft,6820,,,308,TRUE
+2025-11-01,Data & Analytics,Seat licenses,OpenAI,12280,,,307,TRUE
+2025-11-01,Engineering,Agent workflow,OpenAI,60.43,32014,195342486,,TRUE
+2025-11-01,Engineering,Coding agent,Anthropic,87287.87,1419770,47054772517,,TRUE
+2025-11-01,Engineering,Internal app,Anthropic,15874.64,336552,6583564150,,TRUE
+2025-11-01,Engineering,Internal app,Microsoft,2.13,2628,14033949,,TRUE
+2025-11-01,Engineering,Internal app,OpenAI,178.16,83535,779030529,,TRUE
+2025-11-01,Engineering,Seat licenses,Anthropic,47880,,,1064,TRUE
+2025-11-01,Engineering,Seat licenses,Microsoft,56386,,,2827,TRUE
+2025-11-01,Engineering,Seat licenses,OpenAI,85120,,,2128,TRUE
+2025-11-01,Finance,Agent workflow,OpenAI,4103.23,463864,4536216281,,TRUE
+2025-11-01,Finance,Internal app,Anthropic,5404.53,52103,794385235,,TRUE
+2025-11-01,Finance,Internal app,Microsoft,0.36,451,2379057,,TRUE
+2025-11-01,Finance,Internal app,OpenAI,29.75,15040,144294560,,TRUE
+2025-11-01,Finance,Seat licenses,Microsoft,7980,,,266,TRUE
+2025-11-01,Finance,Seat licenses,OpenAI,12400,,,310,TRUE
+2025-11-01,HR,Agent workflow,OpenAI,8.48,4541,27779706,,TRUE
+2025-11-01,HR,Internal app,Microsoft,0.17,203,1110630,,TRUE
+2025-11-01,HR,Internal app,OpenAI,29.89,15424,158794634,,TRUE
+2025-11-01,HR,Seat licenses,Microsoft,5700,,,190,TRUE
+2025-11-01,HR,Seat licenses,OpenAI,8880,,,222,TRUE
+2025-11-01,IT,Agent workflow,OpenAI,8.16,4354,26287450,,TRUE
+2025-11-01,IT,Batch job,OpenAI,1.73,47809,65948120,,TRUE
+2025-11-01,IT,Coding agent,Anthropic,3144.71,51588,1686490629,,TRUE
+2025-11-01,IT,Embeddings,OpenAI,166.33,4173017,8316274310,,TRUE
+2025-11-01,IT,Internal app,Microsoft,0.37,450,2434856,,TRUE
+2025-11-01,IT,Internal app,OpenAI,42.76,19952,171836835,,TRUE
+2025-11-01,IT,Seat licenses,Microsoft,8134,,,332,TRUE
+2025-11-01,IT,Seat licenses,OpenAI,15440,,,386,TRUE
+2025-11-01,Legal,Agent workflow,OpenAI,0.67,360,2144191,,TRUE
+2025-11-01,Legal,Internal app,Anthropic,2268.56,4185,170277300,,TRUE
+2025-11-01,Legal,Internal app,Microsoft,0.02,23,126401,,TRUE
+2025-11-01,Legal,Internal app,OpenAI,1.52,741,7401427,,TRUE
+2025-11-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2025-11-01,Legal,Seat licenses,Microsoft,450,,,15,TRUE
+2025-11-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-11-01,Marketing,Agent workflow,OpenAI,17.7,9405,56514882,,TRUE
+2025-11-01,Marketing,Batch job,Google,562.28,120313,712319633,,TRUE
+2025-11-01,Marketing,Image generation,Google,2075.12,51878,,,TRUE
+2025-11-01,Marketing,Internal app,Anthropic,13711.92,433584,2231894717,,TRUE
+2025-11-01,Marketing,Internal app,Google,2865.62,29131,1468562500,,TRUE
+2025-11-01,Marketing,Internal app,Microsoft,0.58,695,3809778,,TRUE
+2025-11-01,Marketing,Internal app,OpenAI,57.85,32865,354170859,,TRUE
+2025-11-01,Marketing,Seat licenses,Microsoft,8310,,,277,TRUE
+2025-11-01,Marketing,Seat licenses,OpenAI,19400,,,485,TRUE
+2025-11-01,Operations,Agent workflow,OpenAI,51.05,26893,165922286,,TRUE
+2025-11-01,Operations,Batch job,Microsoft,249.82,919236,3234935473,,TRUE
+2025-11-01,Operations,Internal app,Microsoft,12.64,21850,80732998,,TRUE
+2025-11-01,Operations,Internal app,OpenAI,53.22,26593,250448094,,TRUE
+2025-11-01,Operations,Seat licenses,Microsoft,9810,,,327,TRUE
+2025-11-01,Operations,Seat licenses,OpenAI,22880,,,572,TRUE
+2025-11-01,Product,Agent workflow,OpenAI,21.32,10970,67527009,,TRUE
+2025-11-01,Product,Internal app,Anthropic,1195.92,54998,560914703,,TRUE
+2025-11-01,Product,Internal app,Google,13692.9,140235,6994251984,,TRUE
+2025-11-01,Product,Internal app,Microsoft,0.64,789,4290745,,TRUE
+2025-11-01,Product,Internal app,OpenAI,93.38,56706,671663358,,TRUE
+2025-11-01,Product,Seat licenses,Anthropic,13005,,,289,TRUE
+2025-11-01,Product,Seat licenses,Microsoft,4740,,,158,TRUE
+2025-11-01,Product,Seat licenses,OpenAI,14720,,,368,TRUE
+2025-12-01,Customer Support,Agent workflow,OpenAI,61.98,32932,198015624,,TRUE
+2025-12-01,Customer Support,Batch job,Google,418.21,92786,536042498,,TRUE
+2025-12-01,Customer Support,Batch job,OpenAI,14.09,388087,521127510,,TRUE
+2025-12-01,Customer Support,Internal app,Anthropic,18111.86,1356380,6298847416,,TRUE
+2025-12-01,Customer Support,Internal app,Microsoft,2.02,2450,13405753,,TRUE
+2025-12-01,Customer Support,Internal app,OpenAI,241.9,108352,909376682,,TRUE
+2025-12-01,Customer Support,Seat licenses,Microsoft,5850,,,195,TRUE
+2025-12-01,Customer Support,Seat licenses,OpenAI,43000,,,1075,TRUE
+2025-12-01,Data & Analytics,Agent workflow,OpenAI,17.39,9278,56418240,,TRUE
+2025-12-01,Data & Analytics,Coding agent,Anthropic,9663.81,157244,5237446450,,TRUE
+2025-12-01,Data & Analytics,Internal app,Anthropic,8215.49,366588,3672282161,,TRUE
+2025-12-01,Data & Analytics,Internal app,Microsoft,0.51,605,3376316,,TRUE
+2025-12-01,Data & Analytics,Internal app,OpenAI,47.78,25705,268870371,,TRUE
+2025-12-01,Data & Analytics,Seat licenses,Anthropic,11970,,,266,TRUE
+2025-12-01,Data & Analytics,Seat licenses,Microsoft,6888,,,311,TRUE
+2025-12-01,Data & Analytics,Seat licenses,OpenAI,12440,,,311,TRUE
+2025-12-01,Engineering,Agent workflow,OpenAI,69.33,37280,224812349,,TRUE
+2025-12-01,Engineering,Coding agent,Anthropic,98706.73,1610725,54146205376,,TRUE
+2025-12-01,Engineering,Internal app,Anthropic,16661.33,355521,6806793112,,TRUE
+2025-12-01,Engineering,Internal app,Microsoft,2.14,2630,14170165,,TRUE
+2025-12-01,Engineering,Internal app,OpenAI,194.34,91076,844593517,,TRUE
+2025-12-01,Engineering,Seat licenses,Anthropic,48150,,,1070,TRUE
+2025-12-01,Engineering,Seat licenses,Microsoft,56712,,,2843,TRUE
+2025-12-01,Engineering,Seat licenses,OpenAI,85600,,,2140,TRUE
+2025-12-01,Finance,Agent workflow,Microsoft,4445.17,201184,2191381553,,TRUE
+2025-12-01,Finance,Agent workflow,OpenAI,1031.42,308519,3033021366,,TRUE
+2025-12-01,Finance,Internal app,Anthropic,4258.68,53112,771916965,,TRUE
+2025-12-01,Finance,Internal app,Microsoft,0.4,485,2623113,,TRUE
+2025-12-01,Finance,Internal app,OpenAI,32.4,16326,159596296,,TRUE
+2025-12-01,Finance,Seat licenses,Microsoft,8010,,,267,TRUE
+2025-12-01,Finance,Seat licenses,OpenAI,12480,,,312,TRUE
+2025-12-01,HR,Agent workflow,OpenAI,9.49,5027,30852486,,TRUE
+2025-12-01,HR,Internal app,Microsoft,0.17,198,1096472,,TRUE
+2025-12-01,HR,Internal app,OpenAI,30.69,16376,164751814,,TRUE
+2025-12-01,HR,Seat licenses,Microsoft,5730,,,191,TRUE
+2025-12-01,HR,Seat licenses,OpenAI,8920,,,223,TRUE
+2025-12-01,IT,Agent workflow,OpenAI,9.84,5272,32563371,,TRUE
+2025-12-01,IT,Batch job,OpenAI,1.94,53974,73459460,,TRUE
+2025-12-01,IT,Coding agent,Anthropic,3504.36,56852,1874307079,,TRUE
+2025-12-01,IT,Embeddings,OpenAI,174.03,4342168,8701706040,,TRUE
+2025-12-01,IT,Internal app,Microsoft,0.37,459,2474761,,TRUE
+2025-12-01,IT,Internal app,OpenAI,47.31,21524,189219006,,TRUE
+2025-12-01,IT,Seat licenses,Microsoft,8134,,,332,TRUE
+2025-12-01,IT,Seat licenses,OpenAI,15480,,,387,TRUE
+2025-12-01,Legal,Agent workflow,OpenAI,0.69,369,2224737,,TRUE
+2025-12-01,Legal,Internal app,Anthropic,2059.28,4676,195947261,,TRUE
+2025-12-01,Legal,Internal app,Microsoft,0.02,21,109912,,TRUE
+2025-12-01,Legal,Internal app,OpenAI,1.67,833,8118434,,TRUE
+2025-12-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2025-12-01,Legal,Seat licenses,Microsoft,450,,,15,TRUE
+2025-12-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2025-12-01,Marketing,Agent workflow,OpenAI,20.12,10847,65554503,,TRUE
+2025-12-01,Marketing,Batch job,Google,649.03,140840,826391856,,TRUE
+2025-12-01,Marketing,Image generation,Google,2248.36,56209,,,TRUE
+2025-12-01,Marketing,Internal app,Anthropic,14749.43,454503,2396648499,,TRUE
+2025-12-01,Marketing,Internal app,Google,2903.43,30053,1499219381,,TRUE
+2025-12-01,Marketing,Internal app,Microsoft,0.6,744,3931875,,TRUE
+2025-12-01,Marketing,Internal app,OpenAI,61.93,34929,374833173,,TRUE
+2025-12-01,Marketing,Seat licenses,Microsoft,8370,,,279,TRUE
+2025-12-01,Marketing,Seat licenses,OpenAI,19520,,,488,TRUE
+2025-12-01,Operations,Agent workflow,OpenAI,59.13,31444,186160115,,TRUE
+2025-12-01,Operations,Batch job,Microsoft,309.36,1145852,4011735712,,TRUE
+2025-12-01,Operations,Internal app,Microsoft,1.87,2310,12410392,,TRUE
+2025-12-01,Operations,Internal app,OpenAI,60.08,29361,275517241,,TRUE
+2025-12-01,Operations,Seat licenses,Microsoft,9810,,,327,TRUE
+2025-12-01,Operations,Seat licenses,OpenAI,22920,,,573,TRUE
+2025-12-01,Product,Agent workflow,OpenAI,23.31,12405,74084405,,TRUE
+2025-12-01,Product,Internal app,Anthropic,1338.61,58928,591213115,,TRUE
+2025-12-01,Product,Internal app,Google,16037.89,162496,8013960513,,TRUE
+2025-12-01,Product,Internal app,Microsoft,0.7,844,4670658,,TRUE
+2025-12-01,Product,Internal app,OpenAI,98.29,61087,722587486,,TRUE
+2025-12-01,Product,Seat licenses,Anthropic,13050,,,290,TRUE
+2025-12-01,Product,Seat licenses,Microsoft,4740,,,158,TRUE
+2025-12-01,Product,Seat licenses,OpenAI,14800,,,370,TRUE
+2026-01-01,Customer Support,Agent workflow,OpenAI,59.91,32459,193524196,,TRUE
+2026-01-01,Customer Support,Batch job,Google,420.21,91437,528666741,,TRUE
+2026-01-01,Customer Support,Batch job,OpenAI,11.95,329606,456821150,,TRUE
+2026-01-01,Customer Support,Internal app,Anthropic,16466.23,1226087,5703422470,,TRUE
+2026-01-01,Customer Support,Internal app,Microsoft,2.16,2654,14286187,,TRUE
+2026-01-01,Customer Support,Internal app,OpenAI,256.46,113667,950309004,,TRUE
+2026-01-01,Customer Support,Seat licenses,Microsoft,5850,,,195,TRUE
+2026-01-01,Customer Support,Seat licenses,OpenAI,43480,,,1087,TRUE
+2026-01-01,Data & Analytics,Agent workflow,OpenAI,17.45,9387,56380484,,TRUE
+2026-01-01,Data & Analytics,Coding agent,Anthropic,8240.49,178640,5910221303,,TRUE
+2026-01-01,Data & Analytics,Internal app,Anthropic,9189.67,407356,4145152877,,TRUE
+2026-01-01,Data & Analytics,Internal app,Microsoft,0.53,661,3520505,,TRUE
+2026-01-01,Data & Analytics,Internal app,OpenAI,51.73,27209,281053586,,TRUE
+2026-01-01,Data & Analytics,Seat licenses,Anthropic,12780,,,284,TRUE
+2026-01-01,Data & Analytics,Seat licenses,Microsoft,6956,,,314,TRUE
+2026-01-01,Data & Analytics,Seat licenses,OpenAI,12680,,,317,TRUE
+2026-01-01,Engineering,Agent workflow,OpenAI,70.88,38151,227591906,,TRUE
+2026-01-01,Engineering,Coding agent,Anthropic,83402.22,1826425,59173038602,,TRUE
+2026-01-01,Engineering,Internal app,Anthropic,17954.03,379301,7479082935,,TRUE
+2026-01-01,Engineering,Internal app,Microsoft,2.23,2628,14774714,,TRUE
+2026-01-01,Engineering,Internal app,OpenAI,209.49,98651,882532729,,TRUE
+2026-01-01,Engineering,Seat licenses,Anthropic,56520,,,1256,TRUE
+2026-01-01,Engineering,Seat licenses,Microsoft,57046,,,2860,TRUE
+2026-01-01,Engineering,Seat licenses,OpenAI,87120,,,2178,TRUE
+2026-01-01,Finance,Agent workflow,Microsoft,4224.64,191180,2094967488,,TRUE
+2026-01-01,Finance,Agent workflow,OpenAI,990.42,293962,2981080306,,TRUE
+2026-01-01,Finance,Internal app,Anthropic,2696.85,57428,865128551,,TRUE
+2026-01-01,Finance,Internal app,Microsoft,0.41,502,2741354,,TRUE
+2026-01-01,Finance,Internal app,OpenAI,33.72,17157,163316869,,TRUE
+2026-01-01,Finance,Seat licenses,Microsoft,8040,,,268,TRUE
+2026-01-01,Finance,Seat licenses,OpenAI,12640,,,316,TRUE
+2026-01-01,HR,Agent workflow,OpenAI,9.85,5244,30713645,,TRUE
+2026-01-01,HR,Internal app,Microsoft,0.17,214,1139366,,TRUE
+2026-01-01,HR,Internal app,OpenAI,33.25,17310,174293053,,TRUE
+2026-01-01,HR,Seat licenses,Microsoft,5760,,,192,TRUE
+2026-01-01,HR,Seat licenses,OpenAI,9080,,,227,TRUE
+2026-01-01,IT,Agent workflow,Anthropic,57.38,5695,42846887,,TRUE
+2026-01-01,IT,Agent workflow,OpenAI,10.45,5607,33337947,,TRUE
+2026-01-01,IT,Batch job,OpenAI,1.6,45116,62220675,,TRUE
+2026-01-01,IT,Coding agent,Anthropic,2850.89,61225,2036713373,,TRUE
+2026-01-01,IT,Embeddings,OpenAI,177.18,4468495,8859123690,,TRUE
+2026-01-01,IT,Internal app,Microsoft,0.4,479,2605795,,TRUE
+2026-01-01,IT,Internal app,OpenAI,49.49,22698,194004034,,TRUE
+2026-01-01,IT,Seat licenses,Microsoft,8134,,,332,TRUE
+2026-01-01,IT,Seat licenses,OpenAI,15720,,,393,TRUE
+2026-01-01,Legal,Agent workflow,OpenAI,0.73,390,2360222,,TRUE
+2026-01-01,Legal,Batch job,Anthropic,303.17,4678,193303163,,TRUE
+2026-01-01,Legal,Internal app,Anthropic,867.46,4825,194017037,,TRUE
+2026-01-01,Legal,Internal app,Microsoft,0.02,26,137097,,TRUE
+2026-01-01,Legal,Internal app,OpenAI,1.73,856,8401640,,TRUE
+2026-01-01,Legal,Seat licenses,Anthropic,900,,,20,TRUE
+2026-01-01,Legal,Seat licenses,Microsoft,450,,,15,TRUE
+2026-01-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2026-01-01,Marketing,Agent workflow,OpenAI,20.79,11160,67040179,,TRUE
+2026-01-01,Marketing,Batch job,Google,634.07,140554,805166328,,TRUE
+2026-01-01,Marketing,Image generation,Google,2501,62525,,,TRUE
+2026-01-01,Marketing,Internal app,Anthropic,15444.06,487246,2514152154,,TRUE
+2026-01-01,Marketing,Internal app,Google,3385.66,32948,1622642565,,TRUE
+2026-01-01,Marketing,Internal app,Microsoft,0.61,771,3994429,,TRUE
+2026-01-01,Marketing,Internal app,OpenAI,65.91,37143,398408398,,TRUE
+2026-01-01,Marketing,Seat licenses,Anthropic,1575,,,35,TRUE
+2026-01-01,Marketing,Seat licenses,Microsoft,8400,,,280,TRUE
+2026-01-01,Marketing,Seat licenses,OpenAI,19840,,,496,TRUE
+2026-01-01,Operations,Agent workflow,OpenAI,60.98,32368,197252655,,TRUE
+2026-01-01,Operations,Batch job,Microsoft,287.57,1108594,3701958697,,TRUE
+2026-01-01,Operations,Internal app,Microsoft,1.82,2258,12119763,,TRUE
+2026-01-01,Operations,Internal app,OpenAI,63.91,30893,281338932,,TRUE
+2026-01-01,Operations,Seat licenses,Microsoft,9840,,,328,TRUE
+2026-01-01,Operations,Seat licenses,OpenAI,23480,,,587,TRUE
+2026-01-01,Product,Agent workflow,OpenAI,23.48,12498,75129430,,TRUE
+2026-01-01,Product,Internal app,Anthropic,1328.51,58916,605152483,,TRUE
+2026-01-01,Product,Internal app,Google,16771.31,160954,8149753508,,TRUE
+2026-01-01,Product,Internal app,Microsoft,0.7,869,4598126,,TRUE
+2026-01-01,Product,Internal app,OpenAI,106.09,64623,730597194,,TRUE
+2026-01-01,Product,Seat licenses,Anthropic,13770,,,306,TRUE
+2026-01-01,Product,Seat licenses,Microsoft,4800,,,160,TRUE
+2026-01-01,Product,Seat licenses,OpenAI,15080,,,377,TRUE
+2026-02-01,Customer Support,Agent workflow,OpenAI,58.94,32534,187501001,,TRUE
+2026-02-01,Customer Support,Batch job,Google,511.46,89755,533540734,,TRUE
+2026-02-01,Customer Support,Batch job,OpenAI,11.64,316473,437875350,,TRUE
+2026-02-01,Customer Support,Internal app,Anthropic,15635.15,1169645,5459454233,,TRUE
+2026-02-01,Customer Support,Internal app,Google,126.99,13212,192898450,,TRUE
+2026-02-01,Customer Support,Internal app,Microsoft,1.9,2344,12371963,,TRUE
+2026-02-01,Customer Support,Internal app,OpenAI,237.59,98951,762661545,,TRUE
+2026-02-01,Customer Support,Seat licenses,Microsoft,5820,,,194,TRUE
+2026-02-01,Customer Support,Seat licenses,OpenAI,45360,,,1134,TRUE
+2026-02-01,Data & Analytics,Agent workflow,OpenAI,17.24,9180,56554350,,TRUE
+2026-02-01,Data & Analytics,Coding agent,Anthropic,22257.28,482223,15763024437,,TRUE
+2026-02-01,Data & Analytics,Internal app,Anthropic,9198.93,406444,4333288413,,TRUE
+2026-02-01,Data & Analytics,Internal app,Google,75.42,8097,116114652,,TRUE
+2026-02-01,Data & Analytics,Internal app,Microsoft,0.53,654,3518629,,TRUE
+2026-02-01,Data & Analytics,Internal app,OpenAI,43.77,19346,158806564,,TRUE
+2026-02-01,Data & Analytics,Seat licenses,Anthropic,15030,,,334,TRUE
+2026-02-01,Data & Analytics,Seat licenses,Microsoft,7024,,,317,TRUE
+2026-02-01,Data & Analytics,Seat licenses,OpenAI,13320,,,333,TRUE
+2026-02-01,Engineering,Agent workflow,OpenAI,72.62,38755,234644866,,TRUE
+2026-02-01,Engineering,Coding agent,Anthropic,214255.1,4657513,155058883837,,TRUE
+2026-02-01,Engineering,Internal app,Anthropic,17262.29,374829,7225975046,,TRUE
+2026-02-01,Engineering,Internal app,Google,158.66,16279,243716065,,TRUE
+2026-02-01,Engineering,Internal app,Microsoft,2.07,2596,13527421,,TRUE
+2026-02-01,Engineering,Internal app,OpenAI,172.93,74155,593697110,,TRUE
+2026-02-01,Engineering,Seat licenses,Anthropic,81990,,,1822,TRUE
+2026-02-01,Engineering,Seat licenses,Microsoft,57342,,,2875,TRUE
+2026-02-01,Engineering,Seat licenses,OpenAI,90800,,,2270,TRUE
+2026-02-01,Finance,Agent workflow,Microsoft,4290.21,193517,2114390939,,TRUE
+2026-02-01,Finance,Agent workflow,OpenAI,963.89,297032,2842007973,,TRUE
+2026-02-01,Finance,Internal app,Anthropic,2689.4,58455,868973223,,TRUE
+2026-02-01,Finance,Internal app,Google,40,4187,61302807,,TRUE
+2026-02-01,Finance,Internal app,Microsoft,0.4,495,2648646,,TRUE
+2026-02-01,Finance,Internal app,OpenAI,27.97,12282,100664025,,TRUE
+2026-02-01,Finance,Seat licenses,Microsoft,8070,,,269,TRUE
+2026-02-01,Finance,Seat licenses,OpenAI,13160,,,329,TRUE
+2026-02-01,HR,Agent workflow,OpenAI,9.43,4993,29889903,,TRUE
+2026-02-01,HR,Internal app,Google,45.16,4580,69468868,,TRUE
+2026-02-01,HR,Internal app,Microsoft,0.17,214,1137081,,TRUE
+2026-02-01,HR,Internal app,OpenAI,27.66,12317,101167974,,TRUE
+2026-02-01,HR,Seat licenses,Microsoft,5790,,,193,TRUE
+2026-02-01,HR,Seat licenses,OpenAI,9440,,,236,TRUE
+2026-02-01,IT,Agent workflow,Anthropic,1421.01,143895,1077552358,,TRUE
+2026-02-01,IT,Agent workflow,OpenAI,10.2,5365,33106906,,TRUE
+2026-02-01,IT,Batch job,OpenAI,1.55,42824,59097184,,TRUE
+2026-02-01,IT,Coding agent,Anthropic,7649.65,165106,5470254191,,TRUE
+2026-02-01,IT,Embeddings,OpenAI,297.34,7210376,14866873867,,TRUE
+2026-02-01,IT,Internal app,Google,31.21,3169,48260185,,TRUE
+2026-02-01,IT,Internal app,Microsoft,0.41,495,2682147,,TRUE
+2026-02-01,IT,Internal app,OpenAI,45.65,19247,146751235,,TRUE
+2026-02-01,IT,Seat licenses,Microsoft,8183,,,334,TRUE
+2026-02-01,IT,Seat licenses,OpenAI,16320,,,408,TRUE
+2026-02-01,Legal,Agent workflow,OpenAI,0.74,387,2323064,,TRUE
+2026-02-01,Legal,Batch job,Anthropic,1446.62,22824,920227215,,TRUE
+2026-02-01,Legal,Internal app,Anthropic,842.14,4638,186412629,,TRUE
+2026-02-01,Legal,Internal app,Google,1.87,191,2909832,,TRUE
+2026-02-01,Legal,Internal app,Microsoft,0.02,26,139019,,TRUE
+2026-02-01,Legal,Internal app,OpenAI,1.53,663,5307642,,TRUE
+2026-02-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-02-01,Legal,Seat licenses,Microsoft,450,,,15,TRUE
+2026-02-01,Legal,Seat licenses,OpenAI,720,,,18,TRUE
+2026-02-01,Marketing,Agent workflow,OpenAI,20.69,10994,66844800,,TRUE
+2026-02-01,Marketing,Batch job,Google,706.61,127825,743414585,,TRUE
+2026-02-01,Marketing,Image generation,Google,2593.4,64835,,,TRUE
+2026-02-01,Marketing,Internal app,Anthropic,15670.45,498950,2578938627,,TRUE
+2026-02-01,Marketing,Internal app,Google,4449.54,44974,1814215596,,TRUE
+2026-02-01,Marketing,Internal app,Microsoft,0.61,747,4000727,,TRUE
+2026-02-01,Marketing,Internal app,OpenAI,55.04,24872,213747158,,TRUE
+2026-02-01,Marketing,Seat licenses,Anthropic,6480,,,144,TRUE
+2026-02-01,Marketing,Seat licenses,Microsoft,8460,,,282,TRUE
+2026-02-01,Marketing,Seat licenses,OpenAI,20680,,,517,TRUE
+2026-02-01,Operations,Agent workflow,OpenAI,57.45,29705,185775808,,TRUE
+2026-02-01,Operations,Batch job,Microsoft,278.2,1022562,3566747870,,TRUE
+2026-02-01,Operations,Internal app,Google,57.24,5925,86545226,,TRUE
+2026-02-01,Operations,Internal app,Microsoft,1.85,2255,12176339,,TRUE
+2026-02-01,Operations,Internal app,OpenAI,54.69,23486,185700412,,TRUE
+2026-02-01,Operations,Seat licenses,Microsoft,9840,,,328,TRUE
+2026-02-01,Operations,Seat licenses,OpenAI,25240,,,631,TRUE
+2026-02-01,Product,Agent workflow,OpenAI,23.65,12600,77527197,,TRUE
+2026-02-01,Product,Internal app,Anthropic,1341.25,59589,610916593,,TRUE
+2026-02-01,Product,Internal app,Google,22871.99,193313,8847201304,,TRUE
+2026-02-01,Product,Internal app,Microsoft,0.73,903,4824983,,TRUE
+2026-02-01,Product,Internal app,OpenAI,73.55,36154,328567966,,TRUE
+2026-02-01,Product,Seat licenses,Anthropic,15705,,,349,TRUE
+2026-02-01,Product,Seat licenses,Microsoft,4800,,,160,TRUE
+2026-02-01,Product,Seat licenses,OpenAI,15720,,,393,TRUE
+2026-03-01,Customer Support,Agent workflow,OpenAI,57.19,39615,240036474,,TRUE
+2026-03-01,Customer Support,Batch job,Google,572.34,130976,742954800,,TRUE
+2026-03-01,Customer Support,Batch job,OpenAI,12.26,347896,468226164,,TRUE
+2026-03-01,Customer Support,Internal app,Anthropic,13472.5,1348921,6324537919,,TRUE
+2026-03-01,Customer Support,Internal app,Google,202.22,20196,308980477,,TRUE
+2026-03-01,Customer Support,Internal app,Microsoft,2.32,2828,15250053,,TRUE
+2026-03-01,Customer Support,Internal app,OpenAI,191.22,106709,758731549,,TRUE
+2026-03-01,Customer Support,Seat licenses,Microsoft,5790,,,193,TRUE
+2026-03-01,Customer Support,Seat licenses,OpenAI,47000,,,1175,TRUE
+2026-03-01,Data & Analytics,Agent workflow,OpenAI,16.22,11017,66724534,,TRUE
+2026-03-01,Data & Analytics,Coding agent,Anthropic,48759.91,1056204,34968523510,,TRUE
+2026-03-01,Data & Analytics,Internal app,Anthropic,10913.56,476010,4881713260,,TRUE
+2026-03-01,Data & Analytics,Internal app,Google,129.71,13073,199224378,,TRUE
+2026-03-01,Data & Analytics,Internal app,Microsoft,0.7,826,4610342,,TRUE
+2026-03-01,Data & Analytics,Internal app,OpenAI,34.16,18583,133091585,,TRUE
+2026-03-01,Data & Analytics,Seat licenses,Anthropic,16470,,,366,TRUE
+2026-03-01,Data & Analytics,Seat licenses,Microsoft,7062,,,319,TRUE
+2026-03-01,Data & Analytics,Seat licenses,OpenAI,13840,,,346,TRUE
+2026-03-01,Engineering,Agent workflow,OpenAI,65.58,44910,271367340,,TRUE
+2026-03-01,Engineering,Coding agent,Anthropic,485810.21,10646313,351158410088,,TRUE
+2026-03-01,Engineering,Internal app,Anthropic,18317.61,456010,8851391510,,TRUE
+2026-03-01,Engineering,Internal app,Google,275.64,28028,424909777,,TRUE
+2026-03-01,Engineering,Internal app,Microsoft,2.55,3101,16967404,,TRUE
+2026-03-01,Engineering,Internal app,OpenAI,154.48,85390,613173345,,TRUE
+2026-03-01,Engineering,Seat licenses,Anthropic,97920,,,2176,TRUE
+2026-03-01,Engineering,Seat licenses,Microsoft,57687,,,2892,TRUE
+2026-03-01,Engineering,Seat licenses,OpenAI,94200,,,2355,TRUE
+2026-03-01,Finance,Agent workflow,Microsoft,4987.52,227596,2457812983,,TRUE
+2026-03-01,Finance,Agent workflow,OpenAI,1127.9,349210,3435884805,,TRUE
+2026-03-01,Finance,Internal app,Anthropic,3168.61,68044,1017474268,,TRUE
+2026-03-01,Finance,Internal app,Google,61.02,6171,93841384,,TRUE
+2026-03-01,Finance,Internal app,Microsoft,0.45,551,2983066,,TRUE
+2026-03-01,Finance,Internal app,OpenAI,25.61,14063,100251449,,TRUE
+2026-03-01,Finance,Seat licenses,Microsoft,8100,,,270,TRUE
+2026-03-01,Finance,Seat licenses,OpenAI,13640,,,341,TRUE
+2026-03-01,HR,Agent workflow,OpenAI,8.63,5930,36720245,,TRUE
+2026-03-01,HR,Internal app,Google,72.7,7451,111501987,,TRUE
+2026-03-01,HR,Internal app,Microsoft,0.2,250,1314678,,TRUE
+2026-03-01,HR,Internal app,OpenAI,23.34,12960,92369379,,TRUE
+2026-03-01,HR,Seat licenses,Microsoft,5790,,,193,TRUE
+2026-03-01,HR,Seat licenses,OpenAI,9760,,,244,TRUE
+2026-03-01,IT,Agent workflow,Anthropic,1928.15,192610,1453028747,,TRUE
+2026-03-01,IT,Agent workflow,OpenAI,9.37,6273,39232344,,TRUE
+2026-03-01,IT,Batch job,OpenAI,1.82,49477,68275553,,TRUE
+2026-03-01,IT,Coding agent,Anthropic,17348.52,377775,12597948851,,TRUE
+2026-03-01,IT,Embeddings,OpenAI,192.16,4763933,9608205963,,TRUE
+2026-03-01,IT,Internal app,Google,48.31,4921,73614439,,TRUE
+2026-03-01,IT,Internal app,Microsoft,0.46,556,3025516,,TRUE
+2026-03-01,IT,Internal app,OpenAI,38.83,21618,151297859,,TRUE
+2026-03-01,IT,Seat licenses,Microsoft,8183,,,334,TRUE
+2026-03-01,IT,Seat licenses,OpenAI,16880,,,422,TRUE
+2026-03-01,Legal,Agent workflow,OpenAI,0.68,464,2825442,,TRUE
+2026-03-01,Legal,Batch job,Anthropic,1789.24,28059,1128393833,,TRUE
+2026-03-01,Legal,Internal app,Anthropic,1054.12,5681,235535839,,TRUE
+2026-03-01,Legal,Internal app,Google,3.08,317,4730459,,TRUE
+2026-03-01,Legal,Internal app,Microsoft,0.03,32,171505,,TRUE
+2026-03-01,Legal,Internal app,OpenAI,1.24,693,4910620,,TRUE
+2026-03-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-03-01,Legal,Seat licenses,Microsoft,450,,,15,TRUE
+2026-03-01,Legal,Seat licenses,OpenAI,760,,,19,TRUE
+2026-03-01,Marketing,Agent workflow,OpenAI,19.06,13069,79625410,,TRUE
+2026-03-01,Marketing,Batch job,Google,877.86,197151,1117824246,,TRUE
+2026-03-01,Marketing,Image generation,Google,3869.6,96740,,,TRUE
+2026-03-01,Marketing,Internal app,Anthropic,25302.53,798073,4078302785,,TRUE
+2026-03-01,Marketing,Internal app,Google,5553.73,59341,2227477709,,TRUE
+2026-03-01,Marketing,Internal app,Microsoft,0.78,952,5116565,,TRUE
+2026-03-01,Marketing,Internal app,OpenAI,42.39,23664,168457767,,TRUE
+2026-03-01,Marketing,Seat licenses,Anthropic,9540,,,212,TRUE
+2026-03-01,Marketing,Seat licenses,Microsoft,8490,,,283,TRUE
+2026-03-01,Marketing,Seat licenses,OpenAI,21440,,,536,TRUE
+2026-03-01,Operations,Agent workflow,OpenAI,51.59,35103,212113731,,TRUE
+2026-03-01,Operations,Batch job,Microsoft,319.62,1181889,4125629596,,TRUE
+2026-03-01,Operations,Internal app,Google,91.62,9437,141029341,,TRUE
+2026-03-01,Operations,Internal app,Microsoft,2.19,2726,14475008,,TRUE
+2026-03-01,Operations,Internal app,OpenAI,47.82,26802,191669693,,TRUE
+2026-03-01,Operations,Seat licenses,Microsoft,9870,,,329,TRUE
+2026-03-01,Operations,Seat licenses,OpenAI,26800,,,670,TRUE
+2026-03-01,Product,Agent workflow,OpenAI,21.64,15028,88433679,,TRUE
+2026-03-01,Product,Internal app,Anthropic,1655.04,72985,765265174,,TRUE
+2026-03-01,Product,Internal app,Google,26099.62,232863,10015664355,,TRUE
+2026-03-01,Product,Internal app,Microsoft,0.86,1045,5673872,,TRUE
+2026-03-01,Product,Internal app,OpenAI,60.91,33063,239169858,,TRUE
+2026-03-01,Product,Seat licenses,Anthropic,16965,,,377,TRUE
+2026-03-01,Product,Seat licenses,Microsoft,4830,,,161,TRUE
+2026-03-01,Product,Seat licenses,OpenAI,16320,,,408,TRUE
+2026-04-01,Customer Support,Agent workflow,OpenAI,48.07,37594,227066133,,TRUE
+2026-04-01,Customer Support,Batch job,Google,304.88,97819,534187204,,TRUE
+2026-04-01,Customer Support,Batch job,OpenAI,15.48,346378,476752613,,TRUE
+2026-04-01,Customer Support,Internal app,Anthropic,8671.28,1331226,6098336339,,TRUE
+2026-04-01,Customer Support,Internal app,Google,206.79,21661,315054215,,TRUE
+2026-04-01,Customer Support,Internal app,Microsoft,2.45,3025,16184466,,TRUE
+2026-04-01,Customer Support,Internal app,OpenAI,171.21,118121,836401890,,TRUE
+2026-04-01,Customer Support,Seat licenses,Microsoft,6360,,,212,TRUE
+2026-04-01,Customer Support,Seat licenses,OpenAI,48800,,,1220,TRUE
+2026-04-01,Data & Analytics,Agent workflow,OpenAI,14.09,10859,65833183,,TRUE
+2026-04-01,Data & Analytics,Coding agent,Anthropic,52875.74,1143966,37987274165,,TRUE
+2026-04-01,Data & Analytics,Internal app,Anthropic,11511.89,506872,5277935005,,TRUE
+2026-04-01,Data & Analytics,Internal app,Google,126.83,12843,195377798,,TRUE
+2026-04-01,Data & Analytics,Internal app,Microsoft,0.63,799,4199324,,TRUE
+2026-04-01,Data & Analytics,Internal app,OpenAI,28.18,19607,141606341,,TRUE
+2026-04-01,Data & Analytics,Seat licenses,Anthropic,16605,,,369,TRUE
+2026-04-01,Data & Analytics,Seat licenses,Microsoft,7280,,,327,TRUE
+2026-04-01,Data & Analytics,Seat licenses,OpenAI,14440,,,361,TRUE
+2026-04-01,Engineering,Agent workflow,OpenAI,57.78,45953,272651492,,TRUE
+2026-04-01,Engineering,Coding agent,Anthropic,554525.82,11954010,402602299378,,TRUE
+2026-04-01,Engineering,Internal app,Anthropic,15894.52,464287,8946250292,,TRUE
+2026-04-01,Engineering,Internal app,Google,263.18,27226,402905002,,TRUE
+2026-04-01,Engineering,Internal app,Microsoft,2.63,3191,17390467,,TRUE
+2026-04-01,Engineering,Internal app,OpenAI,130.92,89450,629370276,,TRUE
+2026-04-01,Engineering,Seat licenses,Anthropic,98505,,,2189,TRUE
+2026-04-01,Engineering,Seat licenses,Microsoft,58392,,,2921,TRUE
+2026-04-01,Engineering,Seat licenses,OpenAI,97960,,,2449,TRUE
+2026-04-01,Finance,Agent workflow,Microsoft,4965.66,224430,2409995504,,TRUE
+2026-04-01,Finance,Agent workflow,OpenAI,1228.46,344831,3386210772,,TRUE
+2026-04-01,Finance,Internal app,Anthropic,3326.12,74318,1064553626,,TRUE
+2026-04-01,Finance,Internal app,Google,62.89,6455,94845775,,TRUE
+2026-04-01,Finance,Internal app,Microsoft,0.46,551,3040509,,TRUE
+2026-04-01,Finance,Internal app,OpenAI,21.01,14444,101709958,,TRUE
+2026-04-01,Finance,Seat licenses,Microsoft,8460,,,282,TRUE
+2026-04-01,Finance,Seat licenses,OpenAI,14120,,,353,TRUE
+2026-04-01,HR,Agent workflow,OpenAI,7.6,5917,35455206,,TRUE
+2026-04-01,HR,Internal app,Google,74.17,7622,112682233,,TRUE
+2026-04-01,HR,Internal app,Microsoft,0.2,246,1324016,,TRUE
+2026-04-01,HR,Internal app,OpenAI,18,12337,88492242,,TRUE
+2026-04-01,HR,Seat licenses,Microsoft,6060,,,202,TRUE
+2026-04-01,HR,Seat licenses,OpenAI,10120,,,253,TRUE
+2026-04-01,IT,Agent workflow,Anthropic,1947.96,197401,1467948932,,TRUE
+2026-04-01,IT,Agent workflow,OpenAI,7.98,6258,37164342,,TRUE
+2026-04-01,IT,Batch job,OpenAI,2.2,48216,66354605,,TRUE
+2026-04-01,IT,Coding agent,Anthropic,17771.69,387319,12531821158,,TRUE
+2026-04-01,IT,Embeddings,OpenAI,200,5021289,10000008856,,TRUE
+2026-04-01,IT,Internal app,Google,49.82,5095,75898228,,TRUE
+2026-04-01,IT,Internal app,Microsoft,0.45,548,2958921,,TRUE
+2026-04-01,IT,Internal app,OpenAI,32.65,22454,158772417,,TRUE
+2026-04-01,IT,Seat licenses,Microsoft,8453,,,343,TRUE
+2026-04-01,IT,Seat licenses,OpenAI,17480,,,437,TRUE
+2026-04-01,Legal,Agent workflow,OpenAI,0.57,451,2684160,,TRUE
+2026-04-01,Legal,Batch job,Anthropic,1731.54,26688,1092893677,,TRUE
+2026-04-01,Legal,Internal app,Anthropic,1019.47,5561,227641890,,TRUE
+2026-04-01,Legal,Internal app,Google,3.11,313,4765778,,TRUE
+2026-04-01,Legal,Internal app,Microsoft,0.02,24,130417,,TRUE
+2026-04-01,Legal,Internal app,OpenAI,1.06,712,5125655,,TRUE
+2026-04-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-04-01,Legal,Seat licenses,Microsoft,480,,,16,TRUE
+2026-04-01,Legal,Seat licenses,OpenAI,800,,,20,TRUE
+2026-04-01,Marketing,Agent workflow,OpenAI,16.68,13198,78740003,,TRUE
+2026-04-01,Marketing,Batch job,Google,484.2,151747,838593660,,TRUE
+2026-04-01,Marketing,Image generation,Google,2957.6,73940,,,TRUE
+2026-04-01,Marketing,Internal app,Anthropic,17987.83,569007,2932320769,,TRUE
+2026-04-01,Marketing,Internal app,Google,5411.55,59147,2202304410,,TRUE
+2026-04-01,Marketing,Internal app,Microsoft,0.71,878,4654294,,TRUE
+2026-04-01,Marketing,Internal app,OpenAI,33.98,23750,167969937,,TRUE
+2026-04-01,Marketing,Seat licenses,Anthropic,9585,,,213,TRUE
+2026-04-01,Marketing,Seat licenses,Microsoft,8970,,,299,TRUE
+2026-04-01,Marketing,Seat licenses,OpenAI,22280,,,557,TRUE
+2026-04-01,Operations,Agent workflow,OpenAI,46.19,35407,212451044,,TRUE
+2026-04-01,Operations,Batch job,Microsoft,323.63,1192723,4170179964,,TRUE
+2026-04-01,Operations,Internal app,Google,97.86,9989,149456377,,TRUE
+2026-04-01,Operations,Internal app,Microsoft,2.2,2687,14441425,,TRUE
+2026-04-01,Operations,Internal app,OpenAI,39.61,27022,191923868,,TRUE
+2026-04-01,Operations,Seat licenses,Microsoft,10620,,,354,TRUE
+2026-04-01,Operations,Seat licenses,OpenAI,28560,,,714,TRUE
+2026-04-01,Product,Agent workflow,OpenAI,18.84,14851,88748012,,TRUE
+2026-04-01,Product,Internal app,Anthropic,1587.42,69381,707427223,,TRUE
+2026-04-01,Product,Internal app,Google,27503.22,248443,10420655135,,TRUE
+2026-04-01,Product,Internal app,Microsoft,0.82,1011,5419080,,TRUE
+2026-04-01,Product,Internal app,OpenAI,46.35,32257,228485544,,TRUE
+2026-04-01,Product,Seat licenses,Anthropic,17055,,,379,TRUE
+2026-04-01,Product,Seat licenses,Microsoft,5190,,,173,TRUE
+2026-04-01,Product,Seat licenses,OpenAI,17000,,,425,TRUE
+2026-05-01,Customer Support,Agent workflow,OpenAI,97.29,34955,209038331,,TRUE
+2026-05-01,Customer Support,Batch job,Google,313.33,99176,541639740,,TRUE
+2026-05-01,Customer Support,Batch job,OpenAI,44.74,359299,502896518,,TRUE
+2026-05-01,Customer Support,Internal app,Anthropic,8472.09,1309955,5961148600,,TRUE
+2026-05-01,Customer Support,Internal app,Google,186.24,19218,287210464,,TRUE
+2026-05-01,Customer Support,Internal app,Microsoft,2.28,2807,14961408,,TRUE
+2026-05-01,Customer Support,Internal app,OpenAI,324.63,102112,716029094,,TRUE
+2026-05-01,Customer Support,Seat licenses,Microsoft,8250,,,275,TRUE
+2026-05-01,Customer Support,Seat licenses,OpenAI,49960,,,1249,TRUE
+2026-05-01,Data & Analytics,Agent workflow,OpenAI,29.87,10693,63885932,,TRUE
+2026-05-01,Data & Analytics,Coding agent,Anthropic,51150.13,1092548,36546345158,,TRUE
+2026-05-01,Data & Analytics,Internal app,Anthropic,10906.62,475639,4805779766,,TRUE
+2026-05-01,Data & Analytics,Internal app,Google,115.95,11999,177417846,,TRUE
+2026-05-01,Data & Analytics,Internal app,Microsoft,0.59,738,3909968,,TRUE
+2026-05-01,Data & Analytics,Internal app,OpenAI,57.86,17997,125626426,,TRUE
+2026-05-01,Data & Analytics,Seat licenses,Anthropic,16785,,,373,TRUE
+2026-05-01,Data & Analytics,Seat licenses,Microsoft,7817,,,346,TRUE
+2026-05-01,Data & Analytics,Seat licenses,OpenAI,14920,,,373,TRUE
+2026-05-01,Engineering,Agent workflow,OpenAI,110.04,40179,241040359,,TRUE
+2026-05-01,Engineering,Coding agent,Anthropic,552567.26,11822652,395612472448,,TRUE
+2026-05-01,Engineering,Internal app,Anthropic,14688.05,428476,8261310586,,TRUE
+2026-05-01,Engineering,Internal app,Google,256.1,26588,389870029,,TRUE
+2026-05-01,Engineering,Internal app,Microsoft,2.48,3032,16210589,,TRUE
+2026-05-01,Engineering,Internal app,OpenAI,267.78,82869,586407115,,TRUE
+2026-05-01,Engineering,Seat licenses,Anthropic,99045,,,2201,TRUE
+2026-05-01,Engineering,Seat licenses,Microsoft,59948,,,2978,TRUE
+2026-05-01,Engineering,Seat licenses,OpenAI,100600,,,2515,TRUE
+2026-05-01,Finance,Agent workflow,Microsoft,4558.35,208638,2276797638,,TRUE
+2026-05-01,Finance,Agent workflow,OpenAI,2274.08,320561,2954262215,,TRUE
+2026-05-01,Finance,Internal app,Anthropic,3051.82,68989,992301856,,TRUE
+2026-05-01,Finance,Internal app,Google,63.4,6421,97891776,,TRUE
+2026-05-01,Finance,Internal app,Microsoft,0.42,504,2755374,,TRUE
+2026-05-01,Finance,Internal app,OpenAI,43.95,13747,96244619,,TRUE
+2026-05-01,Finance,Seat licenses,Microsoft,9630,,,321,TRUE
+2026-05-01,Finance,Seat licenses,OpenAI,14480,,,362,TRUE
+2026-05-01,HR,Agent workflow,OpenAI,15.44,5520,32817238,,TRUE
+2026-05-01,HR,Internal app,Google,65.8,6883,100620308,,TRUE
+2026-05-01,HR,Internal app,Microsoft,0.18,218,1179580,,TRUE
+2026-05-01,HR,Internal app,OpenAI,41.13,12719,89555355,,TRUE
+2026-05-01,HR,Seat licenses,Microsoft,6870,,,229,TRUE
+2026-05-01,HR,Seat licenses,OpenAI,10360,,,259,TRUE
+2026-05-01,IT,Agent workflow,Anthropic,2015.03,199925,1518454884,,TRUE
+2026-05-01,IT,Agent workflow,OpenAI,15.94,5765,34748062,,TRUE
+2026-05-01,IT,Batch job,OpenAI,5.74,47048,63903077,,TRUE
+2026-05-01,IT,Coding agent,Anthropic,17569.06,380677,12576920006,,TRUE
+2026-05-01,IT,Embeddings,OpenAI,212.22,5229046,10610806545,,TRUE
+2026-05-01,IT,Internal app,Google,46.31,4838,70570970,,TRUE
+2026-05-01,IT,Internal app,Microsoft,0.45,552,2951136,,TRUE
+2026-05-01,IT,Internal app,OpenAI,70.39,21477,155631990,,TRUE
+2026-05-01,IT,Seat licenses,Microsoft,9312,,,372,TRUE
+2026-05-01,IT,Seat licenses,OpenAI,17880,,,447,TRUE
+2026-05-01,Legal,Agent workflow,OpenAI,1.12,408,2469085,,TRUE
+2026-05-01,Legal,Batch job,Anthropic,1723.14,26794,1108289318,,TRUE
+2026-05-01,Legal,Internal app,Anthropic,971.98,5245,217524583,,TRUE
+2026-05-01,Legal,Internal app,Google,2.8,288,4279998,,TRUE
+2026-05-01,Legal,Internal app,Microsoft,0.02,27,150556,,TRUE
+2026-05-01,Legal,Internal app,OpenAI,2.27,690,4977801,,TRUE
+2026-05-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-05-01,Legal,Seat licenses,Microsoft,540,,,18,TRUE
+2026-05-01,Legal,Seat licenses,OpenAI,800,,,20,TRUE
+2026-05-01,Marketing,Agent workflow,OpenAI,34.49,12397,75683177,,TRUE
+2026-05-01,Marketing,Batch job,Google,452.78,147517,793728105,,TRUE
+2026-05-01,Marketing,Image generation,Google,2720.72,68018,,,TRUE
+2026-05-01,Marketing,Internal app,Anthropic,16911.21,533862,2732162211,,TRUE
+2026-05-01,Marketing,Internal app,Google,5411.85,56357,2155568392,,TRUE
+2026-05-01,Marketing,Internal app,Microsoft,0.7,850,4610125,,TRUE
+2026-05-01,Marketing,Internal app,OpenAI,74.42,22917,161210455,,TRUE
+2026-05-01,Marketing,Seat licenses,Anthropic,9630,,,214,TRUE
+2026-05-01,Marketing,Seat licenses,Microsoft,10410,,,347,TRUE
+2026-05-01,Marketing,Seat licenses,OpenAI,22840,,,571,TRUE
+2026-05-01,Operations,Agent workflow,OpenAI,92.2,33360,198125006,,TRUE
+2026-05-01,Operations,Batch job,Microsoft,312.01,1155006,4009749567,,TRUE
+2026-05-01,Operations,Internal app,Google,91.12,9369,139731473,,TRUE
+2026-05-01,Operations,Internal app,Microsoft,2.09,2508,13873018,,TRUE
+2026-05-01,Operations,Internal app,OpenAI,83.41,26257,184476789,,TRUE
+2026-05-01,Operations,Seat licenses,Microsoft,13110,,,437,TRUE
+2026-05-01,Operations,Seat licenses,OpenAI,29680,,,742,TRUE
+2026-05-01,Product,Agent workflow,OpenAI,38.3,14107,83376424,,TRUE
+2026-05-01,Product,Internal app,Anthropic,1522.52,67551,692992094,,TRUE
+2026-05-01,Product,Internal app,Google,26487.85,230266,10158002271,,TRUE
+2026-05-01,Product,Internal app,Microsoft,0.77,958,5072828,,TRUE
+2026-05-01,Product,Internal app,OpenAI,103.79,32541,226279402,,TRUE
+2026-05-01,Product,Seat licenses,Anthropic,17190,,,382,TRUE
+2026-05-01,Product,Seat licenses,Microsoft,6330,,,211,TRUE
+2026-05-01,Product,Seat licenses,OpenAI,17440,,,436,TRUE
+2026-06-01,Customer Support,Agent workflow,OpenAI,111.16,38047,225967045,,TRUE
+2026-06-01,Customer Support,Batch job,Google,356.96,101720,566657492,,TRUE
+2026-06-01,Customer Support,Batch job,OpenAI,47.15,358503,485241514,,TRUE
+2026-06-01,Customer Support,Internal app,Anthropic,8038.53,1236347,5692835087,,TRUE
+2026-06-01,Customer Support,Internal app,Google,194.28,19878,296417057,,TRUE
+2026-06-01,Customer Support,Internal app,Microsoft,2.35,2842,15573391,,TRUE
+2026-06-01,Customer Support,Internal app,OpenAI,406.97,117358,821346985,,TRUE
+2026-06-01,Customer Support,Seat licenses,Microsoft,10200,,,340,TRUE
+2026-06-01,Customer Support,Seat licenses,OpenAI,49760,,,1244,TRUE
+2026-06-01,Data & Analytics,Agent workflow,OpenAI,31.68,11035,66076395,,TRUE
+2026-06-01,Data & Analytics,Coding agent,Anthropic,56372.84,1234548,40078559843,,TRUE
+2026-06-01,Data & Analytics,Internal app,Anthropic,11559.51,500436,5268796907,,TRUE
+2026-06-01,Data & Analytics,Internal app,Google,129.21,13241,200095307,,TRUE
+2026-06-01,Data & Analytics,Internal app,Microsoft,0.63,770,4181793,,TRUE
+2026-06-01,Data & Analytics,Internal app,OpenAI,69.68,20794,144360560,,TRUE
+2026-06-01,Data & Analytics,Seat licenses,Anthropic,16920,,,376,TRUE
+2026-06-01,Data & Analytics,Seat licenses,Microsoft,8395,,,366,TRUE
+2026-06-01,Data & Analytics,Seat licenses,OpenAI,15040,,,376,TRUE
+2026-06-01,Engineering,Agent workflow,OpenAI,131.78,45712,272117252,,TRUE
+2026-06-01,Engineering,Coding agent,Anthropic,579536.52,12542838,414242842663,,TRUE
+2026-06-01,Engineering,Internal app,Anthropic,15765.47,450732,8863138395,,TRUE
+2026-06-01,Engineering,Internal app,Google,262.91,26549,399962466,,TRUE
+2026-06-01,Engineering,Internal app,Microsoft,2.54,3092,16811945,,TRUE
+2026-06-01,Engineering,Internal app,OpenAI,301.87,88803,630948191,,TRUE
+2026-06-01,Engineering,Seat licenses,Anthropic,99585,,,2213,TRUE
+2026-06-01,Engineering,Seat licenses,Microsoft,61583,,,3038,TRUE
+2026-06-01,Engineering,Seat licenses,OpenAI,101160,,,2529,TRUE
+2026-06-01,Finance,Agent workflow,Microsoft,4967.95,223838,2429416074,,TRUE
+2026-06-01,Finance,Agent workflow,OpenAI,2853.36,343521,3476782929,,TRUE
+2026-06-01,Finance,Internal app,Anthropic,3344.2,74173,1087525290,,TRUE
+2026-06-01,Finance,Internal app,Google,63.18,6484,97274355,,TRUE
+2026-06-01,Finance,Internal app,Microsoft,0.48,584,3204090,,TRUE
+2026-06-01,Finance,Internal app,OpenAI,49.8,14662,105116886,,TRUE
+2026-06-01,Finance,Seat licenses,Microsoft,10830,,,361,TRUE
+2026-06-01,Finance,Seat licenses,OpenAI,14560,,,364,TRUE
+2026-06-01,HR,Agent workflow,OpenAI,16.79,5812,34728453,,TRUE
+2026-06-01,HR,Internal app,Google,72.99,7433,111911743,,TRUE
+2026-06-01,HR,Internal app,Microsoft,0.2,242,1289921,,TRUE
+2026-06-01,HR,Internal app,OpenAI,46.42,13617,95701794,,TRUE
+2026-06-01,HR,Seat licenses,Microsoft,7740,,,258,TRUE
+2026-06-01,HR,Seat licenses,OpenAI,10400,,,260,TRUE
+2026-06-01,IT,Agent workflow,Anthropic,2046.57,203603,1504722794,,TRUE
+2026-06-01,IT,Agent workflow,OpenAI,16.94,5807,34860204,,TRUE
+2026-06-01,IT,Batch job,OpenAI,6.4,47676,67145125,,TRUE
+2026-06-01,IT,Coding agent,Anthropic,18719.95,405537,13371117780,,TRUE
+2026-06-01,IT,Embeddings,OpenAI,202.47,5134248,10123602323,,TRUE
+2026-06-01,IT,Internal app,Google,46.42,4811,71256404,,TRUE
+2026-06-01,IT,Internal app,Microsoft,0.44,540,2884840,,TRUE
+2026-06-01,IT,Internal app,OpenAI,77.41,22755,157499233,,TRUE
+2026-06-01,IT,Seat licenses,Microsoft,10212,,,402,TRUE
+2026-06-01,IT,Seat licenses,OpenAI,17960,,,449,TRUE
+2026-06-01,Legal,Agent workflow,OpenAI,1.26,428,2644289,,TRUE
+2026-06-01,Legal,Batch job,Anthropic,1772.73,27770,1131573929,,TRUE
+2026-06-01,Legal,Internal app,Anthropic,1075.78,5772,239566663,,TRUE
+2026-06-01,Legal,Internal app,Google,3.15,324,4819778,,TRUE
+2026-06-01,Legal,Internal app,Microsoft,0.02,29,161082,,TRUE
+2026-06-01,Legal,Internal app,OpenAI,2.46,719,5093642,,TRUE
+2026-06-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-06-01,Legal,Seat licenses,Microsoft,600,,,20,TRUE
+2026-06-01,Legal,Seat licenses,OpenAI,800,,,20,TRUE
+2026-06-01,Marketing,Agent workflow,OpenAI,35.61,12197,73195102,,TRUE
+2026-06-01,Marketing,Batch job,Google,510.25,149301,812069691,,TRUE
+2026-06-01,Marketing,Image generation,Google,3247.48,81187,,,TRUE
+2026-06-01,Marketing,Internal app,Anthropic,19470.49,610828,3095226671,,TRUE
+2026-06-01,Marketing,Internal app,Google,5407.84,57491,2189626109,,TRUE
+2026-06-01,Marketing,Internal app,Microsoft,0.74,886,4869281,,TRUE
+2026-06-01,Marketing,Internal app,OpenAI,85.31,24954,175036209,,TRUE
+2026-06-01,Marketing,Seat licenses,Anthropic,9675,,,215,TRUE
+2026-06-01,Marketing,Seat licenses,Microsoft,11940,,,398,TRUE
+2026-06-01,Marketing,Seat licenses,OpenAI,22960,,,574,TRUE
+2026-06-01,Operations,Agent workflow,OpenAI,104.28,35923,214937627,,TRUE
+2026-06-01,Operations,Batch job,Microsoft,313.77,1173424,4024807560,,TRUE
+2026-06-01,Operations,Internal app,Google,94.37,9706,145397112,,TRUE
+2026-06-01,Operations,Internal app,Microsoft,2.21,2721,14668079,,TRUE
+2026-06-01,Operations,Internal app,OpenAI,92.21,27043,194480752,,TRUE
+2026-06-01,Operations,Seat licenses,Microsoft,15690,,,523,TRUE
+2026-06-01,Operations,Seat licenses,OpenAI,29760,,,744,TRUE
+2026-06-01,Product,Agent workflow,OpenAI,42.2,14498,89312090,,TRUE
+2026-06-01,Product,Internal app,Anthropic,1666.6,73774,752715935,,TRUE
+2026-06-01,Product,Internal app,Google,28900.39,256546,11121767441,,TRUE
+2026-06-01,Product,Internal app,Microsoft,0.82,1028,5365453,,TRUE
+2026-06-01,Product,Internal app,OpenAI,117.87,34822,239800128,,TRUE
+2026-06-01,Product,Seat licenses,Anthropic,17280,,,384,TRUE
+2026-06-01,Product,Seat licenses,Microsoft,7500,,,250,TRUE
+2026-06-01,Product,Seat licenses,OpenAI,17520,,,438,TRUE
+2026-07-01,Customer Support,Agent workflow,OpenAI,104.72,36333,217201286,,TRUE
+2026-07-01,Customer Support,Batch job,Google,434.63,107100,597372356,,TRUE
+2026-07-01,Customer Support,Batch job,OpenAI,49.53,370647,521317912,,TRUE
+2026-07-01,Customer Support,Internal app,Anthropic,8332.98,1280665,5913566286,,TRUE
+2026-07-01,Customer Support,Internal app,Google,190.1,20111,289778429,,TRUE
+2026-07-01,Customer Support,Internal app,Microsoft,2.27,2848,14987103,,TRUE
+2026-07-01,Customer Support,Internal app,OpenAI,405.95,119460,838344952,,TRUE
+2026-07-01,Customer Support,Seat licenses,Microsoft,11430,,,381,TRUE
+2026-07-01,Customer Support,Seat licenses,OpenAI,33320,,,833,TRUE
+2026-07-01,Data & Analytics,Agent workflow,OpenAI,33.36,11374,68856160,,TRUE
+2026-07-01,Data & Analytics,Coding agent,Anthropic,61169.58,1335164,43725518957,,TRUE
+2026-07-01,Data & Analytics,Internal app,Anthropic,11348.81,495479,5143932596,,TRUE
+2026-07-01,Data & Analytics,Internal app,Google,126.98,12847,193641503,,TRUE
+2026-07-01,Data & Analytics,Internal app,Microsoft,0.63,778,4158544,,TRUE
+2026-07-01,Data & Analytics,Internal app,OpenAI,69.16,20101,143102413,,TRUE
+2026-07-01,Data & Analytics,Seat licenses,Anthropic,17055,,,379,TRUE
+2026-07-01,Data & Analytics,Seat licenses,Microsoft,6958,,,284,TRUE
+2026-07-01,Data & Analytics,Seat licenses,OpenAI,12960,,,324,TRUE
+2026-07-01,Engineering,Agent workflow,OpenAI,129.44,44414,266778936,,TRUE
+2026-07-01,Engineering,Coding agent,Anthropic,585283.31,12646368,420114977918,,TRUE
+2026-07-01,Engineering,Internal app,Anthropic,15390.87,444416,8788371283,,TRUE
+2026-07-01,Engineering,Internal app,Google,271.96,27788,419699983,,TRUE
+2026-07-01,Engineering,Internal app,Microsoft,2.55,3093,16869525,,TRUE
+2026-07-01,Engineering,Internal app,OpenAI,315.88,92217,653552603,,TRUE
+2026-07-01,Engineering,Seat licenses,Anthropic,100125,,,2225,TRUE
+2026-07-01,Engineering,Seat licenses,Microsoft,38600,,,1811,TRUE
+2026-07-01,Engineering,Seat licenses,OpenAI,87320,,,2183,TRUE
+2026-07-01,Finance,Agent workflow,Microsoft,5225.73,234611,2566895160,,TRUE
+2026-07-01,Finance,Agent workflow,OpenAI,2921.36,359856,3500064359,,TRUE
+2026-07-01,Finance,Internal app,Anthropic,3241.44,70571,1040437620,,TRUE
+2026-07-01,Finance,Internal app,Google,59.37,6263,90412670,,TRUE
+2026-07-01,Finance,Internal app,Microsoft,0.48,586,3164455,,TRUE
+2026-07-01,Finance,Internal app,OpenAI,51.36,15317,107128806,,TRUE
+2026-07-01,Finance,Seat licenses,Microsoft,11640,,,388,TRUE
+2026-07-01,Finance,Seat licenses,OpenAI,11000,,,275,TRUE
+2026-07-01,HR,Agent workflow,OpenAI,16.27,5616,33890596,,TRUE
+2026-07-01,HR,Internal app,Google,71.55,7226,110011560,,TRUE
+2026-07-01,HR,Internal app,Microsoft,0.2,242,1323847,,TRUE
+2026-07-01,HR,Internal app,OpenAI,46.48,13636,96314247,,TRUE
+2026-07-01,HR,Seat licenses,Microsoft,8310,,,277,TRUE
+2026-07-01,HR,Seat licenses,OpenAI,7920,,,198,TRUE
+2026-07-01,IT,Agent workflow,Anthropic,1968.4,199940,1470984108,,TRUE
+2026-07-01,IT,Agent workflow,OpenAI,17.64,6056,36359029,,TRUE
+2026-07-01,IT,Batch job,OpenAI,7.17,52323,74790465,,TRUE
+2026-07-01,IT,Coding agent,Anthropic,18617.11,403909,13401778136,,TRUE
+2026-07-01,IT,Embeddings,OpenAI,217.65,5401462,10882477049,,TRUE
+2026-07-01,IT,Internal app,Google,48.08,4867,73697248,,TRUE
+2026-07-01,IT,Internal app,Microsoft,0.43,539,2859453,,TRUE
+2026-07-01,IT,Internal app,OpenAI,78.03,23013,161003603,,TRUE
+2026-07-01,IT,Seat licenses,Microsoft,9718,,,365,TRUE
+2026-07-01,IT,Seat licenses,OpenAI,13560,,,339,TRUE
+2026-07-01,Legal,Agent workflow,OpenAI,1.27,444,2662029,,TRUE
+2026-07-01,Legal,Batch job,Anthropic,1812.78,28573,1153406922,,TRUE
+2026-07-01,Legal,Internal app,Anthropic,1024.49,5560,230150048,,TRUE
+2026-07-01,Legal,Internal app,Google,3.01,303,4605947,,TRUE
+2026-07-01,Legal,Internal app,Microsoft,0.02,25,135186,,TRUE
+2026-07-01,Legal,Internal app,OpenAI,2.43,709,4984501,,TRUE
+2026-07-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-07-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-07-01,Legal,Seat licenses,OpenAI,680,,,17,TRUE
+2026-07-01,Marketing,Agent workflow,OpenAI,36.59,12544,75659154,,TRUE
+2026-07-01,Marketing,Batch job,Google,641.85,158866,888326133,,TRUE
+2026-07-01,Marketing,Image generation,Google,3263.48,81587,,,TRUE
+2026-07-01,Marketing,Internal app,Anthropic,19027.42,602891,3052143336,,TRUE
+2026-07-01,Marketing,Internal app,Google,5575.35,60290,2255645230,,TRUE
+2026-07-01,Marketing,Internal app,Microsoft,0.69,855,4590275,,TRUE
+2026-07-01,Marketing,Internal app,OpenAI,89.1,25983,182271592,,TRUE
+2026-07-01,Marketing,Seat licenses,Anthropic,9720,,,216,TRUE
+2026-07-01,Marketing,Seat licenses,Microsoft,12990,,,433,TRUE
+2026-07-01,Marketing,Seat licenses,OpenAI,18840,,,471,TRUE
+2026-07-01,Operations,Agent workflow,OpenAI,101.16,34824,208970888,,TRUE
+2026-07-01,Operations,Batch job,Microsoft,335.66,1250938,4349828371,,TRUE
+2026-07-01,Operations,Internal app,Google,94.55,9551,145799718,,TRUE
+2026-07-01,Operations,Internal app,Microsoft,2.16,2629,14238732,,TRUE
+2026-07-01,Operations,Internal app,OpenAI,94.55,27478,194307796,,TRUE
+2026-07-01,Operations,Seat licenses,Microsoft,17400,,,580,TRUE
+2026-07-01,Operations,Seat licenses,OpenAI,19720,,,493,TRUE
+2026-07-01,Product,Agent workflow,OpenAI,41.14,14205,84729290,,TRUE
+2026-07-01,Product,Internal app,Anthropic,1682.05,74259,741027943,,TRUE
+2026-07-01,Product,Internal app,Google,28006.08,244600,10494099620,,TRUE
+2026-07-01,Product,Internal app,Microsoft,0.78,976,5086163,,TRUE
+2026-07-01,Product,Internal app,OpenAI,113.64,33918,238641147,,TRUE
+2026-07-01,Product,Seat licenses,Anthropic,17370,,,386,TRUE
+2026-07-01,Product,Seat licenses,Microsoft,8280,,,276,TRUE
+2026-07-01,Product,Seat licenses,OpenAI,14960,,,374,TRUE
+2026-08-01,Customer Support,Agent workflow,OpenAI,143.74,33161,200042820,,TRUE
+2026-08-01,Customer Support,Batch job,Google,449.35,110750,593002574,,TRUE
+2026-08-01,Customer Support,Batch job,OpenAI,46.24,359199,492680560,,TRUE
+2026-08-01,Customer Support,Internal app,Anthropic,7143.51,1288341,5950195951,,TRUE
+2026-08-01,Customer Support,Internal app,Google,202.15,19308,286612491,,TRUE
+2026-08-01,Customer Support,Internal app,Microsoft,2.29,2773,15204231,,TRUE
+2026-08-01,Customer Support,Internal app,OpenAI,543.95,111900,793957762,,TRUE
+2026-08-01,Customer Support,Seat licenses,Microsoft,11400,,,380,TRUE
+2026-08-01,Customer Support,Seat licenses,OpenAI,34400,,,860,TRUE
+2026-08-01,Data & Analytics,Agent workflow,OpenAI,44.92,10549,62473139,,TRUE
+2026-08-01,Data & Analytics,Coding agent,Anthropic,48797.91,1283968,42577423272,,TRUE
+2026-08-01,Data & Analytics,Internal app,Anthropic,8033.57,519078,5239959789,,TRUE
+2026-08-01,Data & Analytics,Internal app,Google,128.53,12731,183349817,,TRUE
+2026-08-01,Data & Analytics,Internal app,Microsoft,0.62,763,4092197,,TRUE
+2026-08-01,Data & Analytics,Internal app,OpenAI,101.06,20375,144266797,,TRUE
+2026-08-01,Data & Analytics,Seat licenses,Anthropic,17235,,,383,TRUE
+2026-08-01,Data & Analytics,Seat licenses,Microsoft,7056,,,288,TRUE
+2026-08-01,Data & Analytics,Seat licenses,OpenAI,13760,,,344,TRUE
+2026-08-01,Engineering,Agent workflow,OpenAI,189.23,43772,261086382,,TRUE
+2026-08-01,Engineering,Coding agent,Anthropic,467100.43,12286011,409367342577,,TRUE
+2026-08-01,Engineering,Internal app,Anthropic,11560.1,449813,8705770296,,TRUE
+2026-08-01,Engineering,Internal app,Google,257.89,25101,370221258,,TRUE
+2026-08-01,Engineering,Internal app,Microsoft,2.31,2820,15187571,,TRUE
+2026-08-01,Engineering,Internal app,OpenAI,448.5,92050,643806858,,TRUE
+2026-08-01,Engineering,Seat licenses,Anthropic,100665,,,2237,TRUE
+2026-08-01,Engineering,Seat licenses,Microsoft,38842,,,1822,TRUE
+2026-08-01,Engineering,Seat licenses,OpenAI,86040,,,2151,TRUE
+2026-08-01,Finance,Agent workflow,Microsoft,4743.81,215079,2368057611,,TRUE
+2026-08-01,Finance,Agent workflow,OpenAI,3702.68,330154,3163748629,,TRUE
+2026-08-01,Finance,Internal app,Anthropic,2917.36,72395,1085402249,,TRUE
+2026-08-01,Finance,Internal app,Google,66.5,6323,95718929,,TRUE
+2026-08-01,Finance,Internal app,Microsoft,0.45,552,2949112,,TRUE
+2026-08-01,Finance,Internal app,OpenAI,73.01,15388,107979178,,TRUE
+2026-08-01,Finance,Seat licenses,Microsoft,11670,,,389,TRUE
+2026-08-01,Finance,Seat licenses,OpenAI,11440,,,286,TRUE
+2026-08-01,HR,Agent workflow,OpenAI,23.52,5680,33645623,,TRUE
+2026-08-01,HR,Internal app,Google,76.03,7194,108131237,,TRUE
+2026-08-01,HR,Internal app,Microsoft,0.19,231,1263135,,TRUE
+2026-08-01,HR,Internal app,OpenAI,62.46,13040,91530029,,TRUE
+2026-08-01,HR,Seat licenses,Microsoft,8340,,,278,TRUE
+2026-08-01,HR,Seat licenses,OpenAI,7760,,,194,TRUE
+2026-08-01,IT,Agent workflow,Anthropic,1746.07,212134,1577661255,,TRUE
+2026-08-01,IT,Agent workflow,OpenAI,23.38,5540,33016396,,TRUE
+2026-08-01,IT,Batch job,OpenAI,6.64,51607,70360269,,TRUE
+2026-08-01,IT,Coding agent,Anthropic,15746.17,414535,13983693877,,TRUE
+2026-08-01,IT,Embeddings,OpenAI,223.73,5662506,11186596457,,TRUE
+2026-08-01,IT,Internal app,Google,49.61,4703,70697941,,TRUE
+2026-08-01,IT,Internal app,Microsoft,0.44,540,2877428,,TRUE
+2026-08-01,IT,Internal app,OpenAI,112.68,23349,164150067,,TRUE
+2026-08-01,IT,Seat licenses,Microsoft,9737,,,366,TRUE
+2026-08-01,IT,Seat licenses,OpenAI,14680,,,367,TRUE
+2026-08-01,Legal,Agent workflow,OpenAI,1.79,423,2502807,,TRUE
+2026-08-01,Legal,Batch job,Anthropic,1509.57,29005,1186361101,,TRUE
+2026-08-01,Legal,Internal app,Anthropic,1046.47,5600,236808557,,TRUE
+2026-08-01,Legal,Internal app,Google,3.1,292,4427684,,TRUE
+2026-08-01,Legal,Internal app,Microsoft,0.02,28,145506,,TRUE
+2026-08-01,Legal,Internal app,OpenAI,3.61,727,5185522,,TRUE
+2026-08-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-08-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-08-01,Legal,Seat licenses,OpenAI,680,,,17,TRUE
+2026-08-01,Marketing,Agent workflow,OpenAI,49.33,11450,69195657,,TRUE
+2026-08-01,Marketing,Batch job,Google,689.35,163709,900992951,,TRUE
+2026-08-01,Marketing,Image generation,Google,3394.62,84430,,,TRUE
+2026-08-01,Marketing,Internal app,Anthropic,12775.34,590829,3007591230,,TRUE
+2026-08-01,Marketing,Internal app,Google,5462.11,57601,2218031320,,TRUE
+2026-08-01,Marketing,Internal app,Microsoft,0.72,873,4809168,,TRUE
+2026-08-01,Marketing,Internal app,OpenAI,118.27,24016,171446165,,TRUE
+2026-08-01,Marketing,Seat licenses,Anthropic,9765,,,217,TRUE
+2026-08-01,Marketing,Seat licenses,Microsoft,13020,,,434,TRUE
+2026-08-01,Marketing,Seat licenses,OpenAI,20880,,,522,TRUE
+2026-08-01,Operations,Agent workflow,OpenAI,135.19,31884,192749360,,TRUE
+2026-08-01,Operations,Batch job,Microsoft,340.73,1255482,4384909270,,TRUE
+2026-08-01,Operations,Internal app,Google,94.08,9052,135801814,,TRUE
+2026-08-01,Operations,Internal app,Microsoft,2.02,2538,13174034,,TRUE
+2026-08-01,Operations,Internal app,OpenAI,128.36,25889,187938798,,TRUE
+2026-08-01,Operations,Seat licenses,Microsoft,17400,,,580,TRUE
+2026-08-01,Operations,Seat licenses,OpenAI,21160,,,529,TRUE
+2026-08-01,Product,Agent workflow,OpenAI,61.68,14444,86750185,,TRUE
+2026-08-01,Product,Internal app,Anthropic,1190.54,75419,779798101,,TRUE
+2026-08-01,Product,Internal app,Google,27097.79,236971,10338550498,,TRUE
+2026-08-01,Product,Internal app,Microsoft,0.8,971,5290357,,TRUE
+2026-08-01,Product,Internal app,OpenAI,171.72,34522,248638544,,TRUE
+2026-08-01,Product,Seat licenses,Anthropic,17460,,,388,TRUE
+2026-08-01,Product,Seat licenses,Microsoft,8340,,,278,TRUE
+2026-08-01,Product,Seat licenses,OpenAI,14840,,,371,TRUE
+2026-09-01,Customer Support,Agent workflow,OpenAI,253.74,37524,225487351,,TRUE
+2026-09-01,Customer Support,Batch job,Google,657.94,137218,766729328,,TRUE
+2026-09-01,Customer Support,Batch job,OpenAI,45.44,370212,486639404,,TRUE
+2026-09-01,Customer Support,Internal app,Anthropic,7211.7,1333894,6102380938,,TRUE
+2026-09-01,Customer Support,Internal app,Google,277.45,20270,312010074,,TRUE
+2026-09-01,Customer Support,Internal app,Microsoft,2.32,2864,15340899,,TRUE
+2026-09-01,Customer Support,Internal app,OpenAI,910.73,122276,865333556,,TRUE
+2026-09-01,Customer Support,Seat licenses,Microsoft,11370,,,379,TRUE
+2026-09-01,Customer Support,Seat licenses,OpenAI,34800,,,870,TRUE
+2026-09-01,Data & Analytics,Agent workflow,OpenAI,77.92,11447,68352421,,TRUE
+2026-09-01,Data & Analytics,Coding agent,Anthropic,50331.44,1345850,44365727860,,TRUE
+2026-09-01,Data & Analytics,Internal app,Anthropic,8498.72,569555,5792533513,,TRUE
+2026-09-01,Data & Analytics,Internal app,Google,193.9,14410,217203909,,TRUE
+2026-09-01,Data & Analytics,Internal app,Microsoft,0.67,819,4395317,,TRUE
+2026-09-01,Data & Analytics,Internal app,OpenAI,158.9,21421,148943338,,TRUE
+2026-09-01,Data & Analytics,Seat licenses,Anthropic,17370,,,386,TRUE
+2026-09-01,Data & Analytics,Seat licenses,Microsoft,7105,,,290,TRUE
+2026-09-01,Data & Analytics,Seat licenses,OpenAI,14240,,,356,TRUE
+2026-09-01,Engineering,Agent workflow,OpenAI,333.58,48564,291816676,,TRUE
+2026-09-01,Engineering,Coding agent,Anthropic,533126.23,14238809,476636226317,,TRUE
+2026-09-01,Engineering,Internal app,Anthropic,12186.09,490683,9576789223,,TRUE
+2026-09-01,Engineering,Internal app,Google,402.98,30609,447679176,,TRUE
+2026-09-01,Engineering,Internal app,Microsoft,2.68,3215,17799640,,TRUE
+2026-09-01,Engineering,Internal app,OpenAI,774.4,101399,729001417,,TRUE
+2026-09-01,Engineering,Seat licenses,Anthropic,101205,,,2249,TRUE
+2026-09-01,Engineering,Seat licenses,Microsoft,39054,,,1832,TRUE
+2026-09-01,Engineering,Seat licenses,OpenAI,90000,,,2250,TRUE
+2026-09-01,Finance,Agent workflow,Microsoft,4765.08,216725,2321834860,,TRUE
+2026-09-01,Finance,Agent workflow,OpenAI,7291.55,333488,3200743101,,TRUE
+2026-09-01,Finance,Internal app,Anthropic,3078.44,78005,1148250555,,TRUE
+2026-09-01,Finance,Internal app,Google,88.86,6635,99991500,,TRUE
+2026-09-01,Finance,Internal app,Microsoft,0.49,599,3223316,,TRUE
+2026-09-01,Finance,Internal app,OpenAI,119.84,16198,113831771,,TRUE
+2026-09-01,Finance,Seat licenses,Microsoft,11730,,,391,TRUE
+2026-09-01,Finance,Seat licenses,OpenAI,12280,,,307,TRUE
+2026-09-01,HR,Agent workflow,OpenAI,39.3,5796,34183489,,TRUE
+2026-09-01,HR,Internal app,Google,106.24,7944,118781199,,TRUE
+2026-09-01,HR,Internal app,Microsoft,0.19,245,1267794,,TRUE
+2026-09-01,HR,Internal app,OpenAI,111.1,14892,103422154,,TRUE
+2026-09-01,HR,Seat licenses,Microsoft,8400,,,280,TRUE
+2026-09-01,HR,Seat licenses,OpenAI,8040,,,201,TRUE
+2026-09-01,IT,Agent workflow,Anthropic,1633.54,205634,1496643864,,TRUE
+2026-09-01,IT,Agent workflow,OpenAI,42.28,6347,37061876,,TRUE
+2026-09-01,IT,Batch job,OpenAI,6.03,48730,65391199,,TRUE
+2026-09-01,IT,Coding agent,Anthropic,16955.72,454422,15056176949,,TRUE
+2026-09-01,IT,Embeddings,OpenAI,229.76,5675622,11488201340,,TRUE
+2026-09-01,IT,Internal app,Google,68.63,5129,76605594,,TRUE
+2026-09-01,IT,Internal app,Microsoft,0.47,573,3116754,,TRUE
+2026-09-01,IT,Internal app,OpenAI,186.28,25146,174418363,,TRUE
+2026-09-01,IT,Seat licenses,Microsoft,9767,,,367,TRUE
+2026-09-01,IT,Seat licenses,OpenAI,14280,,,357,TRUE
+2026-09-01,Legal,Agent workflow,OpenAI,3.11,457,2682840,,TRUE
+2026-09-01,Legal,Batch job,Anthropic,1402.75,27733,1107329627,,TRUE
+2026-09-01,Legal,Internal app,Anthropic,1085.11,5924,241516392,,TRUE
+2026-09-01,Legal,Internal app,Google,4.31,319,4848116,,TRUE
+2026-09-01,Legal,Internal app,Microsoft,0.02,30,160369,,TRUE
+2026-09-01,Legal,Internal app,OpenAI,5.97,775,5454677,,TRUE
+2026-09-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-09-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-09-01,Legal,Seat licenses,OpenAI,680,,,17,TRUE
+2026-09-01,Marketing,Agent workflow,OpenAI,92.15,13665,83475017,,TRUE
+2026-09-01,Marketing,Batch job,Google,980.01,205126,1148277280,,TRUE
+2026-09-01,Marketing,Image generation,Google,5321.65,119776,,,TRUE
+2026-09-01,Marketing,Internal app,Anthropic,17633.1,829723,4254516814,,TRUE
+2026-09-01,Marketing,Internal app,Google,5794.3,62552,2339497693,,TRUE
+2026-09-01,Marketing,Internal app,Microsoft,0.78,954,5176718,,TRUE
+2026-09-01,Marketing,Internal app,OpenAI,212.98,28208,201316793,,TRUE
+2026-09-01,Marketing,Seat licenses,Anthropic,9810,,,218,TRUE
+2026-09-01,Marketing,Seat licenses,Microsoft,13110,,,437,TRUE
+2026-09-01,Marketing,Seat licenses,OpenAI,20120,,,503,TRUE
+2026-09-01,Operations,Agent workflow,OpenAI,244.75,36395,216686429,,TRUE
+2026-09-01,Operations,Batch job,Microsoft,324.03,1224127,4187035113,,TRUE
+2026-09-01,Operations,Internal app,Google,140.5,10370,157253930,,TRUE
+2026-09-01,Operations,Internal app,Microsoft,2.34,2845,15386639,,TRUE
+2026-09-01,Operations,Internal app,OpenAI,236.84,31423,224491985,,TRUE
+2026-09-01,Operations,Seat licenses,Microsoft,17430,,,581,TRUE
+2026-09-01,Operations,Seat licenses,OpenAI,21480,,,537,TRUE
+2026-09-01,Product,Agent workflow,OpenAI,99.56,14656,87587123,,TRUE
+2026-09-01,Product,Internal app,Anthropic,1202.67,81631,828478038,,TRUE
+2026-09-01,Product,Internal app,Google,30332.02,260478,11511956761,,TRUE
+2026-09-01,Product,Internal app,Microsoft,0.85,1061,5612796,,TRUE
+2026-09-01,Product,Internal app,OpenAI,284.86,38098,270676892,,TRUE
+2026-09-01,Product,Seat licenses,Anthropic,17595,,,391,TRUE
+2026-09-01,Product,Seat licenses,Microsoft,8370,,,279,TRUE
+2026-09-01,Product,Seat licenses,OpenAI,16040,,,401,TRUE
+2026-10-01,Customer Support,Agent workflow,OpenAI,267.47,40079,242162241,,TRUE
+2026-10-01,Customer Support,Batch job,Google,646.54,133741,744746199,,TRUE
+2026-10-01,Customer Support,Batch job,OpenAI,41.4,390780,531294166,,TRUE
+2026-10-01,Customer Support,Internal app,Anthropic,7402,1367330,6336945805,,TRUE
+2026-10-01,Customer Support,Internal app,Google,294.99,21312,313730119,,TRUE
+2026-10-01,Customer Support,Internal app,Microsoft,2.49,3013,16533726,,TRUE
+2026-10-01,Customer Support,Internal app,OpenAI,1041.21,139948,983481310,,TRUE
+2026-10-01,Customer Support,Seat licenses,Microsoft,11310,,,377,TRUE
+2026-10-01,Customer Support,Seat licenses,OpenAI,37080,,,927,TRUE
+2026-10-01,Data & Analytics,Agent workflow,OpenAI,83.78,12893,77135791,,TRUE
+2026-10-01,Data & Analytics,Coding agent,Anthropic,57017.65,1611181,53795577979,,TRUE
+2026-10-01,Data & Analytics,Internal app,Anthropic,8994.02,608997,6226984024,,TRUE
+2026-10-01,Data & Analytics,Internal app,Google,209.85,15051,224597819,,TRUE
+2026-10-01,Data & Analytics,Internal app,Microsoft,0.72,900,4745705,,TRUE
+2026-10-01,Data & Analytics,Internal app,OpenAI,188.17,25562,179043648,,TRUE
+2026-10-01,Data & Analytics,Seat licenses,Anthropic,17550,,,390,TRUE
+2026-10-01,Data & Analytics,Seat licenses,Microsoft,7154,,,292,TRUE
+2026-10-01,Data & Analytics,Seat licenses,OpenAI,13840,,,346,TRUE
+2026-10-01,Engineering,Agent workflow,OpenAI,319.55,48498,287074031,,TRUE
+2026-10-01,Engineering,Coding agent,Anthropic,519431.09,14540120,483945157343,,TRUE
+2026-10-01,Engineering,Internal app,Anthropic,12638.19,505523,9960643766,,TRUE
+2026-10-01,Engineering,Internal app,Google,428.77,31186,457586052,,TRUE
+2026-10-01,Engineering,Internal app,Microsoft,2.83,3452,18663229,,TRUE
+2026-10-01,Engineering,Internal app,OpenAI,792.97,109673,757514412,,TRUE
+2026-10-01,Engineering,Seat licenses,Anthropic,101745,,,2261,TRUE
+2026-10-01,Engineering,Seat licenses,Microsoft,39266,,,1842,TRUE
+2026-10-01,Engineering,Seat licenses,OpenAI,90120,,,2253,TRUE
+2026-10-01,Finance,Agent workflow,Microsoft,5370.38,249677,2633231976,,TRUE
+2026-10-01,Finance,Agent workflow,OpenAI,8579.07,383263,3849840514,,TRUE
+2026-10-01,Finance,Internal app,Anthropic,3118.87,84184,1230442579,,TRUE
+2026-10-01,Finance,Internal app,Google,100.52,7271,107373229,,TRUE
+2026-10-01,Finance,Internal app,Microsoft,0.53,647,3524993,,TRUE
+2026-10-01,Finance,Internal app,OpenAI,123.09,16754,119232908,,TRUE
+2026-10-01,Finance,Seat licenses,Microsoft,11790,,,393,TRUE
+2026-10-01,Finance,Seat licenses,OpenAI,11520,,,288,TRUE
+2026-10-01,HR,Agent workflow,OpenAI,42.87,6447,38729744,,TRUE
+2026-10-01,HR,Internal app,Google,111.97,8191,119799633,,TRUE
+2026-10-01,HR,Internal app,Microsoft,0.21,256,1391382,,TRUE
+2026-10-01,HR,Internal app,OpenAI,116.7,15876,113809863,,TRUE
+2026-10-01,HR,Seat licenses,Microsoft,8400,,,280,TRUE
+2026-10-01,HR,Seat licenses,OpenAI,8280,,,207,TRUE
+2026-10-01,IT,Agent workflow,Anthropic,1482.44,162033,1219331652,,TRUE
+2026-10-01,IT,Agent workflow,Microsoft,227.56,57876,430097000,,TRUE
+2026-10-01,IT,Agent workflow,OpenAI,41.16,6267,37749440,,TRUE
+2026-10-01,IT,Batch job,OpenAI,5.36,50768,68925378,,TRUE
+2026-10-01,IT,Coding agent,Anthropic,17364.13,482176,16048184969,,TRUE
+2026-10-01,IT,Embeddings,OpenAI,232.03,5953353,11601282225,,TRUE
+2026-10-01,IT,Internal app,Google,77.31,5509,82509475,,TRUE
+2026-10-01,IT,Internal app,Microsoft,0.49,608,3230409,,TRUE
+2026-10-01,IT,Internal app,OpenAI,199.97,27000,190384788,,TRUE
+2026-10-01,IT,Seat licenses,Microsoft,9797,,,368,TRUE
+2026-10-01,IT,Seat licenses,OpenAI,15040,,,376,TRUE
+2026-10-01,Legal,Agent workflow,OpenAI,3.22,490,2888365,,TRUE
+2026-10-01,Legal,Batch job,Anthropic,1485.11,29210,1209295018,,TRUE
+2026-10-01,Legal,Internal app,Anthropic,1111.44,6443,266866435,,TRUE
+2026-10-01,Legal,Internal app,Google,4.49,329,4825801,,TRUE
+2026-10-01,Legal,Internal app,Microsoft,0.03,30,165701,,TRUE
+2026-10-01,Legal,Internal app,OpenAI,6.01,826,5843681,,TRUE
+2026-10-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-10-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-10-01,Legal,Seat licenses,OpenAI,680,,,17,TRUE
+2026-10-01,Marketing,Agent workflow,OpenAI,94.54,14322,85198511,,TRUE
+2026-10-01,Marketing,Batch job,Google,958.03,197758,1097615782,,TRUE
+2026-10-01,Marketing,Image generation,Google,5205.96,115688,,,TRUE
+2026-10-01,Marketing,Internal app,Anthropic,16879.78,778971,4041916831,,TRUE
+2026-10-01,Marketing,Internal app,Google,6605.28,68299,2639669645,,TRUE
+2026-10-01,Marketing,Internal app,Microsoft,0.81,997,5334738,,TRUE
+2026-10-01,Marketing,Internal app,OpenAI,225.93,30593,219793157,,TRUE
+2026-10-01,Marketing,Seat licenses,Anthropic,9855,,,219,TRUE
+2026-10-01,Marketing,Seat licenses,Microsoft,13170,,,439,TRUE
+2026-10-01,Marketing,Seat licenses,OpenAI,22120,,,553,TRUE
+2026-10-01,Operations,Agent workflow,OpenAI,241.61,36469,220438774,,TRUE
+2026-10-01,Operations,Batch job,Microsoft,341.3,1273389,4420451327,,TRUE
+2026-10-01,Operations,Internal app,Google,147.51,10786,157356281,,TRUE
+2026-10-01,Operations,Internal app,Microsoft,2.33,2826,15423136,,TRUE
+2026-10-01,Operations,Internal app,OpenAI,227.75,31349,219568709,,TRUE
+2026-10-01,Operations,Seat licenses,Microsoft,17460,,,582,TRUE
+2026-10-01,Operations,Seat licenses,OpenAI,21120,,,528,TRUE
+2026-10-01,Product,Agent workflow,OpenAI,104.47,15929,95382942,,TRUE
+2026-10-01,Product,Internal app,Anthropic,1374.92,92615,937224243,,TRUE
+2026-10-01,Product,Internal app,Google,30723.69,271957,11755724328,,TRUE
+2026-10-01,Product,Internal app,Microsoft,0.93,1141,6137717,,TRUE
+2026-10-01,Product,Internal app,OpenAI,303.21,41635,291180343,,TRUE
+2026-10-01,Product,Seat licenses,Anthropic,17685,,,393,TRUE
+2026-10-01,Product,Seat licenses,Microsoft,8400,,,280,TRUE
+2026-10-01,Product,Seat licenses,OpenAI,15920,,,398,TRUE
+2026-11-01,Customer Support,Agent workflow,OpenAI,209.97,35855,207978834,,TRUE
+2026-11-01,Customer Support,Batch job,Google,523.49,110827,608135455,,TRUE
+2026-11-01,Customer Support,Batch job,OpenAI,22.6,380135,514963320,,TRUE
+2026-11-01,Customer Support,Internal app,Anthropic,5019.4,1380699,6492295924,,TRUE
+2026-11-01,Customer Support,Internal app,Google,263.33,18760,279833038,,TRUE
+2026-11-01,Customer Support,Internal app,Microsoft,2.17,2663,14412805,,TRUE
+2026-11-01,Customer Support,Internal app,OpenAI,792.77,120467,851300267,,TRUE
+2026-11-01,Customer Support,Seat licenses,Microsoft,11280,,,376,TRUE
+2026-11-01,Customer Support,Seat licenses,OpenAI,36000,,,900,TRUE
+2026-11-01,Data & Analytics,Agent workflow,OpenAI,69.31,11430,68555963,,TRUE
+2026-11-01,Data & Analytics,Coding agent,Anthropic,40418.2,1355700,45088792649,,TRUE
+2026-11-01,Data & Analytics,Internal app,Anthropic,7928.46,540620,5753514497,,TRUE
+2026-11-01,Data & Analytics,Internal app,Google,181.25,13204,196911414,,TRUE
+2026-11-01,Data & Analytics,Internal app,Microsoft,0.63,787,4195094,,TRUE
+2026-11-01,Data & Analytics,Internal app,OpenAI,152.22,22977,165561209,,TRUE
+2026-11-01,Data & Analytics,Seat licenses,Anthropic,17730,,,394,TRUE
+2026-11-01,Data & Analytics,Seat licenses,Microsoft,7252,,,296,TRUE
+2026-11-01,Data & Analytics,Seat licenses,OpenAI,14080,,,352,TRUE
+2026-11-01,Engineering,Agent workflow,OpenAI,272.82,44732,269486901,,TRUE
+2026-11-01,Engineering,Coding agent,Anthropic,420334.52,13964007,468347736850,,TRUE
+2026-11-01,Engineering,Internal app,Anthropic,10029.53,467908,9053025634,,TRUE
+2026-11-01,Engineering,Internal app,Google,361.83,26574,387510041,,TRUE
+2026-11-01,Engineering,Internal app,Microsoft,2.46,3052,16220591,,TRUE
+2026-11-01,Engineering,Internal app,OpenAI,616.51,94832,668010295,,TRUE
+2026-11-01,Engineering,Seat licenses,Anthropic,102330,,,2274,TRUE
+2026-11-01,Engineering,Seat licenses,Microsoft,39478,,,1852,TRUE
+2026-11-01,Engineering,Seat licenses,OpenAI,92760,,,2319,TRUE
+2026-11-01,Finance,Agent workflow,Microsoft,4987.83,227826,2346790020,,TRUE
+2026-11-01,Finance,Agent workflow,OpenAI,7485.44,349627,3474906539,,TRUE
+2026-11-01,Finance,Internal app,Anthropic,2519.55,75891,1126319084,,TRUE
+2026-11-01,Finance,Internal app,Google,86.78,6381,92827423,,TRUE
+2026-11-01,Finance,Internal app,Microsoft,0.43,542,2822762,,TRUE
+2026-11-01,Finance,Internal app,OpenAI,105.33,15965,112831815,,TRUE
+2026-11-01,Finance,Seat licenses,Microsoft,11820,,,394,TRUE
+2026-11-01,Finance,Seat licenses,OpenAI,11760,,,294,TRUE
+2026-11-01,HR,Agent workflow,OpenAI,35.45,5819,34756107,,TRUE
+2026-11-01,HR,Internal app,Google,105.04,7457,112956718,,TRUE
+2026-11-01,HR,Internal app,Microsoft,0.2,240,1321762,,TRUE
+2026-11-01,HR,Internal app,OpenAI,93.86,14374,99509797,,TRUE
+2026-11-01,HR,Seat licenses,Microsoft,8430,,,281,TRUE
+2026-11-01,HR,Seat licenses,OpenAI,8440,,,211,TRUE
+2026-11-01,IT,Agent workflow,Anthropic,1086.15,87341,656745924,,TRUE
+2026-11-01,IT,Agent workflow,Microsoft,531.66,131004,1000659048,,TRUE
+2026-11-01,IT,Agent workflow,OpenAI,33.05,5565,32859183,,TRUE
+2026-11-01,IT,Batch job,OpenAI,3.2,53186,74018339,,TRUE
+2026-11-01,IT,Coding agent,Anthropic,13364.09,450911,14707392866,,TRUE
+2026-11-01,IT,Embeddings,OpenAI,235.31,5998060,11765261785,,TRUE
+2026-11-01,IT,Internal app,Google,64.83,4686,69228551,,TRUE
+2026-11-01,IT,Internal app,Microsoft,0.45,554,2936912,,TRUE
+2026-11-01,IT,Internal app,OpenAI,172.86,25967,188011848,,TRUE
+2026-11-01,IT,Seat licenses,Microsoft,9797,,,368,TRUE
+2026-11-01,IT,Seat licenses,OpenAI,15280,,,382,TRUE
+2026-11-01,Legal,Agent workflow,OpenAI,2.61,437,2606754,,TRUE
+2026-11-01,Legal,Batch job,Anthropic,1230.95,27228,1103526093,,TRUE
+2026-11-01,Legal,Internal app,Anthropic,765.3,5392,219042130,,TRUE
+2026-11-01,Legal,Internal app,Google,3.87,279,4154484,,TRUE
+2026-11-01,Legal,Internal app,Microsoft,0.02,30,161574,,TRUE
+2026-11-01,Legal,Internal app,OpenAI,5.11,780,5481066,,TRUE
+2026-11-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-11-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-11-01,Legal,Seat licenses,OpenAI,640,,,16,TRUE
+2026-11-01,Marketing,Agent workflow,OpenAI,80.95,13404,79712086,,TRUE
+2026-11-01,Marketing,Batch job,Google,786.18,168399,913327927,,TRUE
+2026-11-01,Marketing,Image generation,Google,4212.77,93617,,,TRUE
+2026-11-01,Marketing,Internal app,Anthropic,13023.74,621492,3133178831,,TRUE
+2026-11-01,Marketing,Internal app,Google,5949.09,60596,2379231186,,TRUE
+2026-11-01,Marketing,Internal app,Microsoft,0.71,866,4651704,,TRUE
+2026-11-01,Marketing,Internal app,OpenAI,173.42,26434,191242756,,TRUE
+2026-11-01,Marketing,Seat licenses,Anthropic,9900,,,220,TRUE
+2026-11-01,Marketing,Seat licenses,Microsoft,13230,,,441,TRUE
+2026-11-01,Marketing,Seat licenses,OpenAI,20640,,,516,TRUE
+2026-11-01,Operations,Agent workflow,OpenAI,212.35,35432,209121756,,TRUE
+2026-11-01,Operations,Batch job,Microsoft,311.42,1154360,3987604596,,TRUE
+2026-11-01,Operations,Internal app,Google,135.12,9636,146091553,,TRUE
+2026-11-01,Operations,Internal app,Microsoft,1.99,2477,12999894,,TRUE
+2026-11-01,Operations,Internal app,OpenAI,192.2,29700,211791988,,TRUE
+2026-11-01,Operations,Seat licenses,Microsoft,17490,,,583,TRUE
+2026-11-01,Operations,Seat licenses,OpenAI,21040,,,526,TRUE
+2026-11-01,Product,Agent workflow,OpenAI,89.32,14940,89210529,,TRUE
+2026-11-01,Product,Internal app,Anthropic,1144.57,80876,827701317,,TRUE
+2026-11-01,Product,Internal app,Google,29414.88,252066,11012177304,,TRUE
+2026-11-01,Product,Internal app,Microsoft,0.81,989,5281591,,TRUE
+2026-11-01,Product,Internal app,OpenAI,249.54,38032,270875314,,TRUE
+2026-11-01,Product,Seat licenses,Anthropic,17820,,,396,TRUE
+2026-11-01,Product,Seat licenses,Microsoft,8460,,,282,TRUE
+2026-11-01,Product,Seat licenses,OpenAI,16000,,,400,TRUE
+2026-12-01,Customer Support,Agent workflow,OpenAI,107.09,35472,208146556,,TRUE
+2026-12-01,Customer Support,Batch job,Google,582.03,120156,670856777,,TRUE
+2026-12-01,Customer Support,Batch job,OpenAI,27.1,453753,627858723,,TRUE
+2026-12-01,Customer Support,Internal app,Anthropic,3686.1,1476240,6713687081,,TRUE
+2026-12-01,Customer Support,Internal app,Google,267.25,19275,286102866,,TRUE
+2026-12-01,Customer Support,Internal app,Microsoft,2.34,2845,15426943,,TRUE
+2026-12-01,Customer Support,Internal app,OpenAI,415.27,120405,842976562,,TRUE
+2026-12-01,Customer Support,Seat licenses,Microsoft,11250,,,375,TRUE
+2026-12-01,Customer Support,Seat licenses,OpenAI,36440,,,911,TRUE
+2026-12-01,Data & Analytics,Agent workflow,OpenAI,36.74,11660,71113331,,TRUE
+2026-12-01,Data & Analytics,Coding agent,Anthropic,41717.2,1402265,46655144587,,TRUE
+2026-12-01,Data & Analytics,Internal app,Anthropic,8074.67,566660,5917052582,,TRUE
+2026-12-01,Data & Analytics,Internal app,Google,179.08,12908,194234238,,TRUE
+2026-12-01,Data & Analytics,Internal app,Microsoft,0.64,783,4259749,,TRUE
+2026-12-01,Data & Analytics,Internal app,OpenAI,79.36,22940,159032096,,TRUE
+2026-12-01,Data & Analytics,Seat licenses,Anthropic,17865,,,397,TRUE
+2026-12-01,Data & Analytics,Seat licenses,Microsoft,7301,,,298,TRUE
+2026-12-01,Data & Analytics,Seat licenses,OpenAI,14320,,,358,TRUE
+2026-12-01,Engineering,Agent workflow,OpenAI,142.95,46568,278450906,,TRUE
+2026-12-01,Engineering,Coding agent,Anthropic,415261.19,13892111,466584712672,,TRUE
+2026-12-01,Engineering,Internal app,Anthropic,9373.36,494111,9511995830,,TRUE
+2026-12-01,Engineering,Internal app,Google,389.78,27892,414970270,,TRUE
+2026-12-01,Engineering,Internal app,Microsoft,2.46,3117,16162727,,TRUE
+2026-12-01,Engineering,Internal app,OpenAI,355.52,101991,728745225,,TRUE
+2026-12-01,Engineering,Seat licenses,Anthropic,102870,,,2286,TRUE
+2026-12-01,Engineering,Seat licenses,Microsoft,39671,,,1861,TRUE
+2026-12-01,Engineering,Seat licenses,OpenAI,94120,,,2353,TRUE
+2026-12-01,Finance,Agent workflow,Microsoft,5513.59,247485,2585185858,,TRUE
+2026-12-01,Finance,Agent workflow,OpenAI,4095.62,379494,3662654346,,TRUE
+2026-12-01,Finance,Internal app,Anthropic,2479.62,77391,1117271024,,TRUE
+2026-12-01,Finance,Internal app,Google,88.12,6409,93900404,,TRUE
+2026-12-01,Finance,Internal app,Microsoft,0.45,556,2947221,,TRUE
+2026-12-01,Finance,Internal app,OpenAI,55.44,15617,109387210,,TRUE
+2026-12-01,Finance,Seat licenses,Microsoft,11850,,,395,TRUE
+2026-12-01,Finance,Seat licenses,OpenAI,12720,,,318,TRUE
+2026-12-01,HR,Agent workflow,OpenAI,17.31,5632,33465873,,TRUE
+2026-12-01,HR,Internal app,Google,106.78,7760,112879320,,TRUE
+2026-12-01,HR,Internal app,Microsoft,0.2,249,1354487,,TRUE
+2026-12-01,HR,Internal app,OpenAI,52.89,15375,107232360,,TRUE
+2026-12-01,HR,Seat licenses,Microsoft,8460,,,282,TRUE
+2026-12-01,HR,Seat licenses,OpenAI,8400,,,210,TRUE
+2026-12-01,IT,Agent workflow,Anthropic,1139.98,93537,705029930,,TRUE
+2026-12-01,IT,Agent workflow,Microsoft,550.87,140308,1014949390,,TRUE
+2026-12-01,IT,Agent workflow,OpenAI,18.34,6043,35839313,,TRUE
+2026-12-01,IT,Batch job,OpenAI,3.42,58282,78574332,,TRUE
+2026-12-01,IT,Coding agent,Anthropic,14346.54,481576,15805039970,,TRUE
+2026-12-01,IT,Embeddings,OpenAI,254.82,6328215,12740785946,,TRUE
+2026-12-01,IT,Internal app,Google,67.91,4875,73028543,,TRUE
+2026-12-01,IT,Internal app,Microsoft,0.44,547,2888910,,TRUE
+2026-12-01,IT,Internal app,OpenAI,88.39,25101,174723154,,TRUE
+2026-12-01,IT,Seat licenses,Microsoft,9846,,,370,TRUE
+2026-12-01,IT,Seat licenses,OpenAI,15840,,,396,TRUE
+2026-12-01,Legal,Agent workflow,OpenAI,1.32,432,2572124,,TRUE
+2026-12-01,Legal,Batch job,Anthropic,1381.67,30339,1250646737,,TRUE
+2026-12-01,Legal,Internal app,Anthropic,829.2,5823,237350520,,TRUE
+2026-12-01,Legal,Internal app,Google,3.94,290,4207616,,TRUE
+2026-12-01,Legal,Internal app,Microsoft,0.02,28,146583,,TRUE
+2026-12-01,Legal,Internal app,OpenAI,2.77,802,5475672,,TRUE
+2026-12-01,Legal,Seat licenses,Anthropic,990,,,22,TRUE
+2026-12-01,Legal,Seat licenses,Microsoft,630,,,21,TRUE
+2026-12-01,Legal,Seat licenses,OpenAI,680,,,17,TRUE
+2026-12-01,Marketing,Agent workflow,OpenAI,40.13,13066,77086074,,TRUE
+2026-12-01,Marketing,Batch job,Google,882.59,184067,1015434123,,TRUE
+2026-12-01,Marketing,Image generation,Google,4289.76,95328,,,TRUE
+2026-12-01,Marketing,Internal app,Anthropic,13688.18,646131,3331285656,,TRUE
+2026-12-01,Marketing,Internal app,Google,5964.82,62375,2377676914,,TRUE
+2026-12-01,Marketing,Internal app,Microsoft,0.75,906,4995225,,TRUE
+2026-12-01,Marketing,Internal app,OpenAI,96.99,27690,193989073,,TRUE
+2026-12-01,Marketing,Seat licenses,Anthropic,9945,,,221,TRUE
+2026-12-01,Marketing,Seat licenses,Microsoft,13290,,,443,TRUE
+2026-12-01,Marketing,Seat licenses,OpenAI,22440,,,561,TRUE
+2026-12-01,Operations,Agent workflow,OpenAI,109.72,35613,209571295,,TRUE
+2026-12-01,Operations,Batch job,Microsoft,353.94,1301100,4552006277,,TRUE
+2026-12-01,Operations,Internal app,Google,126.2,9137,135013884,,TRUE
+2026-12-01,Operations,Internal app,Microsoft,2.2,2652,14471020,,TRUE
+2026-12-01,Operations,Internal app,OpenAI,105.12,30463,214542310,,TRUE
+2026-12-01,Operations,Seat licenses,Microsoft,17520,,,584,TRUE
+2026-12-01,Operations,Seat licenses,OpenAI,21600,,,540,TRUE
+2026-12-01,Product,Agent workflow,OpenAI,43.75,14316,85063664,,TRUE
+2026-12-01,Product,Internal app,Anthropic,1224.34,85315,876995501,,TRUE
+2026-12-01,Product,Internal app,Google,30711,263694,11610934158,,TRUE
+2026-12-01,Product,Internal app,Microsoft,0.84,1050,5543919,,TRUE
+2026-12-01,Product,Internal app,OpenAI,136.15,39209,275513622,,TRUE
+2026-12-01,Product,Seat licenses,Anthropic,17910,,,398,TRUE
+2026-12-01,Product,Seat licenses,Microsoft,8520,,,284,TRUE
+2026-12-01,Product,Seat licenses,OpenAI,16240,,,406,TRUE

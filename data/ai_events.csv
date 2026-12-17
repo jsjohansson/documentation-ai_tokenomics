@@ -1,0 +1,93 @@
+event_date,end_date,event_type,is_real_world,title,description,department,use_case_id,model_key
+2025-01-01,,Seat licenses,FALSE,"IDE code assistant (GitHub, Microsoft): contract start","Coverage by department: Engineering 85%, Data & Analytics 50%, IT 30%",,,
+2025-02-03,,Seat licenses,FALSE,Enterprise chat assistant (OpenAI): contract start,"Coverage by department: Engineering 5%, Product 15%, Data & Analytics 20%, Marketing 10%",,,
+2025-02-03,,Use case launch,FALSE,Launched General chat & writing,"Everyday drafting, rewriting and questions in the company chat assistant. Covered by seat licenses; tokens are shown at their API list-price value.",,UC01,
+2025-02-17,,Use case launch,FALSE,Launched Operations document processing,"Extracts fields from invoices, bills of lading and supplier forms with Microsoft's Phi models on Azure AI Foundry. Moved to batch in November 2025.",,UC19,
+2025-03-03,,Seat licenses,FALSE,Office productivity assistant (Microsoft): contract start,"Coverage by department: Finance 10%, HR 10%, Legal 10%, Marketing 5%",,,
+2025-03-03,,Use case launch,FALSE,Launched Coding agent,"Agentic coding in the terminal and IDE, billed per token. Piloted in 2025 and rolled out to all of Engineering in January 2026.",,UC03,
+2025-03-10,,Use case launch,FALSE,Launched Marketing content studio,"Blog posts, landing pages, ad copy and social posts.",,UC11,
+2025-03-17,,Model migration,FALSE,Anthropic Standard: Claude 3.5 Sonnet to Claude 3.7 Sonnet,Claude 3.5 Sonnet ($3 in / $15 out per 1M) to Claude 3.7 Sonnet ($3 in / $15 out per 1M). Traffic moves over 21 days.,,,claude-3-7-sonnet-20250219
+2025-04-07,,Model migration,FALSE,Microsoft Lite: Phi-3.5 mini to Phi-4,Phi-3.5 mini ($0.13 in / $0.52 out per 1M) to Phi-4 ($0.125 in / $0.5 out per 1M). Traffic moves over 21 days.,,,azure_ai/Phi-4
+2025-04-07,,Seat licenses,FALSE,Enterprise chat assistant (OpenAI): seat change,"Coverage by department: all 70%, Customer Support 55%, Operations 35%",,,
+2025-04-07,,Use case launch,FALSE,Launched Data analysis & SQL assistant,Writes and explains SQL against the warehouse and summarises results.,,UC17,
+2025-04-14,,Use case launch,FALSE,Launched Ticket triage & tagging,Classifies and routes every incoming support and IT ticket. Moved to the batch API in September 2025.,,UC06,
+2025-05-05,,Model migration,FALSE,OpenAI Frontier: o1 to o3,o1 ($15 in / $60 out per 1M) to o3 ($10 in / $40 out per 1M). Traffic moves over 21 days.,,,o3
+2025-05-12,,Use case launch,FALSE,Launched Code review bot,Reviews every pull request in CI and posts a summary and suggested fixes.,,UC04,
+2025-05-19,,Model migration,FALSE,OpenAI Standard: GPT-4o to GPT-4.1,GPT-4o ($2.5 in / $10 out per 1M) to GPT-4.1 ($2 in / $8 out per 1M). Traffic moves over 21 days.,,,gpt-4.1
+2025-05-19,,Use case launch,FALSE,Launched Support reply drafting,Drafts replies to customer tickets from the ticket thread and help-center articles.,,UC05,
+2025-05-26,2025-06-06,One-off job,FALSE,Initial knowledge-base index build,One-off embedding of the whole wiki and ticket history to launch knowledge search.,,UC08,
+2025-05-26,,Use case launch,FALSE,Launched Document indexing (embeddings),Embeds new and changed documents for knowledge search. Each request carries about 2000 tokens of chunks.,,UC08,
+2025-06-02,,Model migration,FALSE,OpenAI Lite: GPT-4o mini to GPT-4.1 nano,GPT-4o mini ($0.15 in / $0.6 out per 1M) to GPT-4.1 nano ($0.1 in / $0.4 out per 1M). Traffic moves over 21 days.,,,gpt-4.1-nano
+2025-06-02,,Seat licenses,FALSE,Enterprise chat assistant (Anthropic): contract start,"Coverage by department: Engineering 35%, Product 55%, Data & Analytics 60%, Legal 80%",,,
+2025-06-02,,Use case launch,FALSE,Launched Technical & research chat,Longer technical and research conversations in the second chat assistant. Covered by seat licenses.,,UC02,
+2025-06-09,,Use case launch,FALSE,Launched Knowledge search assistant,"Answers questions from the wiki, policies and past tickets (retrieval-augmented generation).",,UC07,
+2025-06-16,,Model migration,FALSE,Anthropic Standard: Claude 3.7 Sonnet to Claude Sonnet 4,Claude 3.7 Sonnet ($3 in / $15 out per 1M) to Claude Sonnet 4 ($3 in / $15 out per 1M). Traffic moves over 21 days.,,,claude-sonnet-4-20250514
+2025-06-16,,Use case launch,FALSE,Launched Contract review & extraction,Reviews inbound contracts against the playbook and extracts key terms. Uses the frontier model.,,UC13,
+2025-07-01,,List price change (real),TRUE,o3 price cut,"Input $10 to $2, output $40 to $8, cache read $2.5 to $0.5 per 1M tokens. Seen in the LiteLLM price file between 2025-06-01 and 2025-07-01.",,,o3
+2025-07-07,,Seat licenses,FALSE,Office productivity assistant (Microsoft): seat change,"Coverage by department: Finance 60%, HR 60%, Legal 60%, Marketing 40%, Product 30%, Operations 20%, IT 30%, Customer Support 10%, Engineering 8%, Data & Analytics 20%",,,
+2025-07-21,,Use case launch,FALSE,Launched Product research synthesis,"Synthesises customer interviews, surveys and market reports (long-context).",,UC18,
+2025-08-04,,Use case launch,FALSE,Launched Marketing image generation,Campaign and social images. Priced per image.,,UC12,
+2025-08-04,,Use case launch,FALSE,Launched Finance close & reconciliation agent,"Matches transactions, drafts journal entries and flags exceptions. Busiest in the first business days of each month. Its reasoning-heavy checks moved to Microsoft's MAI-DS-R1 on Azure in December 2025.",,UC14,
+2025-08-11,,Use case launch,FALSE,Launched Translation & localization,Nightly batch translation of help-center articles and marketing pages.,,UC16,
+2025-08-18,,Cost optimization,FALSE,Prompt caching rolled out,"Shared system prompts and context are cached in the internal apps, so most repeated input tokens are billed at the cache-read price.",,,
+2025-09-02,,Model migration,FALSE,OpenAI Frontier: o3 to GPT-5,o3 ($2 in / $8 out per 1M) to GPT-5 ($1.25 in / $10 out per 1M). Traffic moves over 21 days.,,,gpt-5
+2025-09-08,,Model migration,FALSE,Anthropic Frontier: Claude Opus 4 to Claude Opus 4.1,Claude Opus 4 ($15 in / $75 out per 1M) to Claude Opus 4.1 ($15 in / $75 out per 1M). Traffic moves over 21 days.,,,claude-opus-4-1-20250805
+2025-09-08,,Use case launch,FALSE,Launched Meeting summaries,Summarises recorded calls and meetings with action items. Moved to Gemini Flash in February 2026.,,UC10,
+2025-09-15,2025-10-10,Campaign,FALSE,Fall product launch campaign,Marketing volume runs higher during the campaign.,Marketing,,
+2025-09-15,,Cost optimization,FALSE,Ticket triage & tagging moved to the batch API,Requests now go through the provider's batch API at its batch price.,,UC06,
+2025-09-22,,Use case launch,FALSE,Launched HR policy assistant,Answers benefits and policy questions with Microsoft's Phi models on Azure AI Foundry. Requests are charged to the department of the employee asking.,,UC20,
+2025-10-06,,Model migration,FALSE,OpenAI Standard: GPT-4.1 to GPT-5 mini,GPT-4.1 ($2 in / $8 out per 1M) to GPT-5 mini ($0.25 in / $2 out per 1M). Traffic moves over 21 days.,,,gpt-5-mini
+2025-10-06,,Model migration,FALSE,OpenAI Lite: GPT-4.1 nano to GPT-5 nano,GPT-4.1 nano ($0.1 in / $0.4 out per 1M) to GPT-5 nano ($0.05 in / $0.4 out per 1M). Traffic moves over 21 days.,,,gpt-5-nano
+2025-10-06,,Model migration,FALSE,Image Generation: Imagen 3 to Imagen 4,Imagen 3 ($0.04 per image) to Imagen 4 ($0.04 per image). Traffic moves over 21 days.,,,gemini/imagen-4.0-generate-001
+2025-10-06,,Use case launch,FALSE,Launched IT helpdesk agent,Resolves access requests and common IT issues. Requests are charged to the department of the employee asking.,,UC15,
+2025-10-13,,Model migration,FALSE,Anthropic Standard: Claude Sonnet 4 to Claude Sonnet 4.5,Claude Sonnet 4 ($3 in / $15 out per 1M) to Claude Sonnet 4.5 ($3 in / $15 out per 1M). Traffic moves over 21 days.,,,claude-sonnet-4-5-20250929
+2025-10-21,2025-10-23,Incident,FALSE,Runaway reconciliation agent,The finance agent looped on a failing ERP API call for three days before a retry cap and spend alert were added.,,UC14,
+2025-11-03,,Cost optimization,FALSE,Operations document processing moved to the batch API,Requests now go through the provider's batch API at its batch price.,,UC19,
+2025-12-01,,List price change (real),TRUE,Gemini 2.5 Flash price cut,Cache read $0.075 to $0.03 per 1M tokens; input and output unchanged. Seen in the LiteLLM price file between 2025-11-01 and 2025-12-01.,,,gemini/gemini-2.5-flash
+2025-12-01,,Model mix change,FALSE,Finance close & reconciliation agent: model mix changed,From openai_workhorse:0.7|openai_frontier:0.3 to openai_workhorse:0.6|microsoft_reasoning:0.4.,,UC14,
+2025-12-08,,Model migration,FALSE,Anthropic Frontier: Claude Opus 4.1 to Claude Opus 4.5,Claude Opus 4.1 ($15 in / $75 out per 1M) to Claude Opus 4.5 ($5 in / $25 out per 1M). Traffic moves over 21 days.,,,claude-opus-4-5-20251101
+2025-12-15,,Model mix change,FALSE,Coding agent: model mix changed,From anthropic_sonnet:0.85|anthropic_opus:0.15 to anthropic_sonnet:0.7|anthropic_opus:0.3.,,UC03,
+2026-01-05,,Seat licenses,FALSE,Enterprise chat assistant (OpenAI): seat change,"Coverage by department: all 80%, Customer Support 65%, Operations 45%",,,
+2026-01-05,,Seat licenses,FALSE,Enterprise chat assistant (Anthropic): seat change,"Coverage by department: Engineering 70%, Product 70%, Data & Analytics 80%, Legal 90%, Marketing 30%",,,
+2026-01-05,,Use case launch,FALSE,Launched Contract archive extraction,"Steady background batch job that extracts terms and renewal dates from the legal contract archive, run through 2026 as new contracts are added.",,UC22,
+2026-01-12,,Model migration,FALSE,OpenAI Frontier: GPT-5 to GPT-5.2,GPT-5 ($1.25 in / $10 out per 1M) to GPT-5.2 ($1.75 in / $14 out per 1M). Traffic moves over 21 days.,,,gpt-5.2
+2026-01-12,,Rollout,FALSE,Coding agent rolled out beyond the pilot,Adoption ramps from the pilot group to all eligible employees.,,UC03,
+2026-01-19,,Model migration,FALSE,Google Fast: Gemini 2.5 Flash to Gemini 3 Flash,Gemini 2.5 Flash ($0.3 in / $2.5 out per 1M) to Gemini 3 Flash ($0.5 in / $3 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3-flash-preview
+2026-01-19,,Model migration,FALSE,Google Frontier: Gemini 2.5 Pro to Gemini 3 Pro,Gemini 2.5 Pro ($1.25 in / $10 out per 1M) to Gemini 3 Pro ($2 in / $12 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3-pro-preview
+2026-01-19,,Use case launch,FALSE,Launched Security alert triage agent,Enriches and triages security alerts before an analyst looks at them. Most triage moved to Microsoft's MAI-Cyber-1 Flash in October 2026.,,UC21,
+2026-02-01,,List price change (real),TRUE,Gemini 2.5 Pro price cut,Cache read $0.3125 to $0.125 per 1M tokens; input and output unchanged. Seen in the LiteLLM price file between 2026-01-01 and 2026-02-01.,,,gemini/gemini-2.5-pro
+2026-02-02,2026-02-06,One-off job,FALSE,Re-index after chunking change,The knowledge index was rebuilt with smaller chunks.,,UC08,
+2026-02-09,,Model mix change,FALSE,Meeting summaries: model mix changed,From openai_small:1 to google_flash:1.,,UC10,
+2026-03-02,2026-03-27,Campaign,FALSE,Spring campaign,Marketing volume runs higher during the campaign.,Marketing,,
+2026-03-09,,Model migration,FALSE,Anthropic Standard: Claude Sonnet 4.5 to Claude Sonnet 4.6,Claude Sonnet 4.5 ($3 in / $15 out per 1M) to Claude Sonnet 4.6 ($3 in / $15 out per 1M). Traffic moves over 21 days.,,,claude-sonnet-4-6
+2026-03-16,,Cost optimization,FALSE,Model routing turned on,"Simple requests in code review, support drafting, knowledge search, the IT agent and translation go to small models first.",,,
+2026-04-06,,Model migration,FALSE,Google Frontier: Gemini 3 Pro to Gemini 3.1 Pro,Gemini 3 Pro ($2 in / $12 out per 1M) to Gemini 3.1 Pro ($2 in / $12 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3.1-pro-preview
+2026-04-06,,Seat licenses,FALSE,Office productivity assistant (Microsoft): seat change,"Coverage by department: Finance 85%, HR 85%, Legal 85%, Marketing 60%, Product 50%, Operations 35%, IT 45%, Customer Support 20%, Engineering 12%, Data & Analytics 30%",,,
+2026-04-20,,Model migration,FALSE,OpenAI Standard: GPT-5 mini to GPT-5.4 mini,GPT-5 mini ($0.25 in / $2 out per 1M) to GPT-5.4 mini ($0.75 in / $4.5 out per 1M). Traffic moves over 21 days.,,,gpt-5.4-mini
+2026-04-20,,Model migration,FALSE,OpenAI Lite: GPT-5 nano to GPT-5.4 nano,GPT-5 nano ($0.05 in / $0.4 out per 1M) to GPT-5.4 nano ($0.2 in / $1.25 out per 1M). Traffic moves over 21 days.,,,gpt-5.4-nano
+2026-05-11,,Model migration,FALSE,Anthropic Frontier: Claude Opus 4.5 to Claude Opus 4.7,Claude Opus 4.5 ($5 in / $25 out per 1M) to Claude Opus 4.7 ($5 in / $25 out per 1M). Traffic moves over 21 days.,,,claude-opus-4-7-20260416
+2026-05-26,,Model migration,FALSE,OpenAI Frontier: GPT-5.2 to GPT-5.5,GPT-5.2 ($1.75 in / $14 out per 1M) to GPT-5.5 ($5 in / $30 out per 1M). Traffic moves over 21 days.,,,gpt-5.5
+2026-06-08,,Model migration,FALSE,Google Lite: Gemini 2.5 Flash-Lite to Gemini 3.1 Flash-Lite,Gemini 2.5 Flash-Lite ($0.1 in / $0.4 out per 1M) to Gemini 3.1 Flash-Lite ($0.25 in / $1.5 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3.1-flash-lite
+2026-07-01,,Seat licenses,FALSE,Enterprise chat assistant (OpenAI): seat true-up,Seats unused for 60 days were reclaimed at renewal.,,,
+2026-07-01,,Seat licenses,FALSE,"IDE code assistant (GitHub, Microsoft): seat change","Coverage by department: Engineering 45%, Data & Analytics 30%, IT 20%",,,
+2026-07-20,,Model migration,FALSE,Anthropic Standard: Claude Sonnet 4.6 to Claude Sonnet 5,Claude Sonnet 4.6 ($3 in / $15 out per 1M) to Claude Sonnet 5 ($3 in / $15 out per 1M). Traffic moves over 21 days.,,,claude-sonnet-5
+2026-08-01,,List price change (real),TRUE,Claude Sonnet 5 price cut,"Input $3 to $2, output $15 to $10, cache read $0.3 to $0.2 per 1M tokens. Seen in the LiteLLM price file between 2026-07-01 and 2026-08-01.",,,claude-sonnet-5
+2026-08-10,,Model migration,FALSE,OpenAI Frontier: GPT-5.5 to GPT-5.6 Sol,GPT-5.5 ($5 in / $30 out per 1M) to GPT-5.6 Sol ($5 in / $30 out per 1M). Traffic moves over 21 days.,,,gpt-5.6-sol
+2026-08-10,,Model migration,FALSE,OpenAI Standard: GPT-5.4 mini to GPT-5.6 Terra,GPT-5.4 mini ($0.75 in / $4.5 out per 1M) to GPT-5.6 Terra ($2 in / $12 out per 1M). Traffic moves over 21 days.,,,gpt-5.6-terra
+2026-08-10,,Model migration,FALSE,OpenAI Lite: GPT-5.4 nano to GPT-5.6 Luna,GPT-5.4 nano ($0.2 in / $1.25 out per 1M) to GPT-5.6 Luna ($0.2 in / $1.2 out per 1M). Traffic moves over 21 days.,,,gpt-5.6-luna
+2026-08-17,,Model migration,FALSE,Anthropic Frontier: Claude Opus 4.7 to Claude Opus 5,Claude Opus 4.7 ($5 in / $25 out per 1M) to Claude Opus 5 ($5 in / $25 out per 1M). Traffic moves over 21 days.,,,claude-opus-5
+2026-08-24,,Model migration,FALSE,Google Fast: Gemini 3 Flash to Gemini 3.6 Flash,Gemini 3 Flash ($0.5 in / $3 out per 1M) to Gemini 3.6 Flash ($1.5 in / $7.5 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3.6-flash
+2026-08-24,,Model migration,FALSE,Image Generation: Imagen 4 to Gemini 3.1 Flash Image,Imagen 4 ($0.04 per image) to Gemini 3.1 Flash Image ($0.25 in / $1.5 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3.1-flash-image
+2026-09-01,,List price change (real),TRUE,Gemini 3.6 Flash price cut,"Input $1.5 to $0.75, output $7.5 to $3.75, cache read $0.15 to $0.075 per 1M tokens. Seen in the LiteLLM price file between 2026-08-01 and 2026-09-01.",,,gemini/gemini-3.6-flash
+2026-09-01,,List price change (real),TRUE,GPT-5.6 Sol price cut,"Input $5 to $4, output $30 to $20, cache read $0.5 to $0.4 per 1M tokens. Seen in the LiteLLM price file between 2026-08-01 and 2026-09-01.",,,gpt-5.6-sol
+2026-09-14,2026-10-09,Campaign,FALSE,Fall product launch campaign,Marketing volume runs higher during the campaign.,Marketing,,
+2026-10-05,,Model migration,FALSE,Google Fast: Gemini 3.6 Flash to Gemini 3.8 Flash,Gemini 3.6 Flash ($0.75 in / $3.75 out per 1M) to Gemini 3.8 Flash ($0.75 in / $3.75 out per 1M). Traffic moves over 21 days.,,,gemini/gemini-3.8-flash
+2026-10-12,,Model migration,FALSE,Anthropic Frontier: Claude Opus 5 to Claude Opus 5.5,Claude Opus 5 ($5 in / $25 out per 1M) to Claude Opus 5.5 ($4 in / $20 out per 1M). Traffic moves over 21 days.,,,claude-opus-5-5
+2026-10-12,,Model migration,FALSE,OpenAI Lite: GPT-5.6 Luna to GPT-6 Luna,GPT-5.6 Luna ($0.2 in / $1.2 out per 1M) to GPT-6 Luna ($0.1 in / $0.5 out per 1M). Traffic moves over 21 days.,,,gpt-6-luna
+2026-10-19,,Model migration,FALSE,Anthropic Standard: Claude Sonnet 5 to Claude Sonnet 5.5,Claude Sonnet 5 ($2 in / $10 out per 1M) to Claude Sonnet 5.5 ($2 in / $10 out per 1M). Traffic moves over 21 days.,,,claude-sonnet-5-5
+2026-10-19,,Model migration,FALSE,Microsoft Reasoning: MAI-DS-R1 to MAI-Thinking-1,MAI-DS-R1 ($1.35 in / $5.4 out per 1M) to MAI-Thinking-1 ($2 in / $8 out per 1M). Traffic moves over 21 days.,,,azure_ai/MAI-Thinking-1
+2026-10-19,,Model mix change,FALSE,Security alert triage agent: model mix changed,From anthropic_haiku:0.7|anthropic_sonnet:0.3 to microsoft_cyber:0.6|anthropic_sonnet:0.4.,,UC21,
+2026-10-26,,Model migration,FALSE,OpenAI Frontier: GPT-5.6 Sol to GPT-6.1 Sol,GPT-5.6 Sol ($4 in / $20 out per 1M) to GPT-6.1 Sol ($2 in / $10 out per 1M). Traffic moves over 21 days.,,,gpt-6.1-sol
+2026-11-01,,List price change (real),TRUE,Claude Sonnet 5.5 price cut,Cache read $0.2 to $0.1 per 1M tokens; input and output unchanged. Seen in the LiteLLM price file between 2026-10-01 and 2026-11-01.,,,claude-sonnet-5-5
+2026-11-02,,Model migration,FALSE,Anthropic Lite: Claude Haiku 4.5 to Claude Haiku 5.5,Claude Haiku 4.5 ($1 in / $5 out per 1M) to Claude Haiku 5.5 ($0.1 in / $0.5 out per 1M). Traffic moves over 21 days.,,,claude-haiku-5-5
+2026-11-16,,Model migration,FALSE,OpenAI Standard: GPT-5.6 Terra to GPT-6.1 Terra,GPT-5.6 Terra ($2 in / $12 out per 1M) to GPT-6.1 Terra ($1 in / $5 out per 1M). Traffic moves over 21 days.,,,gpt-6.1-terra

@@ -1,0 +1,11 @@
+department,department_code,division,cost_center,headcount_jan_2025,headcount_dec_2026,soc_major_group,soc_major_group_name,aei_api_usage_share_pct,aei_human_only_time_hours,aei_human_with_ai_time_minutes,aei_automation_pct
+Engineering,ENG,R&D,CC-1100,2867,3265,15,Computer and Mathematical,27.72,2.01,6.09,94.29
+Product,PRD,R&D,CC-1200,492,568,11,Management,6.22,0.86,4.1,95.37
+Data & Analytics,DAT,R&D,CC-1300,396,496,15,Computer and Mathematical,27.72,2.01,6.09,94.29
+IT,IT,G&A,CC-4100,540,568,15,Computer and Mathematical,27.72,2.01,6.09,94.29
+Customer Support,SUP,Customer,CC-3100,2027,1874,43,Office and Administrative Support,11.6,0.91,3.84,94.12
+Marketing,MKT,Go-to-Market,CC-2200,659,738,27,"Arts, Design, Entertainment, Sports, and Media",12.73,1.05,5.04,94.78
+Finance,FIN,G&A,CC-4200,426,465,13,Business and Financial Operations,4.46,1.23,4.47,94.68
+HR,HR,G&A,CC-4300,306,332,13,Business and Financial Operations,4.46,1.23,4.47,94.68
+Legal,LEG,G&A,CC-4400,25,25,23,Legal,0.32,1.59,6.95,85.92
+Operations,OPS,Operations,CC-5100,1607,1669,43,Office and Administrative Support,11.6,0.91,3.84,94.12

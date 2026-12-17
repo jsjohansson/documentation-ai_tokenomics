@@ -1,0 +1,11 @@
+topic,economic_index_share_pct,company_share_pct,use_cases,value_text
+Software Development,26.28,6.91,UC04,6.9% vs 26.3%
+Document Processing & Extraction,20.29,18.82,"UC13, UC19, UC22",18.8% vs 20.3%
+Business Process & Operations,15.6,11.04,"UC14, UC15",11.0% vs 15.6%
+Content Creation & Copywriting,13.71,12.38,"UC11, UC16",12.4% vs 13.7%
+Data Analysis & Business Intelligence,7.18,9.62,UC17,9.6% vs 7.2%
+Research & Intelligence,5.25,3.65,UC18,3.6% vs 5.2%
+Customer Support & Service Operations,4.88,26.64,"UC05, UC06",26.6% vs 4.9%
+Knowledge Retrieval & Enterprise Search,2.69,5.56,"UC07, UC20",5.6% vs 2.7%
+Cybersecurity & Threat Detection,2.15,3.07,UC21,3.1% vs 2.1%
+Conversation & Meeting Intelligence,1.96,2.31,UC10,2.3% vs 2.0%

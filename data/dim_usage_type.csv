@@ -1,0 +1,8 @@
+usage_type,billing_type,description,sort_order
+Chat assistant,Included in seat license,Employees chatting in an enterprise assistant. Paid by seat; tokens shown at API list-price value.,1
+Coding agent,Pay-per-token API,Agentic coding tools billed per token.,2
+Internal app,Pay-per-token API,Company-built apps calling a model API in real time.,3
+Batch job,Pay-per-token API,"Jobs sent through a provider's batch API at a discount, results within 24 hours.",4
+Agent workflow,Pay-per-token API,Multi-step agents that call tools and the model many times per task.,5
+Embeddings,Pay-per-token API,Turning documents into vectors for search.,6
+Image generation,Pay-per-token API,Images priced per image.,7

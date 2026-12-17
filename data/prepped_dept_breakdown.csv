@@ -1,0 +1,380 @@
+department,kind,member,detail,billing,value_usd,requests,tokens,per_1k_requests_usd,active_users_dec,rank,savings_usd,value_text,sub_text,year,year_budget_usd,year_spend_usd
+Engineering,Cost category,Coding agent,,,5410633.9,,,,,1,,,,2026,6800220.0,8433105.0
+Engineering,Cost category,Coding agent,,,743678.91,,,,,1,,,,2025,2191290.0,2414144.02
+Engineering,Cost category,Seat licenses,,,2841614.0,,,,,2,,,,2026,6800220.0,8433105.0
+Engineering,Cost category,Seat licenses,,,1531501.0,,,,,2,,,,2025,2191290.0,2414144.02
+Engineering,Cost category,Internal apps,,,178960.85,,,,,3,,,,2026,6800220.0,8433105.0
+Engineering,Cost category,Internal apps,,,138815.8,,,,,3,,,,2025,2191290.0,2414144.02
+Engineering,Cost category,"Agents, batch and other",,,1896.25,,,,,4,,,,2026,6800220.0,8433105.0
+Engineering,Cost category,"Agents, batch and other",,,148.31,,,,,4,,,,2025,2191290.0,2414144.02
+Engineering,Vendor,Anthropic,,,6724199,,,,,1,,,,2026,6800220.0,8433105.0
+Engineering,Vendor,Anthropic,,,1175867,,,,,1,,,,2025,2191290.0,2414144.02
+Engineering,Vendor,OpenAI,,,1118638,,,,,2,,,,2026,6800220.0,8433105.0
+Engineering,Vendor,OpenAI,,,636485,,,,,2,,,,2025,2191290.0,2414144.02
+Engineering,Vendor,Google,,,3330,,,,,3,,,,2026,6800220.0,8433105.0
+Engineering,Vendor,Google,,,0,,,,,3,,,,2025,2191290.0,2414144.02
+Engineering,Vendor,Microsoft,,,586939,,,,,4,,,,2026,6800220.0,8433105.0
+Engineering,Vendor,Microsoft,,,601792,,,,,4,,,,2025,2191290.0,2414144.02
+Engineering,Use case,Coding agent,Coding agent,api,5410633.91,135017177,4502844100693,40.07,3004,1,,$5.41M,"135M req · 3,004 people",2026,,
+Engineering,Use case,Technical & research chat,Chat assistant,seat,218673.14,5646036,58353974660,38.73,1219,2,,$219K,"5.6M req · 1,219 people",2026,,
+Engineering,Use case,Code review bot,Internal app,api,171060.12,5406089,105223744796,31.64,3265,3,,$171K,"5.4M req · 3,265 people",2026,,
+Engineering,Use case,General chat & writing,Chat assistant,seat,65466.54,4139007,29574796694,15.82,1220,4,,$65K,"4.1M req · 1,220 people",2026,,
+Engineering,Use case,Knowledge search assistant,Internal app,api,4508.46,1080642,7658367358,4.17,2286,5,,$4.5K,"1.1M req · 2,286 people",2026,,
+Engineering,Use case,Meeting summaries,Internal app,api,3362.48,324658,4817422337,10.36,1959,6,,$3.4K,"324.7K req · 1,959 people",2026,,
+Engineering,Use case,IT helpdesk agent,Agent workflow,api,1896.25,530208,3174107047,3.58,,7,,$1.9K,530.2K req,2026,,
+Engineering,Use case,HR policy assistant,Internal app,api,29.79,36389,196585823,0.82,,8,,$29.79,36.4K req,2026,,
+Engineering,Model,Claude Sonnet 4.6,Anthropic,,1490144.44,,1255732529750,,,1,,$1.49M,1.26T tokens,2026,,
+Engineering,Model,Claude Opus 4.7,Anthropic,,820984.82,,405332170316,,,2,,$821K,405B tokens,2026,,
+Engineering,Model,Claude Sonnet 5,Anthropic,,793963.43,,991114677598,,,3,,$794K,991B tokens,2026,,
+Engineering,Model,Claude Opus 4.5,Anthropic,,771584.82,,374397467555,,,4,,$772K,374B tokens,2026,,
+Engineering,Model,Claude Opus 5,Anthropic,,526122.7,,257782077269,,,5,,$526K,258B tokens,2026,,
+Engineering,Model,Claude Sonnet 5.5,Anthropic,,489120.57,,691633468499,,,6,,$489K,692B tokens,2026,,
+Engineering,Model,Claude Opus 5.5,Anthropic,,476465.86,,329794085435,,,7,,$476K,330B tokens,2026,,
+Engineering,Model,Claude Sonnet 4.5,Anthropic,,409078.0,,326271340012,,,8,,$409K,326B tokens,2026,,
+Engineering,Model,GPT-5.6 Terra,OpenAI,,27245.5,,9412523454,,,9,,$27K,9.4B tokens,2026,,
+Engineering,Model,Claude Haiku 4.5,Anthropic,,22449.95,,28641679548,,,10,,$22K,28.6B tokens,2026,,
+Engineering,Model,GPT-5.4 mini,OpenAI,,9767.89,,8865628284,,,11,,$9.8K,8.9B tokens,2026,,
+Engineering,Model,GPT-5.5,OpenAI,,8677.6,,970294727,,,12,,$8.7K,970M tokens,2026,,
+Data & Analytics,Cost category,Coding agent,,,539108.37,,,,,1,,,,2026,774620.0,1112572.86
+Data & Analytics,Cost category,Coding agent,,,73416.4,,,,,1,,,,2025,413320.0,382979.62
+Data & Analytics,Cost category,Seat licenses,,,454195.0,,,,,2,,,,2026,774620.0,1112572.86
+Data & Analytics,Cost category,Seat licenses,,,230416.0,,,,,2,,,,2025,413320.0,382979.62
+Data & Analytics,Cost category,Internal apps,,,118796.91,,,,,3,,,,2026,774620.0,1112572.86
+Data & Analytics,Cost category,Internal apps,,,79111.34,,,,,3,,,,2025,413320.0,382979.62
+Data & Analytics,Cost category,"Agents, batch and other",,,472.58,,,,,4,,,,2026,774620.0,1112572.86
+Data & Analytics,Cost category,"Agents, batch and other",,,35.88,,,,,4,,,,2025,413320.0,382979.62
+Data & Analytics,Vendor,Anthropic,,,854662,,,,,1,,,,2026,774620.0,1112572.86
+Data & Analytics,Vendor,Anthropic,,,224739,,,,,1,,,,2025,413320.0,382979.62
+Data & Analytics,Vendor,OpenAI,,,168947,,,,,2,,,,2026,774620.0,1112572.86
+Data & Analytics,Vendor,OpenAI,,,100358,,,,,2,,,,2025,413320.0,382979.62
+Data & Analytics,Vendor,Google,,,1597,,,,,3,,,,2026,774620.0,1112572.86
+Data & Analytics,Vendor,Google,,,0,,,,,3,,,,2025,413320.0,382979.62
+Data & Analytics,Vendor,Microsoft,,,87368,,,,,4,,,,2026,774620.0,1112572.86
+Data & Analytics,Vendor,Microsoft,,,57882,,,,,4,,,,2025,413320.0,382979.62
+Data & Analytics,Use case,Coding agent,Coding agent,api,539108.36,13522257,447462133720,39.87,298,1,,$539K,13.5M req · 298 people,2026,,
+Data & Analytics,Use case,Data analysis & SQL assistant,Internal app,api,116158.45,6073146,62786643229,19.13,471,2,,$116K,6.1M req · 471 people,2026,,
+Data & Analytics,Use case,Technical & research chat,Chat assistant,seat,60830.54,1566868,16323712545,38.82,212,3,,$61K,1.6M req · 212 people,2026,,
+Data & Analytics,Use case,General chat & writing,Chat assistant,seat,16054.7,992982,7130449785,16.17,185,4,,$16K,993.0K req · 185 people,2026,,
+Data & Analytics,Use case,Meeting summaries,Internal app,api,1611.58,154354,2305786115,10.44,347,5,,$1.6K,154.4K req · 347 people,2026,,
+Data & Analytics,Use case,Knowledge search assistant,Internal app,api,1019.4,242962,1716877129,4.2,347,6,,$1.0K,243.0K req · 347 people,2026,,
+Data & Analytics,Use case,IT helpdesk agent,Agent workflow,api,472.58,131524,791941683,3.59,,7,,$473,131.5K req,2026,,
+Data & Analytics,Use case,HR policy assistant,Internal app,api,7.55,9278,49787167,0.81,,8,,$7.55,9.3K req,2026,,
+Data & Analytics,Model,Claude Sonnet 4.6,Anthropic,,199847.34,,144763787325,,,1,,$200K,145B tokens,2026,,
+Data & Analytics,Model,Claude Sonnet 5,Anthropic,,109816.01,,118158835147,,,2,,$110K,118B tokens,2026,,
+Data & Analytics,Model,Claude Opus 4.7,Anthropic,,86996.03,,41304777090,,,3,,$87K,41.3B tokens,2026,,
+Data & Analytics,Model,Claude Opus 4.5,Anthropic,,79617.42,,37434926326,,,4,,$80K,37.4B tokens,2026,,
+Data & Analytics,Model,Claude Sonnet 5.5,Anthropic,,68276.67,,82384774332,,,5,,$68K,82.4B tokens,2026,,
+Data & Analytics,Model,Claude Sonnet 4.5,Anthropic,,65849.99,,42796926743,,,6,,$66K,42.8B tokens,2026,,
+Data & Analytics,Model,Claude Opus 5,Anthropic,,55543.98,,26562802044,,,7,,$56K,26.6B tokens,2026,,
+Data & Analytics,Model,Claude Opus 5.5,Anthropic,,50149.9,,33165660487,,,8,,$50K,33.2B tokens,2026,,
+Data & Analytics,Model,GPT-5.6 Terra,OpenAI,,6917.19,,2375694304,,,9,,$6.9K,2.4B tokens,2026,,
+Data & Analytics,Model,GPT-5.4 mini,OpenAI,,2265.13,,2091246714,,,10,,$2.3K,2.1B tokens,2026,,
+Data & Analytics,Model,GPT-5.5,OpenAI,,2053.21,,230062908,,,11,,$2.1K,230M tokens,2026,,
+Data & Analytics,Model,GPT-5.6 Sol,OpenAI,,2026.33,,299254949,,,12,,$2.0K,299M tokens,2026,,
+Product,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,710860.0,824930.69
+Product,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,318570.0,299623.16
+Product,Cost category,Seat licenses,,,480705.0,,,,,2,,,,2026,710860.0,824930.69
+Product,Cost category,Seat licenses,,,214870.0,,,,,2,,,,2025,318570.0,299623.16
+Product,Cost category,Internal apps,,,343617.66000000003,,,,,3,,,,2026,710860.0,824930.69
+Product,Cost category,Internal apps,,,84702.18000000001,,,,,3,,,,2025,318570.0,299623.16
+Product,Cost category,"Agents, batch and other",,,608.03,,,,,4,,,,2026,710860.0,824930.69
+Product,Cost category,"Agents, batch and other",,,50.98,,,,,4,,,,2025,318570.0,299623.16
+Product,Vendor,Anthropic,,,220725,,,,,1,,,,2026,710860.0,824930.69
+Product,Vendor,Anthropic,,,92021,,,,,1,,,,2025,318570.0,299623.16
+Product,Vendor,OpenAI,,,195456,,,,,2,,,,2026,710860.0,824930.69
+Product,Vendor,OpenAI,,,117952,,,,,2,,,,2025,318570.0,299623.16
+Product,Vendor,Google,,,324920,,,,,3,,,,2026,710860.0,824930.69
+Product,Vendor,Google,,,71738,,,,,3,,,,2025,318570.0,299623.16
+Product,Vendor,Microsoft,,,83830,,,,,4,,,,2026,710860.0,824930.69
+Product,Vendor,Microsoft,,,17912,,,,,4,,,,2025,318570.0,299623.16
+Product,Use case,Product research synthesis,Internal app,api,319635.28,2385971,118511244633,133.96,454,1,,$320K,2.4M req · 454 people,2026,,
+Product,Use case,Technical & research chat,Chat assistant,seat,55876.87,1435651,14867486966,38.92,212,2,,$56K,1.4M req · 212 people,2026,,
+Product,Use case,Data analysis & SQL assistant,Internal app,api,16920.41,892311,9125694645,18.96,227,3,,$17K,892.3K req · 227 people,2026,,
+Product,Use case,General chat & writing,Chat assistant,seat,16657.58,1043097,7393100178,15.97,211,4,,$17K,1.0M req · 211 people,2026,,
+Product,Use case,Meeting summaries,Internal app,api,5333.2,513007,7605251752,10.4,511,5,,$5.3K,513.0K req · 511 people,2026,,
+Product,Use case,Knowledge search assistant,Internal app,api,1719.07,412047,2908416252,4.17,454,6,,$1.7K,412.0K req · 454 people,2026,,
+Product,Use case,IT helpdesk agent,Agent workflow,api,608.04,172072,1031250565,3.53,,7,,$608,172.1K req,2026,,
+Product,Use case,HR policy assistant,Internal app,api,9.71,12002,63906885,0.81,,8,,$9.71,12.0K req,2026,,
+Product,Model,Gemini 3.1 Pro,Google,,240528.97,,87493409567,,,1,,$241K,87.5B tokens,2026,,
+Product,Model,Gemini 3 Pro,Google,,64225.94,,23427718345,,,2,,$64K,23.4B tokens,2026,,
+Product,Model,Claude Sonnet 4.6,Anthropic,,22502.7,,7318256527,,,3,,$23K,7.3B tokens,2026,,
+Product,Model,Gemini 2.5 Pro,Google,,14880.37,,7590116721,,,4,,$15K,7.6B tokens,2026,,
+Product,Model,Claude Sonnet 5,Anthropic,,12464.11,,5940541872,,,5,,$12K,5.9B tokens,2026,,
+Product,Model,Claude Sonnet 4.5,Anthropic,,10566.14,,3544455277,,,6,,$11K,3.5B tokens,2026,,
+Product,Model,Claude Sonnet 5.5,Anthropic,,8322.61,,4159273599,,,7,,$8.3K,4.2B tokens,2026,,
+Product,Model,GPT-5.6 Terra,OpenAI,,7333.49,,2550963659,,,8,,$7.3K,2.6B tokens,2026,,
+Product,Model,Claude Opus 4.5,Anthropic,,6475.48,,981369668,,,9,,$6.5K,981M tokens,2026,,
+Product,Model,Claude Opus 4.7,Anthropic,,5406.99,,830437026,,,10,,$5.4K,830M tokens,2026,,
+Product,Model,Claude Opus 5,Anthropic,,3530.73,,533629183,,,11,,$3.5K,534M tokens,2026,,
+Product,Model,Claude Opus 5.5,Anthropic,,3528.52,,685218459,,,12,,$3.5K,685M tokens,2026,,
+Marketing,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,698050.0,818830.43
+Marketing,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,389850.0,356792.82
+Marketing,Cost category,Seat licenses,,,496040.0,,,,,2,,,,2026,698050.0,818830.43
+Marketing,Cost category,Seat licenses,,,187580.0,,,,,2,,,,2025,389850.0,356792.82
+Marketing,Cost category,Internal apps,,,270067.6,,,,,3,,,,2026,698050.0,818830.43
+Marketing,Cost category,Internal apps,,,155885.24,,,,,3,,,,2025,389850.0,356792.82
+Marketing,Cost category,"Agents, batch and other",,,52722.83,,,,,4,,,,2026,698050.0,818830.43
+Marketing,Cost category,"Agents, batch and other",,,13327.58,,,,,4,,,,2025,389850.0,356792.82
+Marketing,Vendor,Anthropic,,,309294,,,,,1,,,,2026,698050.0,818830.43
+Marketing,Vendor,Anthropic,,,141295,,,,,1,,,,2025,389850.0,356792.82
+Marketing,Vendor,OpenAI,,,256895,,,,,2,,,,2026,698050.0,818830.43
+Marketing,Vendor,OpenAI,,,150604,,,,,2,,,,2025,389850.0,356792.82
+Marketing,Vendor,Google,,,117153,,,,,3,,,,2026,698050.0,818830.43
+Marketing,Vendor,Google,,,27032,,,,,3,,,,2025,389850.0,356792.82
+Marketing,Vendor,Microsoft,,,135489,,,,,4,,,,2026,698050.0,818830.43
+Marketing,Vendor,Microsoft,,,37862,,,,,4,,,,2025,389850.0,356792.82
+Marketing,Use case,Marketing content studio,Internal app,api,203814.14,7568003,38751735915,26.93,664,1,,$204K,7.6M req · 664 people,2026,,
+Marketing,Use case,Product research synthesis,Internal app,api,62538.63,468026,23230914448,133.62,221,2,,$63K,468.0K req · 221 people,2026,,
+Marketing,Use case,Marketing image generation,Image generation,api,43578.04,1037671,0,42.0,517,3,,$44K,1.0M req · 517 people,2026,,
+Marketing,Use case,Technical & research chat,Chat assistant,seat,21501.01,559962,5778894210,38.4,117,4,,$22K,560.0K req · 117 people,2026,,
+Marketing,Use case,General chat & writing,Chat assistant,seat,16421.4,1024745,7315789249,16.02,291,5,,$16K,1.0M req · 291 people,2026,,
+Marketing,Use case,Translation & localization,Batch job,api,8603.78,1992020,11074770811,4.32,,6,,$8.6K,2.0M req,2026,,
+Marketing,Use case,Meeting summaries,Internal app,api,2456.07,236382,3522050584,10.39,590,7,,$2.5K,236.4K req · 590 people,2026,,
+Marketing,Use case,Knowledge search assistant,Internal app,api,1250.16,297787,2113511197,4.2,554,8,,$1.3K,297.8K req · 554 people,2026,,
+Marketing,Use case,IT helpdesk agent,Agent workflow,api,541.01,151466,911455170,3.57,,9,,$541,151.5K req,2026,,
+Marketing,Use case,HR policy assistant,Internal app,api,8.61,10535,56803249,0.82,,10,,$8.61,10.5K req,2026,,
+Marketing,Model,Claude Sonnet 4.6,Anthropic,,87952.6,,14865152817,,,1,,$88K,14.9B tokens,2026,,
+Marketing,Model,Claude Sonnet 5,Anthropic,,50814.49,,12620004958,,,2,,$51K,12.6B tokens,2026,,
+Marketing,Model,Claude Sonnet 4.5,Anthropic,,49102.45,,8185056295,,,3,,$49K,8.2B tokens,2026,,
+Marketing,Model,Gemini 3.1 Pro,Google,,46720.85,,17051097505,,,4,,$47K,17.1B tokens,2026,,
+Marketing,Model,Claude Sonnet 5.5,Anthropic,,30070.57,,7674825368,,,5,,$30K,7.7B tokens,2026,,
+Marketing,Model,Imagen 4,Google,,24937.2,,0,,,6,,$25K,0 tokens,2026,,
+Marketing,Model,Gemini 3.1 Flash Image,Google,,18640.84,,0,,,7,,$19K,0 tokens,2026,,
+Marketing,Model,Gemini 3 Pro,Google,,12832.65,,4677133851,,,8,,$13K,4.7B tokens,2026,,
+Marketing,Model,GPT-5.6 Terra,OpenAI,,7020.52,,2421002719,,,9,,$7.0K,2.4B tokens,2026,,
+Marketing,Model,Gemini 3 Flash,Google,,5135.25,,5948283291,,,10,,$5.1K,5.9B tokens,2026,,
+Marketing,Model,Gemini 2.5 Pro,Google,,2985.13,,1502683092,,,11,,$3.0K,1.5B tokens,2026,,
+Marketing,Model,GPT-5.4 mini,OpenAI,,2423.46,,2235332867,,,12,,$2.4K,2.2B tokens,2026,,
+Customer Support,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,996620.0,732066.54
+Customer Support,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,565550.0,471251.56
+Customer Support,Cost category,Seat licenses,,,606710.0,,,,,2,,,,2026,996620.0,732066.54
+Customer Support,Cost category,Seat licenses,,,338650.0,,,,,2,,,,2025,565550.0,471251.56
+Customer Support,Cost category,Internal apps,,,117688.56,,,,,3,,,,2026,996620.0,732066.54
+Customer Support,Cost category,Internal apps,,,130478.06999999999,,,,,3,,,,2025,565550.0,471251.56
+Customer Support,Cost category,"Agents, batch and other",,,7667.98,,,,,4,,,,2026,996620.0,732066.54
+Customer Support,Cost category,"Agents, batch and other",,,2123.49,,,,,4,,,,2025,565550.0,471251.56
+Customer Support,Vendor,Anthropic,,,109551,,,,,1,,,,2026,996620.0,732066.54
+Customer Support,Vendor,Anthropic,,,126252,,,,,1,,,,2025,565550.0,471251.56
+Customer Support,Vendor,OpenAI,,,503993,,,,,2,,,,2026,996620.0,732066.54
+Customer Support,Vendor,OpenAI,,,320646,,,,,2,,,,2025,565550.0,471251.56
+Customer Support,Vendor,Google,,,8185,,,,,3,,,,2026,996620.0,732066.54
+Customer Support,Vendor,Google,,,1937,,,,,3,,,,2025,565550.0,471251.56
+Customer Support,Vendor,Microsoft,,,110337,,,,,4,,,,2026,996620.0,732066.54
+Customer Support,Vendor,Microsoft,,,22416,,,,,4,,,,2025,565550.0,471251.56
+Customer Support,Use case,Support reply drafting,Internal app,api,109551.46,15749350,72748806633,6.96,1780,1,,$110K,"15.7M req · 1,780 people",2026,,
+Customer Support,Use case,General chat & writing,Chat assistant,seat,18652.25,1174717,8338879694,15.88,472,2,,$19K,1.2M req · 472 people,2026,,
+Customer Support,Use case,Translation & localization,Batch job,api,5773.15,1330675,7428489400,4.34,,3,,$5.8K,1.3M req,2026,,
+Customer Support,Use case,Knowledge search assistant,Internal app,api,5673.43,1368046,9678845444,4.15,1687,4,,$5.7K,"1.4M req · 1,687 people",2026,,
+Customer Support,Use case,Meeting summaries,Internal app,api,2436.34,236529,3510656712,10.3,1124,5,,$2.4K,"236.5K req · 1,124 people",2026,,
+Customer Support,Use case,IT helpdesk agent,Agent workflow,api,1519.3,433628,2584152268,3.5,,6,,$1.5K,433.6K req,2026,,
+Customer Support,Use case,Ticket triage & tagging,Internal app,api,375.54,4382881,6002567394,0.09,,7,,$376,4.4M req,2026,,
+Customer Support,Use case,HR policy assistant,Internal app,api,27.35,33506,180533175,0.82,,8,,$27.35,33.5K req,2026,,
+Customer Support,Model,Claude Sonnet 4.5,Anthropic,,41198.16,,14354718229,,,1,,$41K,14.4B tokens,2026,,
+Customer Support,Model,Claude Haiku 4.5,Anthropic,,33072.6,,35704064824,,,2,,$33K,35.7B tokens,2026,,
+Customer Support,Model,Claude Sonnet 4.6,Anthropic,,19042.63,,6636378947,,,3,,$19K,6.6B tokens,2026,,
+Customer Support,Model,GPT-5.6 Terra,OpenAI,,10363.64,,3814008320,,,4,,$10K,3.8B tokens,2026,,
+Customer Support,Model,Claude Sonnet 5,Anthropic,,9073.33,,4653135388,,,5,,$9.1K,4.7B tokens,2026,,
+Customer Support,Model,Claude Sonnet 5.5,Anthropic,,6430.58,,3444669292,,,6,,$6.4K,3.4B tokens,2026,,
+Customer Support,Model,Gemini 3 Flash,Google,,3918.43,,4702546540,,,7,,$3.9K,4.7B tokens,2026,,
+Customer Support,Model,GPT-5.4 mini,OpenAI,,3771.31,,3735059659,,,8,,$3.8K,3.7B tokens,2026,,
+Customer Support,Model,GPT-5.5,OpenAI,,2527.18,,278982399,,,9,,$2.5K,279M tokens,2026,,
+Customer Support,Model,GPT-5.6 Sol,OpenAI,,2279.49,,338409661,,,10,,$2.3K,338M tokens,2026,,
+Customer Support,Model,GPT-5 mini,OpenAI,,1837.59,,4729597910,,,11,,$1.8K,4.7B tokens,2026,,
+Customer Support,Model,GPT-5.2,OpenAI,,1816.75,,438962957,,,12,,$1.8K,439M tokens,2026,,
+IT,Cost category,Coding agent,,,178303.52000000002,,,,,1,,,,2026,380410.0,504874.22
+IT,Cost category,Coding agent,,,26514.5,,,,,1,,,,2025,203200.0,197019.37
+IT,Cost category,Seat licenses,,,302059.0,,,,,2,,,,2026,380410.0,504874.22
+IT,Cost category,Seat licenses,,,168301.0,,,,,2,,,,2025,203200.0,197019.37
+IT,Cost category,Internal apps,,,1756.3999999999999,,,,,3,,,,2026,380410.0,504874.22
+IT,Cost category,Internal apps,,,801.55,,,,,3,,,,2025,203200.0,197019.37
+IT,Cost category,"Agents, batch and other",,,22755.3,,,,,4,,,,2026,380410.0,504874.22
+IT,Cost category,"Agents, batch and other",,,1402.32,,,,,4,,,,2025,203200.0,197019.37
+IT,Vendor,Anthropic,,,196776,,,,,1,,,,2026,380410.0,504874.22
+IT,Vendor,Anthropic,,,26514,,,,,1,,,,2025,203200.0,197019.37
+IT,Vendor,OpenAI,,,195045,,,,,2,,,,2026,380410.0,504874.22
+IT,Vendor,OpenAI,,,114163,,,,,2,,,,2025,203200.0,197019.37
+IT,Vendor,Google,,,598,,,,,3,,,,2026,380410.0,504874.22
+IT,Vendor,Google,,,0,,,,,3,,,,2025,203200.0,197019.37
+IT,Vendor,Microsoft,,,112454,,,,,4,,,,2026,380410.0,504874.22
+IT,Vendor,Microsoft,,,56342,,,,,4,,,,2025,203200.0,197019.37
+IT,Use case,Coding agent,Coding agent,api,178303.52,4465168,147587042126,39.93,199,1,,$178K,4.5M req · 199 people,2026,,
+IT,Use case,Security alert triage agent,Agent workflow,api,19782.75,2232936,16636656773,8.86,,2,,$20K,2.2M req,2026,,
+IT,Use case,General chat & writing,Chat assistant,seat,9536.82,601542,4260292852,15.85,205,3,,$9.5K,601.5K req · 205 people,2026,,
+IT,Use case,Document indexing (embeddings),Embeddings,api,2674.66,66846605,133733226046,0.04,,4,,$2.7K,66.8M req,2026,,
+IT,Use case,Knowledge search assistant,Internal app,api,1147.02,274562,1938618821,4.18,454,5,,$1.1K,274.6K req · 454 people,2026,,
+IT,Use case,Meeting summaries,Internal app,api,604.07,57866,863397348,10.44,341,6,,$604,57.9K req · 341 people,2026,,
+IT,Use case,IT helpdesk agent,Agent workflow,api,246.74,70893,425335042,3.48,,7,,$247,70.9K req,2026,,
+IT,Use case,Ticket triage & tagging,Internal app,api,51.15,595253,819056201,0.09,,8,,$51.15,595.3K req,2026,,
+IT,Use case,HR policy assistant,Internal app,api,5.31,6531,35018221,0.81,,9,,$5.31,6.5K req,2026,,
+IT,Model,Claude Sonnet 4.6,Anthropic,,49184.95,,41072382131,,,1,,$49K,41.1B tokens,2026,,
+IT,Model,Claude Sonnet 5,Anthropic,,26681.77,,33062347432,,,2,,$27K,33.1B tokens,2026,,
+IT,Model,Claude Opus 4.7,Anthropic,,25783.14,,12807688297,,,3,,$26K,12.8B tokens,2026,,
+IT,Model,Claude Opus 4.5,Anthropic,,25114.03,,12562161527,,,4,,$25K,12.6B tokens,2026,,
+IT,Model,Claude Sonnet 5.5,Anthropic,,17096.6,,23284103460,,,5,,$17K,23.3B tokens,2026,,
+IT,Model,Claude Opus 5,Anthropic,,16877.39,,8408798060,,,6,,$17K,8.4B tokens,2026,,
+IT,Model,Claude Opus 5.5,Anthropic,,15414.77,,10711526918,,,7,,$15K,10.7B tokens,2026,,
+IT,Model,Claude Sonnet 4.5,Anthropic,,13443.71,,11123953704,,,8,,$13K,11.1B tokens,2026,,
+IT,Model,Claude Haiku 4.5,Anthropic,,7179.84,,8745031932,,,9,,$7.2K,8.7B tokens,2026,,
+IT,Model,GPT-5.6 Terra,OpenAI,,4175.92,,1445882845,,,10,,$4.2K,1.4B tokens,2026,,
+IT,Model,text-embedding-3-small,OpenAI,,2674.66,,133733226046,,,11,,$2.7K,134B tokens,2026,,
+IT,Model,GPT-5.4 mini,OpenAI,,1483.81,,1371147262,,,12,,$1.5K,1.4B tokens,2026,,
+Operations,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,468040.0,471171.39
+Operations,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,239500.0,209175.05
+Operations,Cost category,Seat licenses,,,463310.0,,,,,2,,,,2026,468040.0,471171.39
+Operations,Cost category,Seat licenses,,,203200.0,,,,,2,,,,2025,239500.0,209175.05
+Operations,Cost category,Internal apps,,,2562.04,,,,,3,,,,2026,468040.0,471171.39
+Operations,Cost category,Internal apps,,,5290.14,,,,,3,,,,2025,239500.0,209175.05
+Operations,Cost category,"Agents, batch and other",,,5299.35,,,,,4,,,,2026,468040.0,471171.39
+Operations,Cost category,"Agents, batch and other",,,684.91,,,,,4,,,,2025,239500.0,209175.05
+Operations,Vendor,Anthropic,,,0,,,,,1,,,,2026,468040.0,471171.39
+Operations,Vendor,Anthropic,,,0,,,,,1,,,,2025,239500.0,209175.05
+Operations,Vendor,OpenAI,,,292464,,,,,2,,,,2026,468040.0,471171.39
+Operations,Vendor,OpenAI,,,166904,,,,,2,,,,2025,239500.0,209175.05
+Operations,Vendor,Google,,,1170,,,,,3,,,,2026,468040.0,471171.39
+Operations,Vendor,Google,,,0,,,,,3,,,,2025,239500.0,209175.05
+Operations,Vendor,Microsoft,,,177537,,,,,4,,,,2026,468040.0,471171.39
+Operations,Vendor,Microsoft,,,42271,,,,,4,,,,2025,239500.0,209175.05
+Operations,Use case,General chat & writing,Chat assistant,seat,9497.75,588923,4202393207,16.13,280,1,,$9.5K,588.9K req · 280 people,2026,,
+Operations,Use case,Operations document processing,Internal app,api,3841.88,14293594,49480908208,0.27,,2,,$3.8K,14.3M req,2026,,
+Operations,Use case,IT helpdesk agent,Agent workflow,api,1457.47,412483,2478194373,3.53,,3,,$1.5K,412.5K req,2026,,
+Operations,Use case,Knowledge search assistant,Internal app,api,1355.34,327236,2327437485,4.14,668,4,,$1.4K,327.2K req · 668 people,2026,,
+Operations,Use case,Meeting summaries,Internal app,api,1181.28,113527,1694271256,10.41,668,5,,$1.2K,113.5K req · 668 people,2026,,
+Operations,Use case,HR policy assistant,Internal app,api,25.38,31122,167447087,0.82,,6,,$25.38,31.1K req,2026,,
+Operations,Model,GPT-5.6 Terra,OpenAI,,4946.39,,1816056289,,,1,,$4.9K,1.8B tokens,2026,,
+Operations,Model,Phi-4,Microsoft,,3867.27,,49648355295,,,2,,$3.9K,49.6B tokens,2026,,
+Operations,Model,GPT-5.4 mini,OpenAI,,1798.07,,1768949045,,,3,,$1.8K,1.8B tokens,2026,,
+Operations,Model,GPT-5.5,OpenAI,,1283.74,,143556912,,,4,,$1.3K,144M tokens,2026,,
+Operations,Model,GPT-5.6 Sol,OpenAI,,1181.59,,175331205,,,5,,$1.2K,175M tokens,2026,,
+Operations,Model,GPT-5.2,OpenAI,,879.2,,212902220,,,6,,$879,213M tokens,2026,,
+Operations,Model,GPT-5 mini,OpenAI,,785.6,,2040502247,,,7,,$786,2.0B tokens,2026,,
+Operations,Model,GPT-6.1 Terra,OpenAI,,685.02,,571899473,,,8,,$685,572M tokens,2026,,
+Operations,Model,Gemini 3 Flash,Google,,626.14,,960982801,,,9,,$626,961M tokens,2026,,
+Operations,Model,GPT-6.1 Sol,OpenAI,,348.06,,114552460,,,10,,$348,115M tokens,2026,,
+Operations,Model,Gemini 3.8 Flash,Google,,339.44,,364667777,,,11,,$339,365M tokens,2026,,
+Operations,Model,Gemini 3.6 Flash,Google,,204.57,,213826131,,,12,,$205,214M tokens,2026,,
+Finance,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,473840.0,416213.08
+Finance,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,199870.0,200488.79
+Finance,Cost category,Seat licenses,,,276950.0,,,,,2,,,,2026,473840.0,416213.08
+Finance,Cost category,Seat licenses,,,127900.0,,,,,2,,,,2025,199870.0,200488.79
+Finance,Cost category,Internal apps,,,37148.5,,,,,3,,,,2026,473840.0,416213.08
+Finance,Cost category,Internal apps,,,37196.3,,,,,3,,,,2025,199870.0,200488.79
+Finance,Cost category,"Agents, batch and other",,,102114.58,,,,,4,,,,2026,473840.0,416213.08
+Finance,Cost category,"Agents, batch and other",,,35392.49,,,,,4,,,,2025,199870.0,200488.79
+Finance,Vendor,Anthropic,,,35632,,,,,1,,,,2026,473840.0,416213.08
+Finance,Vendor,Anthropic,,,36704,,,,,1,,,,2025,199870.0,200488.79
+Finance,Vendor,OpenAI,,,197564,,,,,2,,,,2026,473840.0,416213.08
+Finance,Vendor,OpenAI,,,120999,,,,,2,,,,2025,199870.0,200488.79
+Finance,Vendor,Google,,,781,,,,,3,,,,2026,473840.0,416213.08
+Finance,Vendor,Google,,,0,,,,,3,,,,2025,199870.0,200488.79
+Finance,Vendor,Microsoft,,,182236,,,,,4,,,,2026,473840.0,416213.08
+Finance,Vendor,Microsoft,,,42786,,,,,4,,,,2025,199870.0,200488.79
+Finance,Use case,Finance close & reconciliation agent,Agent workflow,api,101781.07,6651489,67970865312,15.3,,1,,$102K,6.7M req,2026,,
+Finance,Use case,Contract review & extraction,Internal app,api,21516.75,123190,5032829899,174.66,116,2,,$22K,123.2K req · 116 people,2026,,
+Finance,Use case,Data analysis & SQL assistant,Internal app,api,14115.55,736654,7611250026,19.16,232,3,,$14K,736.7K req · 232 people,2026,,
+Finance,Use case,General chat & writing,Chat assistant,seat,7272.64,458051,3262955380,15.88,165,4,,$7.3K,458.1K req · 165 people,2026,,
+Finance,Use case,Meeting summaries,Internal app,api,788.17,76186,1130006857,10.35,326,5,,$788,76.2K req · 326 people,2026,,
+Finance,Use case,Knowledge search assistant,Internal app,api,722.61,174408,1233068889,4.14,326,6,,$723,174.4K req · 326 people,2026,,
+Finance,Use case,IT helpdesk agent,Agent workflow,api,333.53,94112,562697287,3.54,,7,,$334,94.1K req,2026,,
+Finance,Use case,HR policy assistant,Internal app,api,5.44,6669,36004898,0.82,,8,,$5.44,6.7K req,2026,,
+Finance,Model,MAI-DS-R1,Microsoft,,48388.2,,23827791198,,,1,,$48K,23.8B tokens,2026,,
+Finance,Model,GPT-5.6 Terra,OpenAI,,28619.86,,12343118649,,,2,,$29K,12.3B tokens,2026,,
+Finance,Model,GPT-5.4 mini,OpenAI,,11105.92,,12864655709,,,3,,$11K,12.9B tokens,2026,,
+Finance,Model,MAI-Thinking-1,Microsoft,,10212.56,,4777584913,,,4,,$10K,4.8B tokens,2026,,
+Finance,Model,Claude Opus 4.5,Anthropic,,8092.46,,1795119360,,,5,,$8.1K,1.8B tokens,2026,,
+Finance,Model,Claude Sonnet 4.6,Anthropic,,6019.13,,2735350583,,,6,,$6.0K,2.7B tokens,2026,,
+Finance,Model,Claude Opus 4.7,Anthropic,,5983.54,,1344700761,,,7,,$6.0K,1.3B tokens,2026,,
+Finance,Model,GPT-5 mini,OpenAI,,4762.26,,13958391154,,,8,,$4.8K,14.0B tokens,2026,,
+Finance,Model,GPT-6.1 Terra,OpenAI,,4006.47,,3898901085,,,9,,$4.0K,3.9B tokens,2026,,
+Finance,Model,Claude Opus 5,Anthropic,,3785.55,,849225409,,,10,,$3.8K,849M tokens,2026,,
+Finance,Model,Claude Opus 5.5,Anthropic,,3655.2,,1043784369,,,11,,$3.7K,1.0B tokens,2026,,
+Finance,Model,Claude Sonnet 5,Anthropic,,3097.15,,2072269688,,,12,,$3.1K,2.1B tokens,2026,,
+HR,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,204100.0,198176.49
+HR,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,91650.0,92034.01
+HR,Cost category,Seat licenses,,,196350.0,,,,,2,,,,2026,204100.0,198176.49
+HR,Cost category,Seat licenses,,,91570.0,,,,,2,,,,2025,91650.0,92034.01
+HR,Cost category,Internal apps,,,1584.03,,,,,3,,,,2026,204100.0,198176.49
+HR,Cost category,Internal apps,,,443.58,,,,,3,,,,2025,91650.0,92034.01
+HR,Cost category,"Agents, batch and other",,,242.45999999999998,,,,,4,,,,2026,204100.0,198176.49
+HR,Cost category,"Agents, batch and other",,,20.43,,,,,4,,,,2025,91650.0,92034.01
+HR,Vendor,Anthropic,,,0,,,,,1,,,,2026,204100.0,198176.49
+HR,Vendor,Anthropic,,,0,,,,,1,,,,2025,91650.0,92034.01
+HR,Vendor,OpenAI,,,108916,,,,,2,,,,2026,204100.0,198176.49
+HR,Vendor,OpenAI,,,64584,,,,,2,,,,2025,91650.0,92034.01
+HR,Vendor,Google,,,908,,,,,3,,,,2026,204100.0,198176.49
+HR,Vendor,Google,,,0,,,,,3,,,,2025,91650.0,92034.01
+HR,Vendor,Microsoft,,,88352,,,,,4,,,,2026,204100.0,198176.49
+HR,Vendor,Microsoft,,,27450,,,,,4,,,,2025,91650.0,92034.01
+HR,Use case,General chat & writing,Chat assistant,seat,4781.36,301244,2140941942,15.87,109,1,,$4.8K,301.2K req · 109 people,2026,,
+HR,Use case,Meeting summaries,Internal app,api,917.19,87964,1311634145,10.43,266,2,,$917,88.0K req · 266 people,2026,,
+HR,Use case,Knowledge search assistant,Internal app,api,664.53,160230,1130508908,4.15,266,3,,$665,160.2K req · 266 people,2026,,
+HR,Use case,IT helpdesk agent,Agent workflow,api,242.47,68406,408996122,3.54,,4,,$242,68.4K req,2026,,
+HR,Use case,HR policy assistant,Internal app,api,2.31,2847,15307049,0.81,,5,,$2.31,2.8K req,2026,,
+HR,Model,GPT-5.6 Terra,OpenAI,,2215.88,,778989004,,,1,,$2.2K,779M tokens,2026,,
+HR,Model,GPT-5.4 mini,OpenAI,,782.18,,743475029,,,2,,$782,743M tokens,2026,,
+HR,Model,GPT-5.5,OpenAI,,647.56,,71314690,,,3,,$648,71.3M tokens,2026,,
+HR,Model,GPT-5.6 Sol,OpenAI,,579.95,,85906604,,,4,,$580,85.9M tokens,2026,,
+HR,Model,Gemini 3 Flash,Google,,481.57,,737350961,,,5,,$482,737M tokens,2026,,
+HR,Model,GPT-5.2,OpenAI,,461.7,,111822394,,,6,,$462,112M tokens,2026,,
+HR,Model,GPT-5 mini,OpenAI,,339.52,,831087634,,,7,,$340,831M tokens,2026,,
+HR,Model,GPT-6.1 Terra,OpenAI,,324.02,,261585458,,,8,,$324,262M tokens,2026,,
+HR,Model,Gemini 3.8 Flash,Google,,268.72,,286532520,,,9,,$269,287M tokens,2026,,
+HR,Model,GPT-6.1 Sol,OpenAI,,182.86,,60734385,,,10,,$183,60.7M tokens,2026,,
+HR,Model,Gemini 3.6 Flash,Google,,158.14,,164861325,,,11,,$158,165M tokens,2026,,
+HR,Model,GPT-5.4 nano,OpenAI,,57.65,,265963671,,,12,,$57.65,266M tokens,2026,,
+Legal,Cost category,Coding agent,,,0.0,,,,,1,,,,2026,54220.0,56553.83
+Legal,Cost category,Coding agent,,,0.0,,,,,1,,,,2025,29120.0,28191.76
+Legal,Cost category,Seat licenses,,,27180.0,,,,,2,,,,2026,54220.0,56553.83
+Legal,Cost category,Seat licenses,,,12955.0,,,,,2,,,,2025,29120.0,28191.76
+Legal,Cost category,Internal apps,,,11766.14,,,,,3,,,,2026,54220.0,56553.83
+Legal,Cost category,Internal apps,,,15235.21,,,,,3,,,,2025,29120.0,28191.76
+Legal,Cost category,"Agents, batch and other",,,17607.69,,,,,4,,,,2026,54220.0,56553.83
+Legal,Cost category,"Agents, batch and other",,,1.55,,,,,4,,,,2025,29120.0,28191.76
+Legal,Vendor,Anthropic,,,41072,,,,,1,,,,2026,54220.0,56553.83
+Legal,Vendor,Anthropic,,,20835,,,,,1,,,,2025,29120.0,28191.76
+Legal,Vendor,OpenAI,,,8695,,,,,2,,,,2026,54220.0,56553.83
+Legal,Vendor,OpenAI,,,5226,,,,,2,,,,2025,29120.0,28191.76
+Legal,Vendor,Google,,,37,,,,,3,,,,2026,54220.0,56553.83
+Legal,Vendor,Google,,,0,,,,,3,,,,2025,29120.0,28191.76
+Legal,Vendor,Microsoft,,,6750,,,,,4,,,,2026,54220.0,56553.83
+Legal,Vendor,Microsoft,,,2130,,,,,4,,,,2025,29120.0,28191.76
+Legal,Use case,Contract archive extraction,Batch job,api,17589.28,308901,12585246633,56.94,,1,,$18K,308.9K req,2026,,
+Legal,Use case,Contract review & extraction,Internal app,api,11692.94,66464,2732432723,175.93,25,2,,$12K,66.5K req · 25 people,2026,,
+Legal,Use case,Technical & research chat,Chat assistant,seat,1997.3,51030,528400420,39.14,11,3,,$2.0K,51.0K req · 11 people,2026,,
+Legal,Use case,General chat & writing,Chat assistant,seat,455.18,28620,203852281,15.9,9,4,,$455,28.6K req · 9 people,2026,,
+Legal,Use case,Meeting summaries,Internal app,api,37.11,3596,54003706,10.32,18,5,,$37.11,3.6K req · 18 people,2026,,
+Legal,Use case,Knowledge search assistant,Internal app,api,35.81,8601,60813906,4.16,18,6,,$35.81,8.6K req · 18 people,2026,,
+Legal,Use case,IT helpdesk agent,Agent workflow,api,18.43,5211,31221181,3.54,,7,,$18.43,5.2K req,2026,,
+Legal,Use case,HR policy assistant,Internal app,api,0.27,335,1804595,0.82,,8,,$0.27,335 req,2026,,
+Legal,Model,Claude Opus 4.5,Anthropic,,7498.94,,2272011921,,,1,,$7.5K,2.3B tokens,2026,,
+Legal,Model,Claude Opus 4.7,Anthropic,,5943.28,,1865309653,,,2,,$5.9K,1.9B tokens,2026,,
+Legal,Model,Claude Sonnet 4.6,Anthropic,,4904.95,,3543927098,,,3,,$4.9K,3.5B tokens,2026,,
+Legal,Model,Claude Opus 5,Anthropic,,3608.25,,1113974718,,,4,,$3.6K,1.1B tokens,2026,,
+Legal,Model,Claude Opus 5.5,Anthropic,,3400.99,,1360703335,,,5,,$3.4K,1.4B tokens,2026,,
+Legal,Model,Claude Sonnet 5,Anthropic,,2416.52,,2567999728,,,6,,$2.4K,2.6B tokens,2026,,
+Legal,Model,Claude Sonnet 4.5,Anthropic,,1886.52,,1332548008,,,7,,$1.9K,1.3B tokens,2026,,
+Legal,Model,Claude Sonnet 5.5,Anthropic,,1620.08,,1789605315,,,8,,$1.6K,1.8B tokens,2026,,
+Legal,Model,GPT-5.6 Terra,OpenAI,,193.22,,66423774,,,9,,$193,66.4M tokens,2026,,
+Legal,Model,GPT-5.4 mini,OpenAI,,68.92,,64021110,,,10,,$68.92,64.0M tokens,2026,,
+Legal,Model,GPT-5.5,OpenAI,,62.7,,6881354,,,11,,$62.70,6.9M tokens,2026,,
+Legal,Model,GPT-5.6 Sol,OpenAI,,55.68,,8216477,,,12,,$55.68,8.2M tokens,2026,,
+All departments,Use case,Coding agent,Coding agent · mostly Engineering,api,6128046,153004602,5097893276539,40.05,,1,12498301,$6.13M,153M req · $40.05/1K,2026,,
+All departments,Use case,Product research synthesis,Internal app · mostly Product,api,382174,2853997,141742159081,133.91,,2,22489,$382K,2.9M req · $134/1K,2026,,
+All departments,Use case,Technical & research chat,Chat assistant · mostly Engineering,seat,358879,9259547,95852468801,38.76,,3,78699,$359K,9.3M req · $38.76/1K,2026,,
+All departments,Use case,Marketing content studio,Internal app · mostly Marketing,api,203814,7568003,38751735915,26.93,,4,24101,$204K,7.6M req · $26.93/1K,2026,,
+All departments,Use case,Code review bot,Internal app · mostly Engineering,api,171060,5406089,105223744796,31.64,,5,107685,$171K,5.4M req · $31.64/1K,2026,,
+All departments,Use case,General chat & writing,Chat assistant · mostly Engineering,seat,164796,10352928,73823451262,15.92,,6,22844,$165K,10.4M req · $15.92/1K,2026,,
+All departments,Use case,Data analysis & SQL assistant,Internal app · mostly Data & Analytics,api,147194,7702111,79523587900,19.11,,7,118737,$147K,7.7M req · $19.11/1K,2026,,
+All departments,Use case,Support reply drafting,Internal app · mostly Customer Support,api,109551,15749350,72748806633,6.96,,8,51953,$110K,15.7M req · $6.96/1K,2026,,
+All departments,Use case,Finance close & reconciliation agent,Agent workflow · mostly Finance,api,101781,6651489,67970865312,15.3,,9,15493,$102K,6.7M req · $15.30/1K,2026,,
+All departments,Use case,Marketing image generation,Image generation · mostly Marketing,api,43578,1037671,0,42.0,,10,0,$44K,1.0M req · $42.00/1K,2026,,
+All departments,Use case,Contract review & extraction,Internal app · mostly Finance,api,33210,189654,7765262622,175.11,,11,15651,$33K,189.7K req · $175/1K,2026,,
+All departments,Use case,Security alert triage agent,Agent workflow · mostly IT,api,19783,2232936,16636656773,8.86,,12,10069,$20K,2.2M req · $8.86/1K,2026,,
+All departments,Use case,Meeting summaries,Internal app · mostly Product,api,18727,1804069,26814480812,10.38,,13,0,$19K,1.8M req · $10.38/1K,2026,,
+All departments,Use case,Knowledge search assistant,Internal app · mostly Customer Support,api,18096,4346521,30766465389,4.16,,14,4520,$18K,4.3M req · $4.16/1K,2026,,
+All departments,Use case,Contract archive extraction,Batch job · mostly Legal,api,17589,308901,12585246633,56.94,,15,26123,$18K,308.9K req · $56.94/1K,2026,,
+All departments,Use case,Translation & localization,Batch job · mostly Marketing,api,14377,3322695,18503260211,4.33,,16,14377,$14K,3.3M req · $4.33/1K,2026,,
+All departments,Use case,IT helpdesk agent,Agent workflow · mostly Engineering,api,7336,2070003,12399350738,3.54,,17,2942,$7.3K,2.1M req · $3.54/1K,2026,,
+All departments,Use case,Operations document processing,Internal app · mostly Operations,api,3842,14293594,49480908208,0.27,,18,3842,$3.8K,14.3M req · $0.27/1K,2026,,
+All departments,Use case,Document indexing (embeddings),Embeddings · mostly IT,api,2675,66846605,133733226046,0.04,,19,0,$2.7K,66.8M req · $0.040/1K,2026,,
+All departments,Use case,Ticket triage & tagging,Internal app · mostly Customer Support,api,427,4978134,6821623595,0.09,,20,580,$427,5.0M req · $0.090/1K,2026,,
+All departments,Use case,HR policy assistant,Internal app · mostly Engineering,api,122,149214,803198149,0.82,,21,0,$122,149.2K req · $0.82/1K,2026,,

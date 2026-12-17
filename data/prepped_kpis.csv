@@ -1,0 +1,60 @@
+page,department,kpi_order,label,value,delta_arrow,delta_text,tone
+Department,Engineering,1,"Spend, 2026",$8.43M,▲ 249%,on 2025,neutral
+Department,Engineering,2,"Against Budget, 2026",+24.0%,▲ $1.63M,over plan,bad
+Department,Engineering,3,"Per Employee, Dec 2026",$203/mo,,company $109/mo,neutral
+Department,Engineering,4,"Seats in Use, Dec 2026",89%,,"5,784 of 6,500 seats",neutral
+Department,Engineering,5,"Caching and Batch Savings, 2026",$11.2M,,list-price cost avoided,neutral
+Department,Data & Analytics,1,"Spend, 2026",$1.11M,▲ 191%,on 2025,neutral
+Department,Data & Analytics,2,"Against Budget, 2026",+43.6%,▲ $338K,over plan,bad
+Department,Data & Analytics,3,"Per Employee, Dec 2026",$181/mo,,company $109/mo,neutral
+Department,Data & Analytics,4,"Seats in Use, Dec 2026",90%,,"950 of 1,053 seats",neutral
+Department,Data & Analytics,5,"Caching and Batch Savings, 2026",$1.21M,,list-price cost avoided,neutral
+Department,Product,1,"Spend, 2026",$825K,▲ 175%,on 2025,neutral
+Department,Product,2,"Against Budget, 2026",+16.0%,▲ $114K,over plan,bad
+Department,Product,3,"Per Employee, Dec 2026",$132/mo,,company $109/mo,neutral
+Department,Product,4,"Seats in Use, Dec 2026",91%,,"987 of 1,088 seats",neutral
+Department,Product,5,"Caching and Batch Savings, 2026",$48K,,list-price cost avoided,neutral
+Department,Marketing,1,"Spend, 2026",$819K,▲ 129%,on 2025,neutral
+Department,Marketing,2,"Against Budget, 2026",+17.3%,▲ $121K,over plan,bad
+Department,Marketing,3,"Per Employee, Dec 2026",$96/mo,,company $109/mo,neutral
+Department,Marketing,4,"Seats in Use, Dec 2026",89%,,"1,094 of 1,225 seats",neutral
+Department,Marketing,5,"Caching and Batch Savings, 2026",$44K,,list-price cost avoided,neutral
+Department,Customer Support,1,"Spend, 2026",$732K,▲ 55%,on 2025,neutral
+Department,Customer Support,2,"Against Budget, 2026",−26.5%,▼ $265K,under plan,good
+Department,Customer Support,3,"Per Employee, Dec 2026",$28/mo,,company $109/mo,neutral
+Department,Customer Support,4,"Seats in Use, Dec 2026",86%,,"1,105 of 1,286 seats",neutral
+Department,Customer Support,5,"Caching and Batch Savings, 2026",$63K,,list-price cost avoided,neutral
+Department,IT,1,"Spend, 2026",$505K,▲ 156%,on 2025,neutral
+Department,IT,2,"Against Budget, 2026",+32.7%,▲ $124K,over plan,bad
+Department,IT,3,"Per Employee, Dec 2026",$74/mo,,company $109/mo,neutral
+Department,IT,4,"Seats in Use, Dec 2026",85%,,654 of 766 seats,neutral
+Department,IT,5,"Caching and Batch Savings, 2026",$374K,,list-price cost avoided,neutral
+Department,Operations,1,"Spend, 2026",$471K,▲ 125%,on 2025,neutral
+Department,Operations,2,"Against Budget, 2026",+0.7%,▲ $3.1K,over plan,bad
+Department,Operations,3,"Per Employee, Dec 2026",$24/mo,,company $109/mo,neutral
+Department,Operations,4,"Seats in Use, Dec 2026",76%,,"854 of 1,124 seats",neutral
+Department,Operations,5,"Caching and Batch Savings, 2026",$6.1K,,list-price cost avoided,neutral
+Department,Finance,1,"Spend, 2026",$416K,▲ 108%,on 2025,neutral
+Department,Finance,2,"Against Budget, 2026",−12.2%,▼ $58K,under plan,good
+Department,Finance,3,"Per Employee, Dec 2026",$79/mo,,company $109/mo,neutral
+Department,Finance,4,"Seats in Use, Dec 2026",81%,,575 of 713 seats,neutral
+Department,Finance,5,"Caching and Batch Savings, 2026",$38K,,list-price cost avoided,neutral
+Department,HR,1,"Spend, 2026",$198K,▲ 115%,on 2025,neutral
+Department,HR,2,"Against Budget, 2026",−2.9%,▼ $5.9K,under plan,good
+Department,HR,3,"Per Employee, Dec 2026",$51/mo,,company $109/mo,neutral
+Department,HR,4,"Seats in Use, Dec 2026",80%,,396 of 492 seats,neutral
+Department,HR,5,"Caching and Batch Savings, 2026",$923,,list-price cost avoided,neutral
+Department,Legal,1,"Spend, 2026",$57K,▲ 101%,on 2025,neutral
+Department,Legal,2,"Against Budget, 2026",+4.3%,▲ $2.3K,over plan,bad
+Department,Legal,3,"Per Employee, Dec 2026",$181/mo,,company $109/mo,neutral
+Department,Legal,4,"Seats in Use, Dec 2026",85%,,51 of 60 seats,neutral
+Department,Legal,5,"Caching and Batch Savings, 2026",$32K,,list-price cost avoided,neutral
+Models,,1,Model Switches Since Jan 2025,38,,across 14 slots,neutral
+Models,,2,Real List-Price Changes,7,,on models while in use,neutral
+Models,,3,"Frontier Models' Share of Tokens, Dec 2026",29%,,22% in Dec ’25,neutral
+Models,,4,"Price per 1M Tokens, Dec 2026",$0.98,▼ 47%,on Dec ’25,good
+Usage,,1,"Input Read From Cache, Dec 2026",81%,,61% in Dec ’25,neutral
+Usage,,2,"Cache Savings, 2026",$13.0M,,API bill $7.42M,neutral
+Usage,,3,"Batch Savings, 2026",$36K,,from batch API discounts,neutral
+Usage,,4,"Chat Seats in Use, Dec 2026",94%,,65% in Dec ’25,neutral
+Usage,,5,"API Value of Chat per Active Seat, Dec 2026",$4.61,,"per month, against a $40 to $45 seat",neutral

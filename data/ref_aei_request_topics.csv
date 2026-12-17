@@ -1,0 +1,21 @@
+aei_topic,aei_share_pct,mapped_use_cases,aei_share_of_mapped_topics_pct,company_share_before_nudge_pct,company_share_pct,volume_factor
+Software Development,17.98,UC04,26.28,3.1,6.91,2.3355
+Document Processing & Extraction,13.88,"UC13, UC19, UC22",20.29,14.06,18.82,1.403
+Business Process & Operations,10.67,"UC14, UC15",15.6,6.14,11.04,1.8608
+Content Creation & Copywriting,9.38,"UC11, UC16",13.71,9,12.38,1.4418
+DevOps & Infrastructure Operations,6,,,,,
+Data Analysis & Business Intelligence,4.91,UC17,7.18,5.08,9.62,1.3876
+Sales & Revenue Operations,4.51,,,,,
+Research & Intelligence,3.59,UC18,5.25,1.18,3.65,2.3355
+Customer Support & Service Operations,3.34,"UC05, UC06",4.88,47.82,26.64,0.5839
+Trust & Safety / Platform Integrity,3.15,,,,,
+Education & Learning,2.62,,,,,
+Hobbies & Lifestyle,2.28,,,,,
+Other / Unclear,2.07,,,,,
+Knowledge Retrieval & Enterprise Search,1.84,"UC07, UC20",2.69,8.37,5.56,0.6619
+Cybersecurity & Threat Detection,1.47,UC21,2.15,3.54,3.07,0.9094
+Conversation & Meeting Intelligence,1.34,UC10,1.96,1.7,2.31,1.254
+Personal AI Assistant,1.29,,,,,
+Compliance & Regulatory,0.92,,,,,
+Companionship & General Conversation,0.76,,,,,
+"Existential, Relational, and Emotional Support",0.65,,,,,

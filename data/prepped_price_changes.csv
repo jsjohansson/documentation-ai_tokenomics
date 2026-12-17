@@ -1,0 +1,8 @@
+change_date,month_label,title,detail
+2025-07-01,Jul ’25,o3 price cut,"Input $10 to $2, output $40 to $8, cache read $2.5 to $0.5 per 1M tokens."
+2025-12-01,Dec ’25,Gemini 2.5 Flash price cut,Cache read $0.075 to $0.03 per 1M tokens; input and output unchanged.
+2026-02-01,Feb ’26,Gemini 2.5 Pro price cut,Cache read $0.3125 to $0.125 per 1M tokens; input and output unchanged.
+2026-08-01,Aug ’26,Claude Sonnet 5 price cut,"Input $3 to $2, output $15 to $10, cache read $0.3 to $0.2 per 1M tokens."
+2026-09-01,Sep ’26,Gemini 3.6 Flash price cut,"Input $1.5 to $0.75, output $7.5 to $3.75, cache read $0.15 to $0.075 per 1M tokens."
+2026-09-01,Sep ’26,GPT-5.6 Sol price cut,"Input $5 to $4, output $30 to $20, cache read $0.5 to $0.4 per 1M tokens."
+2026-11-01,Nov ’26,Claude Sonnet 5.5 price cut,Cache read $0.2 to $0.1 per 1M tokens; input and output unchanged.

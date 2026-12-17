@@ -1,0 +1,145 @@
+AI TOKENOMICS: HOW THE DATA FITS TOGETHER (HIGH LEVEL)
+=======================================================
+Slyfox Labs is a fictional company of about 10,000 people. All usage, seats, budgets and events are invented.
+Model prices are real. Data runs 1 Jan 2025 to 31 Dec 2026.
+
+
+1. THE BIG PICTURE
+------------------
+Four steps, left to right:
+
+  REAL SOURCES  ->  INVENTED COMPANY  ->  ANALYSIS TABLES  ->  TABLEAU TABLES  ->  DASHBOARDS
+  (prices, task      (departments,         (facts and          (one flat CSV        (4 pages)
+   mix, market)       use cases, seats)     dimensions)         per question)
+
+The joining happens in Python, before Tableau. The Tableau workbook has no joins, relationships or blends:
+every worksheet reads one flat CSV. The Python scripts live in build/ and are rerunnable (the generator is seeded,
+so the same config gives the same data).
+
+
+2. SOURCES AND WHAT EACH IS FOR
+-------------------------------
+REAL (downloaded by build/pull_sources.py into raw/, kept unfiltered; raw/ is not stored in this repo)
+  LiteLLM price file, 25 monthly snapshots   What a model costs per 1M input, output, cached, batch tokens (and per image).
+                                             Used to price every API call. Also gives the real price-change history.
+  Anthropic Economic Index (June 2026)       What businesses use AI for (task mix). Used to nudge the company's use-case mix
+                                             and as the benchmark on the Usage page. Reference only.
+  OpenRouter                                 When models were released, and the wider market's vendor share.
+                                             Used for model switch dates and the "market vs company" chart. Reference only.
+
+INVENTED (editable in config/)
+  company.json            10 departments, headcount, seat products and prices, incidents, campaigns, budget rules
+  use_cases.csv           21 use cases (coding agent, ticket triage, meeting summaries...) and their token profiles
+  use_case_departments    Which departments run which use case, and how much
+  model_roadmap.csv       Which model fills each "slot" (vendor + tier) and when the company switches
+  Vendors: Anthropic, OpenAI, Google, Microsoft only.
+
+
+3. HOW THE GENERATOR JOINS THEM (build_mock_company.py)
+-------------------------------------------------------
+  use case x department x day  --(volume)-->  requests and tokens
+  slot + date                  --(roadmap)--> which model is used that day
+  model + snapshot month       --(prices)-->  list price valid on that day (latest snapshot on or before the day)
+  tokens x price               ------------>  api_cost_usd, plus cache and batch savings
+  headcount x coverage x seat price  ------>  seat cost (Microsoft seats have no tokens)
+  last quarter run-rate x growth + planned projects  -->  budget
+
+Chat-assistant usage is covered by seat licences, so its api_cost_usd is 0. Its list_price_value_usd shows what the
+same tokens would have cost on the API.
+
+Join keys across the analysis tables: department, month (or date), model_key, use_case_id, product_id.
+
+
+4. THE ANALYSIS TABLES (data/)
+------------------------------
+Facts
+  fact_ai_usage_daily      date x department x use case x model. Requests, tokens, cost, list-price value, savings. (69,460 rows)
+  fact_ai_spend_monthly    month x department x cost category x vendor. Cost, requests, tokens. (1,522)
+  fact_ai_budget_monthly   month x department. Headcount and budget. (240)
+  fact_ai_seats_monthly    month x department x seat product. Seats paid, seats used, cost. (574)
+  fact_ai_users_monthly    month x department x use case. Average workday active users. (938)
+Dimensions
+  dim_department, dim_model, dim_use_case, dim_usage_type, dim_date
+Price and reference tables
+  company_model_prices_monthly (prices of the models the company uses), real_model_prices_monthly and
+  real_model_price_changes (every provider, unfiltered), ref_aei_request_topics, ref_aei_occupations,
+  ref_market_vendor_share_monthly, ai_events (the timeline of rollouts, cost fixes, incidents, seat changes).
+
+
+5. THE TABLEAU TABLES (one flat CSV per question)
+-------------------------------------------------
+Built by build_tableau_overview.py and build_tableau_pages.py. The page tables are generated from the same data file the
+HTML mock-up uses, so the numbers match it exactly.
+
+  prepped_overview_monthly (240 rows, department x month)   THE MAIN TABLE
+      Built by joining budget (month + department spine: headcount, budget), spend (by cost category) and
+      usage (tokens, list-price value, biggest use case).
+      Feeds: Overview KPIs, Spend by month, Departments against budget, Cost per employee,
+      Where the money goes, Chargeback, and Department Details spend and per-employee charts.
+  prepped_kpis (59)                       Pre-formatted KPI tile text for every page (and every department).
+  prepped_dept_breakdown (379)            Per department: cost-category and vendor split, use cases, top models; also company-wide
+                                          use cases for the Usage page.
+  prepped_seats_monthly (672)             Seats paid vs used by department and product. Department Details and Usage.
+  prepped_dept_events (198), ai_events (92)   Timeline (department) and What Moved the Bill (company). Both kept off the dashboards.
+  prepped_company_monthly (24)            Company tokens, price per 1M, cache read share, frontier share. Models and Usage.
+  prepped_model_switches (52)             Model switches with prices. Models & Prices.
+  prepped_tier_prices_monthly (201)       Blended price per tier by vendor over time. Models & Prices.
+  prepped_vendor_share (10)               Company vs OpenRouter market share. Models & Prices.
+  prepped_vendor_monthly (87)             Monthly seat + API cost per vendor (month, vendor, cost_usd). Models & Prices.
+  prepped_price_changes (7)               Real list-price changes on models in use. Models & Prices.
+  prepped_aei_topics (10)                 Company vs Economic Index task mix. Usage & Efficiency.
+  prepped_daily_api (697)                 Daily API cost for the calendar heatmap. Usage & Efficiency.
+
+HOW THEY WORK TOGETHER IN TABLEAU
+  - The dashboards combine sheets, not tables. Each sheet has its own source; nothing is joined or blended.
+  - The shared idea is the department. One parameter, "Select department", drives the Department Details page:
+    a calculation [department] = [Select department] filters the department-level tables (overview_monthly, kpis,
+    dept_breakdown, seats, events). Company-level tables are unaffected.
+  - Department-level figures that must not be filtered by the view (2026 spend, budget, people) use FIXED calculations,
+    so each department row keeps its own total.
+  - "Latest year" and "latest month" are found from the data (MAX of month), so the KPI tiles roll forward on their own.
+
+
+6. WHICH PAGE USES WHAT
+-----------------------
+  AI Usage Overview     overview_monthly + kpis (header row of KPI sheets)
+  Department Details    kpis, overview_monthly, dept_breakdown, seats   (all filtered by the department parameter)
+  Models & Prices       kpis, model_switches, tier_prices, company_monthly, vendor_share, price_changes
+  Usage & Efficiency    kpis, dept_breakdown ("All departments"), aei_topics, company_monthly, seats, daily_api
+
+
+7. THE DATA POINTS AND METRICS THAT MATTER
+------------------------------------------
+Spend and budget
+  Spend              seat cost + API cost, per department and month
+  Budget             planned spend per department and month
+  Variance           spend / budget - 1; budget gap = spend - budget (2026: +17.4%, +$2.01M over plan)
+  Cost per employee  spend / headcount (Dec 2026: $109 a month company-wide)
+Volume and price
+  Tokens             all input, cached, output and reasoning tokens (Dec 2026: 622B, 5.0x a year earlier)
+  Price per 1M       list-price value of all usage / tokens x 1M (Dec 2026: $0.98, down 47%)
+  List-price value   what usage would cost on the API, including seat-covered chat
+  Frontier share     frontier-tier tokens / all tokens
+Efficiency
+  Cache read share   cached input tokens / input tokens (81% in Dec 2026, up from 61%)
+  Cache and batch savings   cached tokens x (input price - cache price); standard cost - batch cost
+  Seat utilisation   seats used / seats paid, by product
+  Chat value per active seat   list-price value of chat / active seats, against a $40 to $45 seat
+Mix and benchmark
+  Spend mix          share of spend by cost category (coding agent, seat licences, internal apps, agents/batch/other) and by vendor
+  Use-case value     list-price value, requests and cost per 1,000 requests, by use case
+  Vendor share       share of tokens by vendor, company vs OpenRouter market
+  Task mix vs Economic Index   company share of API requests per topic vs the benchmark
+Events
+  Model switches and real list-price changes; rollouts, cost fixes, incidents, seat changes.
+
+
+8. THINGS TO KEEP IN MIND
+-------------------------
+  - Mock data: the company, usage, budgets and events are invented. Prices and model names are real.
+  - Seat prices are assumed contract prices, not published list prices.
+  - Seat-covered chat shows $0 API cost on purpose; use list-price value to compare it with API use cases.
+  - Microsoft's two seat products carry no tokens, so Microsoft's token share is small even though its bill is large.
+  - The build date is 9 Dec 2026, so December days after that are priced at the 9 Dec snapshot.
+
+To rebuild: see the README ("Rebuild the data"). The star-schema Tableau recipe is in TABLEAU_BUILD_GUIDE.md.
