@@ -1,12 +1,12 @@
-# AI Usage POC: The Synthetic Company -- Slyfox Labs' AI bill, priced at real model prices
+# AI Usage POC: The Synthetic Company — Slyfox Labs' AI bill
 
-> **Draft.** Anything in bold square brackets, like **[FILL IN: …]**, is mine to complete before this goes public.
+(priced at real model prices with synthetic usage)
 
-This is the data and the HTML drafts behind my blog post, **[FILL IN: post title and link]**. The post is about *how* I took a dashboard from an HTML prototype to a Tableau workbook, side by side with Claude Code and the Tableau MCP connector. This repo is the *what*: the Tableau-ready data the dashboard runs on and the HTML drafts I iterated on.
+This is the data and the HTML drafts behind my blog post, *Testing Headless BI with Tableau*. The post is about *how* I took a dashboard from an HTML prototype to a Tableau workbook, side by side with Claude Code and the Tableau MCP connector. This repo is the *what*: the Tableau-ready data the dashboard runs on and the HTML drafts I iterated on.
 
 ## The short version
 
-**Slyfox Labs** is a fictional B2B software and services company of about 10,000 people. I generated two years of its AI usage (January 2025 to December 2026) across **Anthropic, OpenAI, Google and Microsoft**. The usage, seats, budgets and events are invented. The prices are not: every API call is priced at the real list price of that exact model in that month, taken from monthly snapshots of the open LiteLLM price file. No real company's data is involved. **[FILL IN: one line on why I picked AI usage metrics as the subject.]**
+**Slyfox Labs** is a fictional B2B software and services company of about 10,000 people. I generated two years of its AI usage (January 2025 to December 2026) across **Anthropic, OpenAI, Google and Microsoft**. The usage, seats, budgets and events are invented. The prices are not: every API call is priced at the real list price of that exact model in that month, taken from monthly snapshots of the open LiteLLM price file. No real company's data is involved.
 
 | | |
 | --- | --- |
@@ -105,7 +105,7 @@ For each day, department, use case and model, the generator priced tokens like t
 
 ## How I built it
 
-I generated the company's usage and priced it in Python, summed it into one flat table per question (the `prepped_*` files here), and then built the pages on top. The workbook has no joins, relationships or blends: every worksheet reads one flat CSV. I draft the design in HTML first, where iteration is cheapest, then have Claude Code move the design and calculations into Tableau through the Tableau MCP connector. The post walks through that, including what worked, what didn't, and why a BI Engineer still has to lead. **[FILL IN: link to the post again, or a one-line pitch.]**
+I generated the company's usage and priced it in Python, summed it into one flat table per question (the `prepped_*` files here), and then built the pages on top. The workbook has no joins, relationships or blends: every worksheet reads one flat CSV. I draft the design in HTML first, where iteration is cheapest, then have Claude Code move the design and calculations into Tableau through the Tableau MCP connector. The post walks through that, including what worked, what didn't, and why a BI Engineer still has to lead.
 
 ## The HTML drafts
 
@@ -127,8 +127,6 @@ Colours live in small theme files (`dashboards/themes/`), so a new palette is a 
 ## The Tableau build
 
 Four dashboards under an **AI Tokenomics** header: **AI Usage Overview**, **Department Details** (pick a department with the selector), **Models & Prices** and **Usage & Efficiency**. Each worksheet reads one flat `prepped_*` table.
-
-**[FILL IN: add the Tableau workbook here, or link to it on Tableau Public, once it is final.]**
 
 The workbook was built live with Claude Code driving Tableau Desktop through [Tableau MCP](https://github.com/tableau/tableau-mcp). Tableau's own guide to getting started is [Use Tableau Studio Headless](https://help.tableau.com/current/api/studio-dev-guide/en-us/use-tableau-studio-headless.html).
 
@@ -180,4 +178,4 @@ I built the data, the HTML drafts and the Tableau workbook with [Claude Code](ht
 
 ## About me
 
-John Johansson · [johanssonanalytics.com](https://johanssonanalytics.com) · [LinkedIn](https://www.linkedin.com/in/johnsjohansson/) · **[FILL IN: GitHub profile]**
+John Johansson · [johanssonanalytics.com](https://johanssonanalytics.com) · [LinkedIn](https://www.linkedin.com/in/johnsjohansson/)

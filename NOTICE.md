@@ -33,10 +33,6 @@ Slyfox Labs, its departments, headcount, seats, budgets, events and every row of
 
 The HTML drafts ask Google Fonts for Figtree (SIL Open Font License) when you are online. It is not bundled, and the pages fall back to a system font without it.
 
-## Tableau workbook
-
-**[FILL IN when the workbook is added: credits for the icons in its header (the fox logo and the link icons), if their licenses ask for attribution.]**
-
 ## Trademarks
 
 Anthropic, Claude, OpenAI, GPT, Google, Gemini, Microsoft, Azure, GitHub, Tableau, OpenRouter and LiteLLM are the names of their owners. This project is not affiliated with or endorsed by any of them.
