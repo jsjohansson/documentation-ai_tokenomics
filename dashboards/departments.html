@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Department Chargeback</title>
+<meta name="claude:search" content="A mock department chargeback dashboard for a fictional company's AI spend in 2026: monthly cost per employee for each department against its budget, the mix of seat licenses and API usage behind each department's bill, and a ruled chargeback table with headcount, spend, budget and variance. Small multiples, segmented bars and a table, built as a Tableau mock-up. Also called an AI cost allocation report or showback dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/dash.css">
+</head>
+<body>
+<header class="strip"><div class="in">
+  <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><line x1="2" y1="12" x2="22" y2="12" stroke="#e6261f" stroke-width="4" stroke-linecap="round"/><circle cx="12" cy="12" r="6" fill="#0b0d10" stroke="#fff" stroke-width="3"/></svg>AI spend</a>
+  <nav class="tabs" aria-label="Dashboards">
+    <a href="index.html">Overview</a>
+    <a href="departments.html" aria-current="page">Departments</a>
+    <a href="department.html">Department detail</a>
+    <a href="models.html">Models and prices</a>
+    <a href="usage.html">Usage and efficiency</a>
+  </nav>
+  <span class="stamp" data-through>Mock data</span>
+</div></header>
+<main>
+  <section class="band">
+    <div class="in">
+      <h1 id="title">AI spend by department</h1>
+      <p class="dek" id="dek">AI spend charged back to each department.</p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <h2>Monthly AI cost per employee</h2>
+      <p class="sub">Seat licenses plus API usage, divided by the department's headcount that month, against its budget per employee. Every panel shares one scale. Departments are ordered by 2026 spend; click a name for its detail page.</p>
+      <ul class="legend" id="lg-m"></ul>
+      <div id="mult"></div>
+      <p class="note">Tableau sheet DP1: small multiples with department on the detail shelf (or a trellis on INDEX()), SUM(cost)/SUM(headcount) as bars, budget per employee as a line.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid halves">
+      <div class="panel">
+        <h2 id="mix-h">Where each department's money goes</h2>
+        <p class="sub">Share of each department's spend by cost category.</p>
+        <ul class="legend" id="lg-s"></ul>
+        <div id="mix"></div>
+        <p class="note">Tableau sheet DP2: 100% stacked bars, quick table calculation percent of total across cost category.</p>
+      </div>
+      <div class="panel">
+        <h2>Reading the variance</h2>
+        <div id="read"></div>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <h2 id="tb-h">Chargeback</h2>
+      <p class="sub">What each cost center is charged. Per employee is the monthly average.</p>
+      <div id="tb"></div>
+      <p class="note">Tableau sheet DP3: text table from fact_ai_spend_monthly related to fact_ai_budget_monthly on month and department.</p>
+    </div>
+  </section>
+</main>
+<footer class="band foot"><div class="in">
+  <div>
+    <h3>Notes</h3>
+    <ul>
+      <li>Slyfox Labs and all of its usage, seats, budgets and events are invented for a Tableau proof of concept.</li>
+      <li>Shared services (the IT helpdesk agent and the HR policy assistant) are charged to the department of the employee who asked.</li>
+      <li>Budgets are mock plans: 2025 follows the planned rollout, 2026 starts from the late-2025 run rate, grows through the year and includes planned one-off projects such as Legal's contract backlog job.</li>
+      <li>The company has no sales team. Data &amp; Analytics and Product use AI 50% more per person than the other departments' base rates.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <p>Prices: LiteLLM model price file, monthly snapshots from GitHub (MIT license). Use-case mix nudged toward the Anthropic Economic Index, June 2026 release (CC BY).</p>
+  </div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script>
+{
+  const { D, money, pct, spct, nf, esc } = AI;
+  AI.stamp();
+  const lf = D.last_full, M = D.months, mon = AI.MON[+M[lf].slice(5, 7) - 1];
+  const idx26 = M.map((m, i) => m.startsWith('2026') && i <= lf ? i : -1).filter(i => i >= 0);
+  const all = D.depts.reduce((a, d) => a + d.spend26, 0);
+  const top = D.depts[0], topVar = top.spend26 / top.budget26 - 1;
+  document.getElementById('title').textContent =
+    `${top.name} is ${pct(top.spend26 / all)} of 2026 AI spend and ${pct(Math.abs(topVar))} ${topVar >= 0 ? 'over' : 'under'} budget`;
+  document.getElementById('dek').textContent =
+    `AI spend at ${D.meta.company} by department, January to ${mon} 2026, as charged back to each cost center. Seat licenses follow the employee's department; API usage follows the department that ran it.`;
+
+  const avg = d => idx26.reduce((a, i) => a + (d.per_head[i] || 0), 0) / idx26.length;
+  const link = d => 'department.html#' + D.dept_detail[d.name].slug;
+  const byHead = D.depts.slice().sort((a, b) => avg(b) - avg(a));
+  const overN = D.depts.filter(d => d.spend26 > d.budget26).length;
+  const seats = D.depts.reduce((a, d) => a + d.seats26, 0);
+  AI.kpis(document.getElementById('kpis'), [
+    { label: 'Departments over budget', value: `${overN} of ${D.depts.length}`, delta: `Jan–${mon} 2026` },
+    { label: `Highest per employee: ${byHead[0].name}`, value: '$' + nf(avg(byHead[0])) + '/mo', delta: '2026 monthly average' },
+    { label: `Lowest per employee: ${byHead[byHead.length - 1].name}`, value: '$' + nf(avg(byHead[byHead.length - 1])) + '/mo', delta: '2026 monthly average' },
+    { label: 'Seat licenses, share of spend', value: pct(seats / all), delta: `API usage ${pct(1 - seats / all)}` },
+  ]);
+
+  AI.legend(document.getElementById('lg-m'), [{ name: 'Cost per employee', color: 'var(--c2)' }, { name: 'Budget per employee', color: 'var(--ink)', kind: 'line' }]);
+  const ymax = Math.max(...D.depts.flatMap(d => [...d.per_head.filter(v => v != null), ...d.budget_per_head.filter((v, i) => v != null && i <= lf)]));
+  AI.multiples(document.getElementById('mult'), D.depts.map(d => ({
+    title: d.name, href: link(d), right: `$${nf(avg(d))}/mo in 2026`, values: d.per_head, line: d.budget_per_head.map((v, i) => i <= lf ? v : null),
+  })), { labels: M, ymax, barName: 'Cost per employee', lineName: 'Budget per employee', color: 'var(--c2)',
+    fmt: v => '$' + nf(v, v < 10 ? 2 : 0), tickFmt: v => '$' + nf(v) });
+
+  document.getElementById('mix-h').textContent = `Where each department's money goes, Jan–${mon} 2026`;
+  AI.legend(document.getElementById('lg-s'), D.cats.map((c, k) => ({ name: c, color: `var(--c${k + 1})` })));
+  AI.segbars(document.getElementById('mix'), D.depts.map(d => {
+    const tot = D.cats.reduce((a, c) => a + d.cats26[c], 0) || 1;
+    return { label: d.name, href: link(d), right: money(d.spend26), parts: D.cats.map((c, k) => ({ name: c, share: d.cats26[c] / tot, color: `var(--c${k + 1})`, dark: k === 2 })) };
+  }));
+
+  const over = D.depts.filter(d => d.spend26 > d.budget26).sort((a, b) => (b.spend26 - b.budget26) - (a.spend26 - a.budget26));
+  const under = D.depts.filter(d => d.spend26 <= d.budget26).sort((a, b) => (a.spend26 - a.budget26) - (b.spend26 - b.budget26));
+  const line = d => `<li><b><a href="${esc(link(d))}">${esc(d.name)}</a></b> ${esc(money(Math.abs(d.spend26 - d.budget26)))} ${d.spend26 > d.budget26 ? 'over' : 'under'}, mostly ${esc(d.top_use_case.toLowerCase())}.</li>`;
+  document.getElementById('read').innerHTML =
+    `<p class="sub">Over budget, largest gap first:</p><ul class="note" style="font-size:15px;color:var(--ink);padding-left:18px;margin:0 0 14px">${over.map(line).join('')}</ul>` +
+    `<p class="sub">Under budget:</p><ul class="note" style="font-size:15px;color:var(--ink);padding-left:18px;margin:0">${under.map(line).join('')}</ul>`;
+
+  document.getElementById('tb-h').textContent = `Chargeback, Jan–${mon} 2026`;
+  AI.table(document.getElementById('tb'), [
+    { key: 'name', label: 'Department', html: r => `<a href="${esc(link(r))}">${esc(r.name)}</a>` },
+    { key: 'division', label: 'Division' },
+    { key: 'head', label: 'Headcount', num: true, fmt: v => nf(v) },
+    { key: 'seats26', label: 'Seat licenses', num: true, fmt: money },
+    { key: 'api26', label: 'API usage', num: true, fmt: money },
+    { key: 'spend26', label: 'Total', num: true, fmt: money },
+    { key: 'ph', label: 'Per employee', num: true, fmt: v => '$' + nf(v) + '/mo' },
+    { key: 'budget26', label: 'Budget', num: true, fmt: money },
+    { key: 'var', label: 'Variance', num: true, html: r => `<span class="${r.var > 0 ? 'up' : 'down'}">${r.var > 0 ? '▲' : '▼'} ${esc(spct(r.var, 1).replace(/^[+−]/, ''))}</span>` },
+    { key: 'top_use_case', label: 'Biggest use case' },
+  ], D.depts.map(d => Object.assign({}, d, { ph: avg(d), var: d.spend26 / d.budget26 - 1 })), { stack: true });
+}
+</script>
+</body>
+</html>

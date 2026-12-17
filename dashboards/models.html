@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Model Prices</title>
+<meta name="claude:search" content="A mock dashboard of the AI models a fictional company used in 2025 and 2026 and what they cost, drawn as a transit network map: each vendor slot is a coloured line and each model switch a station labelled with its real list price per million tokens. Below are step-line price charts by model tier, tokens and price per million tokens by month, vendor share against the wider market, and a log of real price changes. Also called an LLM price history or model cost tracker, built as a Tableau mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/dash.css">
+</head>
+<body>
+<header class="strip"><div class="in">
+  <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><line x1="2" y1="12" x2="22" y2="12" stroke="#e6261f" stroke-width="4" stroke-linecap="round"/><circle cx="12" cy="12" r="6" fill="#0b0d10" stroke="#fff" stroke-width="3"/></svg>AI spend</a>
+  <nav class="tabs" aria-label="Dashboards">
+    <a href="index.html">Overview</a>
+    <a href="departments.html">Departments</a>
+    <a href="department.html">Department detail</a>
+    <a href="models.html" aria-current="page">Models and prices</a>
+    <a href="usage.html">Usage and efficiency</a>
+  </nav>
+  <span class="stamp" data-through>Mock data</span>
+</div></header>
+<main>
+  <section class="band">
+    <div class="in">
+      <h1 id="title">Models and prices</h1>
+      <p class="dek" id="dek">Every model the company used and its real list price.</p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <div class="bar-top"><div><h2>Model switches, Jan 2025 to Dec 2026</h2><p class="sub">Each line is a slot the company fills with one vendor's current model. Each station is the model that took over, with its list price per 1M input and output tokens at the time. Hover a station for the dates.</p></div></div>
+      <ul class="legend" id="lg-v"></ul>
+      <div class="scroll"><div class="fig" id="metro" style="min-height:600px;min-width:1060px"></div></div>
+      <p class="note">Tableau sheet MD1: Gantt bars of dim_model (company_adopt_date to last_used) by slot, colour vendor, label model name and price; or a timeline with circle marks at company_adopt_date.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <h2>What each tier cost per 1M tokens</h2>
+      <p class="sub">Blended list price (3 input tokens to 1 output token) of the model in each slot on the 1st of each month, log scale. Drops are switches to cheaper models or real price cuts; rises are newer models priced higher.</p>
+      <ul class="legend" id="lg-t"></ul>
+      <div class="grid thirds" id="tiers"></div>
+      <p class="note">Tableau sheet MD2: company_model_prices_monthly joined to dim_model, step lines, log axis, columns by model tier.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid halves">
+      <div class="panel">
+        <h2>Tokens per month</h2>
+        <p class="sub" data-partial>All tokens: input, cached input, output and reasoning, seat-included chat too.</p>
+        <div class="fig short" id="tok"></div>
+      </div>
+      <div class="panel">
+        <h2>Price per 1M tokens</h2>
+        <p class="sub">List-price value of all usage divided by all tokens. Cached tokens are cheap, so caching pulls this down too.</p>
+        <div class="fig short" id="ppm"></div>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid halves">
+      <div class="panel">
+        <h2 id="vs-h">Vendor share of tokens</h2>
+        <p class="sub">The company buys from four vendors; the wider market on OpenRouter (real data) is spread far more widely. Microsoft's share is small because most of its bill is seat licenses, which carry no tokens here.</p>
+        <ul class="legend" id="lg-s"></ul>
+        <div id="vs"></div>
+        <p class="note">Tableau sheet MD3: ref_market_vendor_share_monthly, 100% bars by source.</p>
+      </div>
+      <div class="panel">
+        <h2>Real list-price changes on models in use</h2>
+        <p class="sub">Changes between monthly snapshots of the LiteLLM price file, for models the company was using at the time.</p>
+        <ol class="events" id="pe" style="grid-template-columns:minmax(0,1fr)"></ol>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in">
+      <details class="tv"><summary id="mg-s">Table: every model switch</summary><div id="mg"></div></details>
+    </div>
+  </section>
+</main>
+<footer class="band foot"><div class="in">
+  <div>
+    <h3>Notes</h3>
+    <ul>
+      <li>Slyfox Labs and its usage are invented. Model names, dates and prices are real.</li>
+      <li>Prices come from monthly snapshots, so a price change appears at the start of the month after it was recorded.</li>
+      <li>Switch dates are the company's own: usually a few weeks after a model appeared on OpenRouter, with traffic moving over 21 days.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <p>Prices: LiteLLM model price file, monthly snapshots from GitHub (MIT license). Market share and model release dates: OpenRouter rankings (CC BY 4.0).</p>
+  </div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script>
+{
+  const { D, money, tokens, pct, mlab, dlab, nf, esc } = AI;
+  AI.stamp();
+  const lf = D.last_full, M = D.months, prev = lf - 12;
+  const VCOL = { Anthropic: 'var(--c1)', OpenAI: 'var(--c2)', Google: 'var(--c3)', Microsoft: 'var(--c4)', Other: 'var(--cx)' };
+  const ppm = D.months.map((m, i) => D.tokens[i] > 1e9 && i <= lf ? D.value[i] / D.tokens[i] * 1e6 : null);
+  const growth = D.tokens[lf] / D.tokens[prev], fall = 1 - ppm[lf] / ppm[prev];
+  document.getElementById('title').textContent =
+    `Tokens grew ${growth.toFixed(1)}× in a year while the price per 1M tokens fell ${pct(fall)}`;
+  document.getElementById('dek').textContent =
+    `Every model ${D.meta.company} used from January 2025 to ${dlab(D.meta.through)}, at its real list price. The company buys from Anthropic, OpenAI, Google and Microsoft through their own APIs and moves each slot to a newer model a few weeks after release.`;
+  const tierTot = i => Object.values(D.tier_tokens).reduce((a, v) => a + v[i], 0);
+  const front = i => (D.tier_tokens.Frontier || [])[i] / tierTot(i);
+  AI.kpis(document.getElementById('kpis'), [
+    { label: 'Model switches since Jan 2025', value: nf(D.migrations.length), delta: `across ${D.metro.length} slots` },
+    { label: 'Real list-price changes', value: nf(D.price_events.length), delta: 'on models while in use' },
+    { label: `Frontier models' share of tokens, ${mlab(M[lf])}`, value: pct(front(lf)), delta: `${pct(front(prev))} in ${mlab(M[prev], true)}` },
+    { label: `Price per 1M tokens, ${mlab(M[lf])}`, value: money(ppm[lf]), deltaHtml: AI.delta(ppm[lf] / ppm[prev] - 1, true, `on ${mlab(M[prev], true)}`) },
+  ]);
+
+  const vendors = ['Anthropic', 'OpenAI', 'Google', 'Microsoft'];
+  AI.legend(document.getElementById('lg-v'), vendors.map(v => ({ name: v, color: VCOL[v], kind: 'station' })));
+  const metroEl = document.getElementById('metro');
+  metroEl.style.minHeight = (D.metro.length * 50 + 52) + 'px';
+  AI.metro(metroEl, D.metro, { start: '2025-01-01', end: '2026-12-31', through: D.meta.through, color: v => VCOL[v] || 'var(--cx)',
+    aria: 'Network map of the models in each slot from January 2025 to December 2026, with list prices at each switch' });
+
+  AI.legend(document.getElementById('lg-t'), vendors.map(v => ({ name: v, color: VCOL[v], kind: 'line' })));
+  const tiersEl = document.getElementById('tiers');
+  const tiers = ['Frontier', 'Standard', 'Lite'];
+  const allV = vendors.flatMap(v => tiers.flatMap(t => (D.tiers[v] && D.tiers[v][t] || []).filter(Boolean).map(p => p.v))).filter(v => v > 0);
+  const range = [Math.min(...allV), Math.max(...allV)];
+  tiersEl.innerHTML = tiers.map(t => `<div><h3>${t}</h3><div class="fig short" id="t-${t}"></div></div>`).join('');
+  for (const t of tiers) {
+    const series = vendors.filter(v => D.tiers[v] && D.tiers[v][t]).map(v => ({ name: v, color: VCOL[v], values: D.tiers[v][t].map(p => p ? p.v : null) }));
+    AI.lines(document.getElementById('t-' + t), { x: M, series, step: true, log: true, logRange: range, ml: 46,
+      fmt: v => money(v), tipName: (sr, i) => `${sr.name}: ${AI.stripVendor(D.tiers[sr.name][t][i].model)}`,
+      tipTitle: i => `${t} tier, ${mlab(M[i])}`, aria: `${t} tier blended list price per 1M tokens by vendor` });
+  }
+
+  AI.columns(document.getElementById('tok'), { labels: M, stacks: [{ name: 'Tokens', color: 'var(--c2)', values: D.tokens }],
+    partial: D.complete.map(c => !c), fmt: tokens, tickFmt: v => tokens(v), labelAt: lf, aria: 'Tokens per month' });
+  const i25 = M.indexOf('2025-12-01'), i26 = M.indexOf('2026-08-01');
+  AI.lines(document.getElementById('ppm'), { x: M, series: [{ name: 'Price per 1M tokens', color: 'var(--c2)', values: ppm }],
+    fmt: v => money(v), notes: [{ i: i25, text: 'Opus 4.5 in' }, { i: i26, text: 'Sonnet 5 cut', dy: 16 }], aria: 'Price per 1M tokens by month' });
+
+  document.getElementById('vs-h').textContent = `Vendor share of tokens, ${mlab(D.vendor_share.month)}`;
+  AI.legend(document.getElementById('lg-s'), [...vendors, 'Other'].map(v => ({ name: v === 'Other' ? 'Everyone else' : v, color: VCOL[v] })));
+  const parts = arr => arr.map(p => ({ name: p.name === 'Other' ? 'Everyone else' : p.name, share: p.share, color: VCOL[p.name] || 'var(--cx)', dark: p.name === 'Google' }));
+  AI.segbars(document.getElementById('vs'), [
+    { label: `${D.meta.company} (mock)`, parts: parts(D.vendor_share.company) },
+    { label: 'OpenRouter market (real)', parts: parts(D.vendor_share.market) },
+  ]);
+
+  document.getElementById('pe').innerHTML = D.price_events.map(e =>
+    `<li><time datetime="${esc(e.date)}">${esc(mlab(e.date.slice(0, 7) + '-01', true))}</time><div><b>${esc(e.title)}</b><span>${esc(e.text.split(' Seen in')[0])}</span></div></li>`).join('');
+
+  document.getElementById('mg-s').textContent = `Table: all ${D.migrations.length} model switches`;
+  AI.table(document.getElementById('mg'), [
+    { key: 'date', label: 'Date', fmt: v => dlab(v) },
+    { key: 'title', label: 'Switch' },
+    { key: 'text', label: 'Prices', fmt: v => v.replace(/ Traffic moves.*$/, '') },
+  ], D.migrations, { stack: true });
+}
+</script>
+</body>
+</html>

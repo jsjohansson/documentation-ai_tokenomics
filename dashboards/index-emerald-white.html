@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emerald White · AI Spend Overview</title>
+<meta name="claude:search" content="A mock dashboard of a fictional company's monthly AI spend on seat licenses and model APIs across 2025 and 2026, with spend against budget, cost per employee, tokens and price per million tokens. A stacked column chart by cost category sits under a budget line, beside department bullet bars and a dated list of the events that moved the bill. Also called an AI cost report, LLM FinOps dashboard or AI chargeback overview, built as a Tableau mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/dash.css">
+<link rel="stylesheet" href="themes/emerald-white.css">
+</head>
+<body>
+<header class="strip"><div class="in">
+  <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><line x1="2" y1="12" x2="22" y2="12" stroke="#e6261f" stroke-width="4" stroke-linecap="round"/><circle cx="12" cy="12" r="6" fill="#0b0d10" stroke="#fff" stroke-width="3"/></svg>AI spend</a>
+  <nav class="tabs" aria-label="Dashboards">
+    <a href="index.html" aria-current="page">Overview</a>
+    <a href="departments.html">Departments</a>
+    <a href="department.html">Department detail</a>
+    <a href="models.html">Models and prices</a>
+    <a href="usage.html">Usage and efficiency</a>
+  </nav>
+  <span class="stamp" data-through>Mock data</span>
+</div></header>
+<main>
+  <section class="band">
+    <div class="in">
+      <h1 id="title">AI spend against budget</h1>
+      <p class="dek" id="dek">Monthly spend on AI seat licenses and model APIs at a fictional company.</p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid">
+      <div class="panel">
+        <div class="bar-top"><div><h2>Spend by month</h2><p class="sub" data-partial>Seat licenses and API usage by cost category, with the monthly budget.</p></div></div>
+        <ul class="legend" id="lg"></ul>
+        <div class="fig tall" id="main"></div>
+        <p class="note">Tableau sheet OV1: columns MONTH(date), rows SUM(cost), colour cost category; budget as a line on the same axis.</p>
+        <details class="tv"><summary>Table: spend and budget by month</summary><div id="main-t"></div></details>
+      </div>
+      <div class="panel">
+        <h2 id="dp-h">Departments against budget</h2>
+        <p class="sub" id="dp-s">Spend as a share of each department's budget for the same months; the black tick is 100%.</p>
+        <div id="dp"></div>
+        <p class="note">Tableau sheet OV2: bullet chart, reference line at SUM(budget).</p>
+        <a class="more" href="departments.html">Department chargeback →</a>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <h2>What moved the bill</h2>
+      <p class="sub">Rollouts, cost fixes and incidents at the company. Real list-price changes are on the models page.</p>
+      <ol class="events" id="ev"></ol>
+    </div>
+  </section>
+</main>
+<footer class="band foot"><div class="in">
+  <div>
+    <h3>Notes</h3>
+    <ul>
+      <li>Slyfox Labs and all of its usage, seats, budgets and events are invented for a Tableau proof of concept.</li>
+      <li>API costs are real: each day's tokens are priced at the list price of that exact model in the LiteLLM price file at the start of the month, with cache and batch rates applied.</li>
+      <li>The company buys only from Anthropic, OpenAI, Google and Microsoft, through their own APIs and seat products. Seat prices are assumed contract prices.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <p>Prices: LiteLLM model price file, monthly snapshots from GitHub (MIT license). Use-case mix nudged toward the Anthropic Economic Index, June 2026 release (CC BY). Model release dates: OpenRouter rankings (CC BY 4.0).</p>
+  </div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script>
+{
+  const { D, money, tokens, pct, spct, mlab, dlab, nf, esc } = AI;
+  AI.stamp();
+  const lf = D.last_full, S = D.sums, M = D.months, prev = lf - 12;
+  const mon = AI.MON[+M[lf].slice(5, 7) - 1];
+  const over = S.y2026_full / S.b2026_full - 1;
+  document.getElementById('title').textContent =
+    `AI spend reached ${money(S.y2026)} in 2026, ${pct(Math.abs(over))} ${over >= 0 ? 'over' : 'under'} budget` + (mon === 'Dec' ? '' : ` through ${mon}`);
+  document.getElementById('dek').textContent =
+    `Monthly spend on AI seat licenses and model APIs at ${D.meta.company}, a fictional company of about ${nf(D.headcount[lf], 0)} people, from January 2025 to ${dlab(D.meta.through)}. ` +
+    'Usage is invented; every API call is priced at its model’s real list price that month.';
+
+  const perHead = i => D.total[i] / D.headcount[i];
+  const ppm = i => D.value[i] / D.tokens[i] * 1e6;
+  const gap = S.y2026_full - S.b2026_full;
+  AI.kpis(document.getElementById('kpis'), [
+    { label: `Spend, Jan–${mon} 2026`, value: money(S.y2026_full), deltaHtml: AI.delta(S.y2026_full / S.y2025_same_months - 1, null, `on Jan–${mon} 2025`) },
+    { label: `Against budget, Jan–${mon} 2026`, value: spct(over, 1),
+      deltaHtml: `<span class="${gap > 0 ? 'up' : 'down'}">${gap > 0 ? '▲' : '▼'} ${esc(money(Math.abs(gap)))}</span> ${gap > 0 ? 'over' : 'under'} plan` },
+    { label: `Per employee, ${mlab(M[lf])}`, value: '$' + nf(perHead(lf)) + '/mo', deltaHtml: AI.delta(perHead(lf) / perHead(prev) - 1, null, `on ${mlab(M[prev], true)}`) },
+    { label: `Tokens, ${mlab(M[lf])}`, value: tokens(D.tokens[lf]), delta: `${(D.tokens[lf] / D.tokens[prev]).toFixed(1)}× ${mlab(M[prev], true)}` },
+    { label: `Price per 1M tokens, ${mlab(M[lf])}`, value: money(ppm(lf)), deltaHtml: AI.delta(ppm(lf) / ppm(prev) - 1, true, `on ${mlab(M[prev], true)}`) },
+  ]);
+
+  const stacks = D.cats.map((c, k) => ({ name: c, color: `var(--c${k + 1})`, values: D.cat[c] }));
+  AI.legend(document.getElementById('lg'), [...stacks.map(s => ({ name: s.name, color: s.color })), { name: 'Budget', color: 'var(--ink)', kind: 'line' }]);
+  AI.columns(document.getElementById('main'), {
+    labels: M, stacks, line: { name: 'Budget', color: 'var(--ink)', values: D.budget },
+    partial: D.complete.map(c => !c), labelAt: lf, aria: 'Monthly AI spend by cost category, January 2025 to December 2026, with the monthly budget as a line',
+  });
+  AI.table(document.getElementById('main-t'), [
+    { key: 'm', label: 'Month', fmt: v => mlab(v) },
+    ...D.cats.map(c => ({ key: c, label: c, num: true, fmt: money })),
+    { key: 't', label: 'Total', num: true, fmt: money },
+    { key: 'b', label: 'Budget', num: true, fmt: money },
+    { key: 'd', label: 'Difference', num: true, fmt: v => v == null ? 'month to date' : spct(v, 1) },
+  ], M.map((m, i) => Object.assign({ m, t: D.total[i], b: D.budget[i], d: D.complete[i] ? D.total[i] / D.budget[i] - 1 : null },
+    Object.fromEntries(D.cats.map(c => [c, D.cat[c][i]])))), { stack: true });
+
+  document.getElementById('dp-h').textContent = `Departments against budget, Jan–${mon} 2026`;
+  const badge = d => { const v = d.spend26 / d.budget26 - 1; return `<span class="${v > 0 ? 'up' : 'down'}">${v > 0 ? '▲' : '▼'} ${esc(pct(Math.abs(v)))}</span>`; };
+  const ratioMax = Math.max(1, ...D.depts.map(d => d.spend26 / d.budget26)) * 1.04;
+  AI.rows(document.getElementById('dp'), D.depts.map(d => ({
+    label: d.name, href: 'department.html#' + D.dept_detail[d.name].slug, sub: `${nf(d.head)} people`, value: d.spend26 / d.budget26, tick: 1, valueText: money(d.spend26), subValue: badge(d), d,
+  })), { color: 'var(--c2)', max: ratioMax, tip: r => AI.tipHtml(r.d.name, [
+    { name: 'Spend', value: money(r.d.spend26), color: 'var(--c2)' }, { name: 'Budget', value: money(r.d.budget26), color: 'var(--ink)' },
+    { name: 'Seat licenses', value: money(r.d.seats26) }, { name: 'API usage', value: money(r.d.api26) }],
+    [['Biggest use case', r.d.top_use_case]]) });
+
+  const first = t => String(t).split('. ')[0].replace(/\.$/, '');
+  document.getElementById('ev').innerHTML = D.events.map(e =>
+    `<li><time datetime="${esc(e.date)}">${esc(dlab(e.date).replace(/ 20(\d\d)$/, ' ’$1'))}</time><div><b>${esc(e.title)}</b><span>${esc(first(e.text))}.</span></div></li>`).join('');
+}
+</script>
+</body>
+</html>

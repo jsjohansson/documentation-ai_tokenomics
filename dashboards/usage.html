@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Usage Efficiency</title>
+<meta name="claude:search" content="A mock dashboard of how a fictional company uses AI and how efficiently: what each of its use cases costs in 2026, its API use-case mix against the Anthropic Economic Index enterprise benchmark, the share of input tokens served from cache, chat seat utilization, and a calendar heatmap of daily API cost. Ranked bars, dumbbells, line charts and a calendar, built as a Tableau mock-up. Also called an AI efficiency report or LLM usage analytics dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/dash.css">
+</head>
+<body>
+<header class="strip"><div class="in">
+  <a class="brand" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><line x1="2" y1="12" x2="22" y2="12" stroke="#e6261f" stroke-width="4" stroke-linecap="round"/><circle cx="12" cy="12" r="6" fill="#0b0d10" stroke="#fff" stroke-width="3"/></svg>AI spend</a>
+  <nav class="tabs" aria-label="Dashboards">
+    <a href="index.html">Overview</a>
+    <a href="departments.html">Departments</a>
+    <a href="department.html">Department detail</a>
+    <a href="models.html">Models and prices</a>
+    <a href="usage.html" aria-current="page">Usage and efficiency</a>
+  </nav>
+  <span class="stamp" data-through>Mock data</span>
+</div></header>
+<main>
+  <section class="band">
+    <div class="in">
+      <h1 id="title">Usage and efficiency</h1>
+      <p class="dek" id="dek">What the company's AI is used for and what it costs.</p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid">
+      <div class="panel">
+        <h2 id="uc-h">Cost by use case</h2>
+        <p class="sub">List-price value of each use case's tokens. Grey bars are chat covered by seat licenses, so their value is not billed per token. Under each value: requests and cost per 1,000 requests.</p>
+        <div id="uc"></div>
+        <p class="note">Tableau sheet US1: bars of SUM(list_price_value_usd) by use case, colour billing type.</p>
+      </div>
+      <div class="panel">
+        <h2>API mix against the enterprise benchmark</h2>
+        <p class="sub">Share of API requests by task, April and May 2026: the company against the Anthropic Economic Index's enterprise API traffic (topics the company uses, rescaled to 100%).</p>
+        <ul class="legend" id="lg-d"></ul>
+        <div id="db"></div>
+        <p class="note">Tableau sheet US2: ref_aei_request_topics, dumbbell with two circle marks on a shared axis.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in grid halves">
+      <div class="panel">
+        <h2>Input tokens read from cache</h2>
+        <p class="sub">Share of pay-per-token input tokens served from the prompt cache, by month. Cached tokens cost about a tenth of fresh ones.</p>
+        <div class="fig short" id="cache"></div>
+      </div>
+      <div class="panel">
+        <h2>Seats in use</h2>
+        <p class="sub">Monthly active seats as a share of seats paid for, one panel per seat product. The OpenAI chat seats were trimmed to active users in July 2026.</p>
+        <div id="util"></div>
+        <p class="note">Tableau sheet US4: SUM(seats_active)/SUM(seats_assigned) by month, product on the detail or trellis.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in panel">
+      <h2>Daily API cost</h2>
+      <p class="sub">Pay-per-token cost each day, January 2025 to the latest day. Weekends and holidays run light; the spikes are incidents and one-off jobs. Hover a day for its cost and events.</p>
+      <ul class="legend" id="lg-c"></ul>
+      <div class="scroll"><div class="fig" id="cal" style="min-height:260px"></div></div>
+      <p class="note">Tableau sheet US3: calendar heatmap with WEEK(date) on columns, WEEKDAY(date) on rows, colour SUM(api_cost_usd).</p>
+    </div>
+  </section>
+</main>
+<footer class="band foot"><div class="in">
+  <div>
+    <h3>Notes</h3>
+    <ul>
+      <li>Slyfox Labs and all of its usage are invented for a Tableau proof of concept.</li>
+      <li>Cache savings are cached input tokens times the gap between each model's input price and its cache-read price. Batch savings are the batch discount on jobs sent through batch APIs.</li>
+      <li>The use-case mix was nudged halfway toward the Economic Index mix, by at most a factor of two per topic. Coding agents are left out of that comparison, as the Index's API data leaves out Claude Code.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <p>Prices: LiteLLM model price file, monthly snapshots from GitHub (MIT license). Benchmark mix: Anthropic Economic Index, 1P API data for April and May 2026, June 2026 release (CC BY).</p>
+  </div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script>
+{
+  const { D, money, tokens, pct, mlab, dlab, nf, esc } = AI;
+  AI.stamp();
+  const lf = D.last_full, M = D.months, S = D.sums, prev = lf - 12, mon = AI.MON[+M[lf].slice(5, 7) - 1];
+  document.getElementById('title').textContent =
+    `Prompt caching saved ${money(S.cache_sav2026)} in 2026, ${(S.cache_sav2026 / S.api2026).toFixed(1)}× the API bill`;
+  document.getElementById('dek').textContent =
+    `What ${D.meta.company}'s AI is used for, what each use case costs and how much caching, batching and seat clean-up save, January 2025 to ${dlab(D.meta.through)}.`;
+
+  const hit = M.map((m, i) => D.input[i] > 0 && i <= lf ? D.cached[i] / D.input[i] : null);
+  const oai = D.seats['SEAT-CHAT-OAI'], ant = D.seats['SEAT-CHAT-ANT'];
+  const util = s => M.map((m, i) => s && s.assigned[i] > 0 && i <= lf ? s.active[i] / s.assigned[i] : null);
+  const perSeat = D.seat_value[lf] / ((oai ? oai.active[lf] : 0) + (ant ? ant.active[lf] : 0));
+  AI.kpis(document.getElementById('kpis'), [
+    { label: `Input read from cache, ${mlab(M[lf])}`, value: pct(hit[lf]), delta: `${pct(hit[prev])} in ${mlab(M[prev], true)}` },
+    { label: 'Cache savings, 2026', value: money(S.cache_sav2026), delta: `API bill ${money(S.api2026)}` },
+    { label: 'Batch savings, 2026', value: money(S.batch_sav2026), delta: 'from batch API discounts' },
+    { label: `Chat seats in use, ${mlab(M[lf])}`, value: pct(util(oai)[lf]), delta: `${pct(util(oai)[prev])} in ${mlab(M[prev], true)}` },
+    { label: `API value of chat per active seat, ${mlab(M[lf])}`, value: money(perSeat), delta: 'per month, against a $40 to $45 seat' },
+  ]);
+
+  document.getElementById('uc-h').textContent = `Cost by use case, 1 Jan to ${dlab(D.meta.through)}`;
+  AI.rows(document.getElementById('uc'), D.use_cases.map(u => ({
+    label: u.name, sub: `${u.type} · mostly ${u.dept}`, value: u.value, valueText: money(u.value),
+    subValue: `${esc(tokens(u.requests))} req · ${esc(money(u.per_1k))}/1K`, color: u.billing === 'seat' ? 'var(--cx)' : 'var(--c2)', u,
+  })), { tip: r => AI.tipHtml(r.u.name, [
+    { name: r.u.billing === 'seat' ? 'Value (seat-included)' : 'API cost', value: money(r.u.value), color: r.u.billing === 'seat' ? 'var(--cx)' : 'var(--c2)' },
+    { name: 'Requests', value: nf(r.u.requests) }, { name: 'Tokens', value: tokens(r.u.tokens) },
+    { name: 'Cache and batch savings', value: money(r.u.savings) }], [['Biggest department', r.u.dept]]) });
+
+  AI.legend(document.getElementById('lg-d'), [{ name: 'Economic Index enterprise API', color: 'var(--ink2)', kind: 'dot' }, { name: D.meta.company, color: 'var(--c2)', kind: 'dot' }]);
+  const tmax = Math.max(...D.topics.flatMap(t => [t.aei, t.company])) * 1.05;
+  AI.rows(document.getElementById('db'), D.topics.map(t => ({
+    label: t.topic, a: t.aei, b: t.company, valueHtml: `${esc(nf(t.company, 1))}%<small>vs ${esc(nf(t.aei, 1))}%</small>`, t,
+  })), { dumbbell: true, max: tmax, aColor: 'var(--ink2)', bColor: 'var(--c2)', tip: r => AI.tipHtml(r.t.topic, [
+    { name: D.meta.company, value: nf(r.t.company, 1) + '%', color: 'var(--c2)' }, { name: 'Economic Index', value: nf(r.t.aei, 1) + '%', color: 'var(--ink2)' }],
+    [['Use cases', r.t.use_cases]]) });
+
+  const iCache = M.indexOf('2025-08-01'), iRoll = M.indexOf('2026-01-01');
+  AI.lines(document.getElementById('cache'), { x: M, series: [{ name: 'Read from cache', color: 'var(--c2)', values: hit }],
+    fmt: v => pct(v), tickFmt: v => pct(v), ymax: 1, notes: [{ i: iCache, text: 'Caching rolled out' }, { i: iRoll, text: 'Coding agent rollout', dy: 16 }],
+    aria: 'Share of input tokens read from cache by month' });
+
+  const prods = Object.keys(D.seats);
+  AI.multiples(document.getElementById('util'), prods.map(id => {
+    const u = util(D.seats[id]);
+    return { title: D.seats[id].name.replace(/^Enterprise chat/, 'Chat'), right: `${pct(u[lf])} in ${mlab(M[lf], true)}`, values: u.map(v => v == null ? null : v) };
+  }), { labels: M, ymax: 1, barName: 'Seats in use', color: 'var(--c2)', fmt: v => pct(v), tickFmt: v => pct(v) });
+
+  const evOn = iso => D.events.filter(e => e.date === iso || (e.end && e.date <= iso && iso <= e.end)).map(e => ['', e.title]);
+  const cal = AI.calendar(document.getElementById('cal'), D.daily, { name: 'API cost', note: iso => { const r = evOn(iso); return r.length ? r : null; },
+    aria: 'Calendar heatmap of daily API cost, 2025 and 2026' });
+  document.getElementById('lg-c').innerHTML = '<li>Less</li>' + cal.mix.map((m, b) => `<li><i style="background:${cal.color(b)}"></i></li>`).join('') +
+    `<li>More</li><li class="note">Steps at ${cal.cuts.map(v => esc(money(v))).join(', ')} a day</li>`;
+}
+</script>
+</body>
+</html>

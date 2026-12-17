@@ -2,7 +2,7 @@
 
 > **Draft.** Anything in bold square brackets, like **[FILL IN: …]**, is mine to complete before this goes public.
 
-This is the data, the HTML drafts and the code behind my blog post, **[FILL IN: post title and link]**. The post is about *how* I took a dashboard from an HTML prototype to a Tableau workbook, side by side with Claude Code and the Tableau MCP connector. This repo is the *what*: the dataset the dashboard runs on, the drafts I iterated on, and the scripts that make all of it repeatable. Look around, reuse the data, or rebuild it.
+This is the data and the HTML drafts behind my blog post, **[FILL IN: post title and link]**. The post is about *how* I took a dashboard from an HTML prototype to a Tableau workbook, side by side with Claude Code and the Tableau MCP connector. This repo is the *what*: the Tableau-ready data the dashboard runs on and the HTML drafts I iterated on.
 
 ## The short version
 
@@ -16,7 +16,7 @@ This is the data, the HTML drafts and the code behind my blog post, **[FILL IN: 
 | **Volume** | 69,460 daily usage rows, 21 use cases, 52 models, about 7 trillion tokens |
 | **Spend** | $4.65M in 2025 and $13.57M in 2026 ($9.25M on seat licenses and $8.97M on API usage over the two years) |
 | **Against budget** | 2025 landed on plan (+0.2%). 2026 ran 17.4% ($2.0M) over |
-| **Prices** | 25 monthly snapshots of the LiteLLM price file: 5,831 entries across 125 providers in the latest one |
+| **Prices** | Real list prices from monthly snapshots of the LiteLLM price file, January 2025 to December 2026 |
 
 A few things the data says, because a dataset is more fun with a story: token volume in December 2026 was about five times December 2025, while the price per million tokens fell 47% (to $0.98). Cached input grew from 61% to 81% of all input tokens, and chat seats in use went from 65% to 94%. Spend still rose, and that is the tension the dashboard is built around.
 
@@ -45,13 +45,12 @@ A few things the data says, because a dataset is more fun with a story: token vo
 
 | Path | What it is |
 | --- | --- |
-| [`data/`](data) | The CSVs: the mock company (facts and dimensions), the real price history, reference tables, and the flat `prepped_*` tables the Tableau workbook reads. Every column is in the [data dictionary](docs/DATA_DICTIONARY.md). |
+| [`data/`](data) | The 13 flat `prepped_*` CSVs the Tableau workbook reads, one per question, no joins. Every column is in the [data dictionary](docs/DATA_DICTIONARY.md). |
 | [`dashboards/`](dashboards) | The HTML POC drafts (see [below](#the-html-drafts)). |
-| [`config/`](config) | The invented parts, all editable: `company.json` (departments, headcount, seat products and prices, incidents, campaigns, budget rules), `use_cases.csv`, `use_case_departments.csv`, `model_roadmap.csv` (which model fills each slot, and when). |
-| [`build/`](build) | The scripts, standard-library Python only: download the sources, generate the company, write the tables and the pages. |
-| [`raw/`](raw) | Where the downloads land. They are not stored here (about 110 MB), but [`raw/litellm/manifest.json`](raw/litellm/manifest.json) pins every price snapshot to a LiteLLM commit. |
-| [`docs/`](docs) | [Data dictionary](docs/DATA_DICTIONARY.md), [how the tables fit together](docs/DATA_MODEL_OVERVIEW.txt), the [star-schema Tableau recipe](docs/TABLEAU_BUILD_GUIDE.md), [ideas to extend the dataset](docs/EXTRAS_TO_EXPLORE.md), and the figures above. |
+| [`docs/`](docs) | The [data dictionary](docs/DATA_DICTIONARY.md) and the figures above. |
 | [`NOTICE.md`](NOTICE.md) | The upstream sources and their licenses. |
+
+The generator that produced the data (a seeded Python script, plus the raw downloads) is not part of this repo.
 
 ## The data
 
@@ -67,10 +66,10 @@ A few things the data says, because a dataset is more fun with a story: token vo
 
 ### Where it comes from
 
-- **LiteLLM model price file** (`model_prices_and_context_window.json` in [BerriAI/litellm](https://github.com/BerriAI/litellm), MIT license). One version per month, the last commit before the 1st, January 2025 to December 2026, plus the version of 9 December 2026. It prices every API call and gives the real price-change history. The commits are listed in `raw/litellm/manifest.json`.
+- **LiteLLM model price file** (`model_prices_and_context_window.json` in [BerriAI/litellm](https://github.com/BerriAI/litellm), MIT license). One version per month, the last commit before the 1st, January 2025 to December 2026, plus the version of 9 December 2026. It prices every API call and gives the real price-change history.
 - **Anthropic Economic Index**, June 2026 release, the first-party API file ([Hugging Face](https://huggingface.co/datasets/Anthropic/EconomicIndex), CC BY). It nudges the mix of the company's API traffic halfway toward what businesses really use the API for, and it is the benchmark on the Usage page.
 - **OpenRouter rankings** (CC BY 4.0). Model first-seen dates (the company switches to a new model a few weeks after each release) and the market's vendor share for the "company against market" chart. Reference only: OpenRouter traffic leans toward coding tools and hobby use, so it is not an enterprise benchmark.
-- **Invented, in [`config/`](config).** Ten departments, 21 use cases and which departments run them, the model roadmap, seat products, budgets and the events timeline. The generator is seeded, so the same config gives the same data.
+- **Invented.** Ten departments, 21 use cases and which departments run them, the model roadmap, seat products, budgets and the events timeline. The generator is seeded, so it gives the same data every time.
 
 Licenses and the citation are in [NOTICE.md](NOTICE.md).
 
@@ -87,34 +86,26 @@ Microsoft's two seat products have no token rows: their whole cost is the seat l
 
 ### The tables
 
-The full list, with every column, is in the [data dictionary](docs/DATA_DICTIONARY.md). The ones to start with:
+All thirteen are in `data/`, and the [data dictionary](docs/DATA_DICTIONARY.md) lists every column. The ones to start with:
 
 | File | Rows | Grain |
 | --- | ---: | --- |
-| `fact_ai_usage_daily.csv` | 69,460 | date × department × use case × model × batch flag |
-| `fact_ai_spend_monthly.csv` | 1,522 | month × department × cost category × vendor (API usage plus seat licenses) |
-| `fact_ai_budget_monthly.csv` | 240 | month × department |
-| `fact_ai_seats_monthly.csv` | 574 | month × department × seat product |
-| `real_model_prices_monthly.csv` | 52,302 | snapshot × LiteLLM entry, every provider, unfiltered |
-| `real_model_price_changes.csv` | 8,237 | one entry added, removed or repriced between consecutive snapshots |
-| `prepped_overview_monthly.csv` | 240 | department × month: the main table behind the Tableau overview |
+| `prepped_overview_monthly.csv` | 240 | department × month: headcount, budget, spend by cost category, API and seat cost, tokens. The main table behind the overview |
+| `prepped_dept_breakdown.csv` | 379 | department × cost category, vendor, use case or model, with 2025 rows for the year comparison |
+| `prepped_company_monthly.csv` | 24 | company tokens, price per 1M, cache read share and frontier share by month |
+| `prepped_seats_monthly.csv` | 672 | seats paid and used by department and product |
+| `prepped_model_switches.csv` | 52 | each model switch with start and end dates and prices |
+| `prepped_daily_api.csv` | 697 | daily API cost for the calendar heatmap |
 
-Besides these there are dimensions (`dim_date`, `dim_department`, `dim_use_case`, `dim_usage_type`, `dim_model`), the events timeline (`ai_events.csv`), the Economic Index and market reference tables, and twelve more flat `prepped_*` tables, one per question the dashboards ask.
+The other seven cover KPI tile text, the event timeline, tier prices, vendor cost, vendor market share, real price changes and the Economic Index task mix.
 
 ### How a usage row gets its price
 
-For each day, department, use case and model: input tokens are billed at the model's input price, except the cached ones, which are billed at its cache-read price. Output and hidden reasoning tokens are billed at the output price. Batch rows use the batch prices. The price is the one in the latest LiteLLM snapshot on or before that day. Chat-assistant usage is covered by seat licenses, so its billed cost is 0 and a separate `list_price_value_usd` column shows what the same tokens would cost on the API. The exact rules are in the [data dictionary](docs/DATA_DICTIONARY.md#how-a-usage-row-is-priced).
+For each day, department, use case and model, the generator priced tokens like this: input tokens are billed at the model's input price, except the cached ones, which are billed at its cache-read price. Output and hidden reasoning tokens are billed at the output price. Batch rows use the batch prices. The price is the one in the latest LiteLLM snapshot on or before that day. Chat-assistant usage is covered by seat licenses, so its billed cost is 0 and a separate `list_price_value_usd` column shows what the same tokens would cost on the API. The `prepped_*` tables are the result of that pricing, already summed for the dashboards.
 
 ## How I built it
 
-```
-real sources            invented company          analysis tables          flat tables             pages
-LiteLLM prices,    ->   config/: departments, ->  data/fact_*, dim_*   ->   data/prepped_*     ->  HTML drafts,
-Economic Index,         use cases, seats,         (joined in Python)       one CSV per question    then the Tableau
-OpenRouter              model roadmap                                                              workbook
-```
-
-The joining happens in Python, before Tableau. The workbook has no joins, relationships or blends: every worksheet reads one flat CSV. I draft the design in HTML first, where iteration is cheapest, then have Claude Code move the design and calculations into Tableau through the Tableau MCP connector. The post walks through that, including what worked, what didn't, and why a BI Engineer still has to lead. **[FILL IN: link to the post again, or a one-line pitch.]**
+I generated the company's usage and priced it in Python, summed it into one flat table per question (the `prepped_*` files here), and then built the pages on top. The workbook has no joins, relationships or blends: every worksheet reads one flat CSV. I draft the design in HTML first, where iteration is cheapest, then have Claude Code move the design and calculations into Tableau through the Tableau MCP connector. The post walks through that, including what worked, what didn't, and why a BI Engineer still has to lead. **[FILL IN: link to the post again, or a one-line pitch.]**
 
 ## The HTML drafts
 
@@ -131,21 +122,19 @@ Under every chart there is a short build note, for example *"Tableau sheet OV1: 
 
 GitHub shows HTML files as source, not as pages. To see them live, switch on GitHub Pages (Settings, Pages, deploy from the main branch, root folder) and open `https://<your-username>.github.io/ai-usage-poc/dashboards/index.html`, or just clone the repo and open the files locally.
 
-Colours live in small theme files, so a new palette is a few lines. `python build/build_html_themes.py` writes the ten light green and blue schemes of the overview page, each as `dashboards/index-<scheme>.html` plus a standalone file. The eleven earlier schemes are not in this repo.
+Colours live in small theme files (`dashboards/themes/`), so a new palette is a few lines.
 
 ## The Tableau build
 
-Four dashboards under an **AI Tokenomics** header: **AI Usage Overview**, **Department Details** (pick a department with the selector), **Models & Prices** and **Usage & Efficiency**. Each worksheet reads one flat `prepped_*` table; [DATA_MODEL_OVERVIEW.txt](docs/DATA_MODEL_OVERVIEW.txt) lists which table feeds which page and defines the metrics (spend, budget variance, cost per employee, price per 1M tokens, cache read share, seat utilization).
+Four dashboards under an **AI Tokenomics** header: **AI Usage Overview**, **Department Details** (pick a department with the selector), **Models & Prices** and **Usage & Efficiency**. Each worksheet reads one flat `prepped_*` table.
 
 **[FILL IN: add the Tableau workbook here, or link to it on Tableau Public, once it is final.]**
-
-If you would rather build from the star schema with relationships, [TABLEAU_BUILD_GUIDE.md](docs/TABLEAU_BUILD_GUIDE.md) has the data sources, calculated fields and sheet-by-sheet recipes for the five HTML pages.
 
 The workbook was built live with Claude Code driving Tableau Desktop through [Tableau MCP](https://github.com/tableau/tableau-mcp). Tableau's own guide to getting started is [Use Tableau Studio Headless](https://help.tableau.com/current/api/studio-dev-guide/en-us/use-tableau-studio-headless.html).
 
 ## Use the data
 
-Everything is plain CSV. In Tableau, connect to the `prepped_*` files or to the star schema. In Python, with nothing to install:
+Everything is plain CSV. In Tableau, connect to the `prepped_*` files. In Python, with nothing to install:
 
 ```python
 import csv
@@ -158,8 +147,8 @@ def total(path, value_col):
             out[row["month"][:4]] += float(row[value_col])
     return out
 
-spend = total("data/fact_ai_spend_monthly.csv", "cost_usd")
-budget = total("data/fact_ai_budget_monthly.csv", "budget_usd")
+spend = total("data/prepped_overview_monthly.csv", "spend_usd")
+budget = total("data/prepped_overview_monthly.csv", "budget_usd")
 for year in sorted(spend):
     print(year, f"spend ${spend[year]:,.0f}  budget ${budget[year]:,.0f}  {spend[year] / budget[year] - 1:+.1%}")
 ```
@@ -171,31 +160,6 @@ That prints:
 2026 spend $13,568,495  budget $11,560,980  +17.4%
 ```
 
-`data/_build_summary.json` holds the headline totals, so you can check a rebuild against it.
-
-## Rebuild the data
-
-Python 3 and nothing else (I used 3.13). Run these from the repo root:
-
-```
-python build/pull_sources.py --out .
-python build/build_price_history.py --root .
-python build/build_mock_company.py --root .
-python build/build_dashboard_data.py --root .
-python build/build_tableau_overview.py --root .
-python build/build_tableau_pages.py --root .
-python build/build_html_themes.py
-```
-
-The first step downloads the sources into `raw/` (25 price files and the Economic Index file, about 110 MB) and skips what is already there; `--force` fetches again. Steps 2 and 3 read `raw/` and write the analysis tables in `data/`. Steps 4 to 7 need nothing from `raw/`, so you can rerun them with no download after editing the tables.
-
-**Make it your own company.** Change anything in `config/` and rerun steps 3 to 7. Company size is each department's `headcount_start` and `headcount_end` in `company.json`. People-driven use cases and seats scale with headcount on their own. System-driven volumes (ticket triage, document indexing, batch jobs, agents) are multiplied by `fixed_volume_scale`, set to 3.9 for 10,000 people. `usage_multiplier` raises usage per person for named departments (1.5 for Data & Analytics and Product).
-
-**How reproducible is it?** I rebuilt every CSV and page from the raw downloads in a clean copy of this repo and got byte-identical files. Two things can differ if you start from a fresh download:
-
-- `pull_sources.py` fetches LiteLLM's current price file on the day you run it, so the last snapshot will be newer than the 9 December 2026 one I used. Every earlier snapshot is pinned to a commit in `raw/litellm/manifest.json`.
-- The generator also reads an OpenRouter daily-token file if it finds one at `../OpenRouter/openrouter_daily_model_tokens.csv`. That file is not part of this repo. Without it, the generator keeps the OpenRouter-derived values (model first-seen dates and the market share table) that are already in `data/`.
-
 ## Caveats
 
 - Prices are list prices. Real enterprise contracts often carry discounts, committed-use deals or priority tiers that this ignores.
@@ -204,16 +168,15 @@ The first step downloads the sources into `raw/` (25 price files and the Economi
 - Long-context surcharges (above 200K or 272K tokens), web search fees and regional pricing are not modelled.
 - Microsoft's Phi models have no batch price in LiteLLM, so their batch rows use half the standard price.
 - Budgets are mock plans. 2025 follows the planned rollout; 2026 starts from the late-2025 run rate, grows through the year, and includes planned one-off projects at 95% of what they cost.
-- Hours saved, if you build them, are illustrative: `dim_use_case.assumed_minutes_saved_per_task` is an assumption, not a measurement.
 - Seat prices are assumed contract prices, not published list prices.
 
 ## License and credits
 
-The code, and the synthetic data I generated, are under the [MIT license](LICENSE). The real-world data in `data/` keeps its upstream licenses: LiteLLM (MIT), the Anthropic Economic Index (CC BY) and OpenRouter (CC BY 4.0). [NOTICE.md](NOTICE.md) has the attributions and the citation.
+The code, and the synthetic data I generated, are under the [MIT license](LICENSE). The real-world data behind `data/` keeps its upstream licenses: LiteLLM (MIT), the Anthropic Economic Index (CC BY) and OpenRouter (CC BY 4.0). [NOTICE.md](NOTICE.md) has the attributions and the citation.
 
 Slyfox Labs is fictional, and any resemblance to a real company is a coincidence. This project is not affiliated with or endorsed by Anthropic, OpenAI, Google, Microsoft, Tableau, BerriAI or OpenRouter, and their product and model names belong to them.
 
-I built the generator, the HTML drafts and the Tableau workbook with [Claude Code](https://claude.com/claude-code).
+I built the data, the HTML drafts and the Tableau workbook with [Claude Code](https://claude.com/claude-code).
 
 ## About me
 
